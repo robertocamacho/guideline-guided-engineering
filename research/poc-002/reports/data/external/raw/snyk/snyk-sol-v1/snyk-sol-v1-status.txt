@@ -1,0 +1,3 @@
+npm exit=1
+python exit=1
+code exit=1

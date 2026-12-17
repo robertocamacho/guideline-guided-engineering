@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" class="viz" role="img" aria-label="R01 — quality /90 (D1–D5)">
+<style>
+.viz{--s:#fff;--t1:#191919;--t2:#666;--g:#e6e6e6;--v1:#257de0;--v2:#f47230;--v3:#00b894;--band:#f3f3f3}
+@media (prefers-color-scheme: dark){.viz{--s:#191919;--t1:#efefef;--t2:#9c9c9c;--g:#333;--v1:#338ced;--v2:#e76624;--v3:#00a888;--band:#242424}}
+text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--t1)} .s{fill:var(--t2);font-size:11px} .l{font-size:12px} .h{font-size:14px;font-weight:600}
+</style>
+<rect width="720" height="360" style="fill:var(--s)"/>
+<text x="48" y="24" class="h">R01 — quality /90 (D1–D5)</text><text x="48" y="42" class="s">AI evaluator (Opus 5.5). Compare only within each generator·round group.</text>
+<line x1="48" x2="700" y1="300.0" y2="300.0" style="stroke:var(--g)"/><text x="42" y="304.0" text-anchor="end" class="s">0</text>
+<line x1="48" x2="700" y1="221.33333333333331" y2="221.33333333333331" style="stroke:var(--g)"/><text x="42" y="225.33333333333331" text-anchor="end" class="s">30</text>
+<line x1="48" x2="700" y1="142.66666666666666" y2="142.66666666666666" style="stroke:var(--g)"/><text x="42" y="146.66666666666666" text-anchor="end" class="s">60</text>
+<line x1="48" x2="700" y1="64.0" y2="64.0" style="stroke:var(--g)"/><text x="42" y="68.0" text-anchor="end" class="s">90</text>
+<path d="M76.5,300 V120.44444444444446 Q76.5,116.44444444444446 80.5,116.44444444444446 H106.5 Q110.5,116.44444444444446 110.5,120.44444444444446 V300 Z" style="fill:var(--v1)"><title>Sol · R1 V1: 70</title></path>
+<text x="93.5" y="111.44444444444446" text-anchor="middle" class="s">70</text>
+<text x="93.5" y="314" text-anchor="middle" class="s">V1</text>
+<path d="M112.5,300 V127.0 Q112.5,123.0 116.5,123.0 H142.5 Q146.5,123.0 146.5,127.0 V300 Z" style="fill:var(--v2)"><title>Sol · R1 V2: 67.5</title></path>
+<text x="129.5" y="118.0" text-anchor="middle" class="s">67.5</text>
+<text x="129.5" y="314" text-anchor="middle" class="s">V2</text>
+<path d="M148.5,300 V110.61111111111111 Q148.5,106.61111111111111 152.5,106.61111111111111 H178.5 Q182.5,106.61111111111111 182.5,110.61111111111111 V300 Z" style="fill:var(--v3)"><title>Sol · R1 V3: 73.75</title></path>
+<text x="165.5" y="101.61111111111111" text-anchor="middle" class="s">73.75</text>
+<text x="165.5" y="314" text-anchor="middle" class="s">V3</text>
+<text x="129.5" y="332" text-anchor="middle" class="l">Sol · R1</text>
+<path d="M239.5,300 V140.11111111111111 Q239.5,136.11111111111111 243.5,136.11111111111111 H269.5 Q273.5,136.11111111111111 273.5,140.11111111111111 V300 Z" style="fill:var(--v1)"><title>Sol · R2 V1: 62.5</title></path>
+<text x="256.5" y="131.11111111111111" text-anchor="middle" class="s">62.5</text>
+<text x="256.5" y="314" text-anchor="middle" class="s">V1</text>
+<path d="M275.5,300 V140.11111111111111 Q275.5,136.11111111111111 279.5,136.11111111111111 H305.5 Q309.5,136.11111111111111 309.5,140.11111111111111 V300 Z" style="fill:var(--v2)"><title>Sol · R2 V2: 62.5</title></path>
+<text x="292.5" y="131.11111111111111" text-anchor="middle" class="s">62.5</text>
+<text x="292.5" y="314" text-anchor="middle" class="s">V2</text>
+<path d="M311.5,300 V123.72222222222223 Q311.5,119.72222222222223 315.5,119.72222222222223 H341.5 Q345.5,119.72222222222223 345.5,123.72222222222223 V300 Z" style="fill:var(--v3)"><title>Sol · R2 V3: 68.75</title></path>
+<text x="328.5" y="114.72222222222223" text-anchor="middle" class="s">68.75</text>
+<text x="328.5" y="314" text-anchor="middle" class="s">V3</text>
+<text x="292.5" y="332" text-anchor="middle" class="l">Sol · R2</text>
+<path d="M402.5,300 V140.11111111111111 Q402.5,136.11111111111111 406.5,136.11111111111111 H432.5 Q436.5,136.11111111111111 436.5,140.11111111111111 V300 Z" style="fill:var(--v1)"><title>Sonnet · R1 V1: 62.5</title></path>
+<text x="419.5" y="131.11111111111111" text-anchor="middle" class="s">62.5</text>
+<text x="419.5" y="314" text-anchor="middle" class="s">V1</text>
+<path d="M438.5,300 V140.11111111111111 Q438.5,136.11111111111111 442.5,136.11111111111111 H468.5 Q472.5,136.11111111111111 472.5,140.11111111111111 V300 Z" style="fill:var(--v2)"><title>Sonnet · R1 V2: 62.5</title></path>
+<text x="455.5" y="131.11111111111111" text-anchor="middle" class="s">62.5</text>
+<text x="455.5" y="314" text-anchor="middle" class="s">V2</text>
+<path d="M474.5,300 V81.11111111111111 Q474.5,77.11111111111111 478.5,77.11111111111111 H504.5 Q508.5,77.11111111111111 508.5,81.11111111111111 V300 Z" style="fill:var(--v3)"><title>Sonnet · R1 V3: 85</title></path>
+<text x="491.5" y="72.11111111111111" text-anchor="middle" class="s">85</text>
+<text x="491.5" y="314" text-anchor="middle" class="s">V3</text>
+<text x="455.5" y="332" text-anchor="middle" class="l">Sonnet · R1</text>
+<path d="M565.5,300 V127.0 Q565.5,123.0 569.5,123.0 H595.5 Q599.5,123.0 599.5,127.0 V300 Z" style="fill:var(--v1)"><title>Sonnet · R2 V1: 67.5</title></path>
+<text x="582.5" y="118.0" text-anchor="middle" class="s">67.5</text>
+<text x="582.5" y="314" text-anchor="middle" class="s">V1</text>
+<path d="M601.5,300 V110.61111111111111 Q601.5,106.61111111111111 605.5,106.61111111111111 H631.5 Q635.5,106.61111111111111 635.5,110.61111111111111 V300 Z" style="fill:var(--v2)"><title>Sonnet · R2 V2: 73.75</title></path>
+<text x="618.5" y="101.61111111111111" text-anchor="middle" class="s">73.75</text>
+<text x="618.5" y="314" text-anchor="middle" class="s">V2</text>
+<path d="M637.5,300 V81.11111111111111 Q637.5,77.11111111111111 641.5,77.11111111111111 H667.5 Q671.5,77.11111111111111 671.5,81.11111111111111 V300 Z" style="fill:var(--v3)"><title>Sonnet · R2 V3: 85</title></path>
+<text x="654.5" y="72.11111111111111" text-anchor="middle" class="s">85</text>
+<text x="654.5" y="314" text-anchor="middle" class="s">V3</text>
+<text x="618.5" y="332" text-anchor="middle" class="l">Sonnet · R2</text>
+<line x1="48" x2="700" y1="300" y2="300" style="stroke:var(--t2)"/>
+<rect x="490" y="346" width="10" height="10" rx="2" style="fill:var(--v1)"/><text x="504" y="355" class="s">V1</text>
+<rect x="562" y="346" width="10" height="10" rx="2" style="fill:var(--v2)"/><text x="576" y="355" class="s">V2</text>
+<rect x="634" y="346" width="10" height="10" rx="2" style="fill:var(--v3)"/><text x="648" y="355" class="s">V3</text>
+</svg>

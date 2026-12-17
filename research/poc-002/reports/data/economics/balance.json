@@ -1,0 +1,202 @@
+{
+ "checkpoint_utc": "2026-12-11T17:22:15Z",
+ "rows": [
+  {
+   "phase": "Preparación y S00",
+   "item": "Sesión de operador (Opus 5.5), incluida la operación de preflight",
+   "processed_tokens": 83992718,
+   "usd": 36.72,
+   "effective_s": 7614,
+   "calendar_s": 22834,
+   "human_effort": "no medido",
+   "status": "completo; la parte de S00 no es separable",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Preflight",
+   "item": "Llamadas de modelo de smoke y sondas dentro de los CLI",
+   "processed_tokens": null,
+   "usd": 1.04,
+   "effective_s": null,
+   "calendar_s": null,
+   "human_effort": "no medido",
+   "status": "USD completo; tokens no registrados en el total procesado",
+   "source": "05-execution-closure §3.5"
+  },
+  {
+   "phase": "Implementaciones",
+   "item": "36 intentos de los generadores",
+   "processed_tokens": 61173173,
+   "usd": 24.74,
+   "effective_s": 17143,
+   "calendar_s": 82020,
+   "human_effort": "no medido",
+   "status": "completo",
+   "source": "data/usage (usage.py cell); calendario: 05-execution-closure §3.4"
+  },
+  {
+   "phase": "Implementaciones",
+   "item": "Revalidación del toolchain (D-002)",
+   "processed_tokens": null,
+   "usd": 0.06,
+   "effective_s": null,
+   "calendar_s": null,
+   "human_effort": "no medido",
+   "status": "USD completo; tokens no registrados",
+   "source": "05-execution-closure §3.5"
+  },
+  {
+   "phase": "Orquestación",
+   "item": "Operador Codex, Sol R1",
+   "processed_tokens": 27200000,
+   "usd": 4.24,
+   "effective_s": null,
+   "calendar_s": null,
+   "human_effort": "no medido",
+   "status": "completo (tiempo no reconstruible aquí)",
+   "source": "05-execution-closure §3.5"
+  },
+  {
+   "phase": "Orquestación",
+   "item": "Operador Codex, Sol R2",
+   "processed_tokens": 18200000,
+   "usd": 2.47,
+   "effective_s": null,
+   "calendar_s": null,
+   "human_effort": "no medido",
+   "status": "completo (tiempo no reconstruible aquí)",
+   "source": "05-execution-closure §3.5"
+  },
+  {
+   "phase": "Orquestación",
+   "item": "Operador Claude, Sonnet R1 y R2",
+   "processed_tokens": 30404100,
+   "usd": 13.04,
+   "effective_s": 4918,
+   "calendar_s": 38154,
+   "human_effort": "no medido",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Cierre de la ejecución",
+   "item": "Operador Claude (registro de cierre)",
+   "processed_tokens": 7169218,
+   "usd": 4.24,
+   "effective_s": 684,
+   "calendar_s": 684,
+   "human_effort": "no medido",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "R01",
+   "item": "Orquestación y verificación de las revisiones",
+   "processed_tokens": 7382325,
+   "usd": 2.52,
+   "effective_s": 889,
+   "calendar_s": 1591,
+   "human_effort": "no medido",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "R01",
+   "item": "12 revisiones Opus 5.5 y smoke V10",
+   "processed_tokens": 8828875,
+   "usd": 10.65,
+   "effective_s": 1272,
+   "calendar_s": 1405,
+   "human_effort": "no aplica",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Preparación y soporte de R02",
+   "item": "Paquete R02A y soporte durante la Fase A",
+   "processed_tokens": 5707046,
+   "usd": 6.3,
+   "effective_s": 666,
+   "calendar_s": 67404,
+   "human_effort": "Fase A: 297 min netos de diagnóstico",
+   "status": "completo en tokens; esfuerzo humano sólo de la Fase A",
+   "source": "operator-usage.json; r02b-record"
+  },
+  {
+   "phase": "Preparación y soporte de R02",
+   "item": "Verificación R02A, paquete R02B y bloqueos",
+   "processed_tokens": 4774747,
+   "usd": 3.43,
+   "effective_s": 913,
+   "calendar_s": 19238,
+   "human_effort": "Fase B: no cronometrada",
+   "status": "completo en tokens; esfuerzo humano no medido",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Desciegue y análisis",
+   "item": "Desciegue y análisis",
+   "processed_tokens": 15452799,
+   "usd": 6.45,
+   "effective_s": 796,
+   "calendar_s": 796,
+   "human_effort": "revisión humana no medida",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Preparación de informes",
+   "item": "Preparación de informes",
+   "processed_tokens": 8449871,
+   "usd": 2.54,
+   "effective_s": 257,
+   "calendar_s": 257,
+   "human_effort": "revisión humana no medida",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Mediciones complementarias",
+   "item": "Mediciones complementarias por guideline",
+   "processed_tokens": 23088859,
+   "usd": 14.25,
+   "effective_s": 2544,
+   "calendar_s": 2544,
+   "human_effort": "revisión humana no medida",
+   "status": "completo",
+   "source": "operator-usage.json"
+  },
+  {
+   "phase": "Cierre documental",
+   "item": "Cierre técnico y documental",
+   "processed_tokens": 21107909,
+   "usd": 9.07,
+   "effective_s": 1078,
+   "calendar_s": 1078,
+   "human_effort": "revisión humana no medida",
+   "status": "cota inferior: la sesión sigue abierta en el punto de control",
+   "source": "operator-usage.json"
+  }
+ ],
+ "totals": {
+  "processed_tokens": 322931640,
+  "usd": 141.76,
+  "generators_usd": 24.74,
+  "generators_share": 0.174,
+  "calendar_span_s": 420280,
+  "calendar_from_utc": "2026-12-06T20:37:35Z"
+ },
+ "waits_s": {
+  "quota": 26609,
+  "auth": 5397,
+  "other": 30547
+ },
+ "not_reconstructible": [
+  "Tokens de las llamadas de preflight y de la revalidación del toolchain (sólo USD).",
+  "Tiempo activo de las sesiones de operador Codex (Sol R1 y R2).",
+  "Parte de S00 dentro de la sesión de preparación.",
+  "Esfuerzo humano fuera de la Fase A de R02: Fase B, aprobaciones, revisión de informes y PR.",
+  "Cargos reales de suscripción (ChatGPT Plus, Claude Pro): no registrados; costo marginal dentro de la cuota nulo.",
+  "Costo del cierre documental posterior al punto de control (incluido el commit final)."
+ ]
+}

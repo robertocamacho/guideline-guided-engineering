@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T14:35:51Z",
+  "generator": "sol",
+  "round": "r1",
+  "method": "injected",
+  "comparison_status": "comparable",
+  "eligible_variants": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "c6_evidence": "approved-c6-evidence.json"
+}

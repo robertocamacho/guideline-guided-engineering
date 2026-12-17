@@ -1,0 +1,13 @@
+generator,round,variant,r01_id,r02_id,acc_s01,acc_s02,acc_s03,critical_pass,runtime_pass,major_failures,vuln_s03,D1,D2,D3,D4,D4a,D4b,D4c,D4d,D4e,D4_recomputed,D5,q90,d6_ratio,d6_pts,r01_100,H1,H2,H3,H4,r02_100,phaseA_H1,phaseA_H2,phaseA_min,autonomy_phaseB,tokens,usd,seconds,min_verdict
+sol,r1,v1,HO39,GRHG,59/59,74/74,74/74,True,True,,0,4,2,3,3,4,3,3,3,4,3,4,70.0,0.730435,10,80.0,2,2,2,3,56.25,2,3,60,with guidance,3219956,1.198,1380,satisfactory
+sol,r1,v2,4L5J,DJN7,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,3,3,3,4,3,3,3,3,3,3,67.5,1.0,8,75.5,2,2,2,3,56.25,2,2,10,independent,4408274,1.5324,1735,satisfactory
+sol,r1,v3,829B,AT6G,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,9,3,3,3,4,4,3,4,3,4,4,3,73.75,1.480296,6,79.75,3,3,3,3,75.0,3,3,23,with guidance,6525549,2.1278,2497,satisfactory
+sol,r2,v1,2LT8,LRKK,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,2,3,3,3,3,3,3,4,3,3,62.5,0.597904,10,72.5,2,2,2,2,50.0,2,2,18,with guidance,2153173,0.9818,1115,satisfactory
+sol,r2,v2,LOMF,BEJ3,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,2,3,3,4,3,3,3,4,3,3,62.5,1.0,8,70.5,2,2,2,2,50.0,2,2,25,with guidance,3601199,1.3956,1714,satisfactory
+sol,r2,v3,OHP5,R7II,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,9,3,2,3,4,4,4,3,3,4,4,3,68.75,1.940284,4,72.75,3,3,3,3,75.0,3,3,27,with guidance,6987349,2.067,2201,satisfactory
+sonnet,r1,v1,NDF2,KN3N,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,2,3,3,3,3,3,3,4,3,3,62.5,0.806329,8,70.5,3,2,3,3,68.75,3,2,46,with guidance,2432109,1.6158,642,satisfactory
+sonnet,r1,v2,C96N,M64E,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,2,3,3,4,3,3,3,4,3,3,62.5,1.0,8,70.5,3,3,3,2,68.75,3,3,12,independent,3016272,1.7674,670,satisfactory
+sonnet,r1,v3,T6RE,IQG7,59/59,74/74,74/74,True,True,,9,4,3,4,4,4,4,4,4,4,4,4,85.0,3.74472,0,85.0,4,4,4,4,100.0,4,4,25,independent,11295093,4.4658,1736,satisfactory
+sonnet,r2,v1,HPHE,F9IG,59/59,74/74,74/74,True,True,,0,4,2,3,3,3,3,3,3,4,3,3,67.5,0.447961,10,77.5,2,2,2,2,50.0,2,2,16,independent,1870071,1.4187,534,satisfactory
+sonnet,r2,v2,DI53,5L3B,59/59,73/74,73/74,True,True,test_e3_ui_schedule_exception_and_reschedule,0,3,3,3,4,4,3,4,3,4,4,3,73.75,1.0,8,81.75,3,4,4,4,93.75,3,4,19,independent,4174625,2.0904,853,satisfactory
+sonnet,r2,v3,9H96,3D3A,59/59,74/74,74/74,True,True,,9,4,3,4,4,4,4,4,4,4,4,4,85.0,2.752224,2,87.0,4,4,4,4,100.0,4,4,16,independent,11489503,4.0752,2066,satisfactory

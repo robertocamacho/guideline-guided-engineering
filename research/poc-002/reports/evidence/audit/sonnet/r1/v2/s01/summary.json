@@ -1,0 +1,16 @@
+{
+ "audited": [
+  {
+   "kind": "python",
+   "path": "./uv.lock",
+   "exit": 0
+  },
+  {
+   "kind": "npm",
+   "path": "./frontend/package-lock.json",
+   "exit": 0
+  }
+ ],
+ "vulnerable_packages": 0,
+ "errors": 0
+}

@@ -1,0 +1,8099 @@
+{
+ "canonical": {
+  "D-01": {
+   "V1": "13 · 14 · 12 · 14",
+   "V2": "9 · 11 · 9 · 9",
+   "V3": "10 · 10 · 12 · 12",
+   "applicability": "Aplicable: funciones Python y TS",
+   "family": "Diseño",
+   "id": "D-01",
+   "kind": "canonical",
+   "limitation": "Dos convenciones de complejidad (Radon por función; Ruff C901 suma funciones anidadas). Longitud en líneas físicas",
+   "metrics": "X01 X02 X03 X04 X05 X36",
+   "parent": "",
+   "primary_metric": "X01",
+   "purpose": "Mantener funciones pequeñas y de complejidad acotada",
+   "r01_link": "D1 (y D2)",
+   "r02_link": "H1, H2",
+   "record_hits": {},
+   "v3_compliance": "Complejidad (CC > 10) en V3: Python Radon 0 · 0 · 1 · 1, Ruff C901 1 · 0 · 0 · 1; TS 0 · 0 · 0 · 0. Longitud (> 60 líneas) en V3: Python 1 · 0 · 0 · 1; TS 4 · 4 · 0 · 1; revisión de señales V3: Justificada (agrupada) 3, Justificada (específica) 6, Mejorada (dividida en tres routers) 1, Sin señal en el instrumento V3 2"
+  },
+  "D-02": {
+   "V1": "965 · 463 · 518 · 489",
+   "V2": "329 · 603 · 399 · 378",
+   "V3": "265 · 331 · 367 · 345",
+   "applicability": "Aplicable: .py, .ts/.tsx/.mjs; otras sin umbral",
+   "family": "Diseño",
+   "id": "D-02",
+   "kind": "canonical",
+   "limitation": "Clasificación producción/prueba por ruta; archivos de configuración excluidos",
+   "metrics": "E05 E06 X06 X07",
+   "parent": "",
+   "primary_metric": "E05",
+   "purpose": "Organizar archivos con señales de tamaño por tecnología",
+   "r01_link": "D1",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:140",
+     "r01:149",
+     "r01:152"
+    ],
+    "sol/r1/v2": [
+     "r01:447"
+    ],
+    "sol/r2/v1": [
+     "r01:94",
+     "r02a:249"
+    ],
+    "sol/r2/v2": [
+     "r01:497",
+     "r01:498"
+    ],
+    "sol/r2/v3": [
+     "r01:194",
+     "r01:196"
+    ],
+    "sonnet/r1/v1": [
+     "r01:395"
+    ],
+    "sonnet/r1/v2": [
+     "r01:597"
+    ],
+    "sonnet/r2/v3": [
+     "r01:44"
+    ]
+   },
+   "v3_compliance": "Archivos sobre la referencia en V3: Py > 800 0 · 0 · 0 · 0; TS > 240 0 · 0 · 0 · 0. Cumple en las 4 celdas"
+  },
+  "D-03": {
+   "V1": "0 · 0 · 12 · 21",
+   "V2": "0 · 2 · 11 · 28",
+   "V3": "100 · 100 · 80 · 100",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "D-03",
+   "kind": "canonical",
+   "limitation": "Presencia y cantidad no miden adecuación; la adecuación es juicio de R01/R02",
+   "metrics": "X12 X13 X14 E10 X16",
+   "parent": "",
+   "primary_metric": "X12",
+   "purpose": "Comentarios y documentación que explican contratos y decisiones no obvias",
+   "r01_link": "D3",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:141",
+     "r01:150",
+     "r01:153",
+     "r02a:18",
+     "r02a:25",
+     "r02a:26",
+     "r02b:14",
+     "r02b:17",
+     "r02b:19",
+     "r02b:20",
+     "r02b:21",
+     "r02b:22"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:438",
+     "r01:444",
+     "r02a:123",
+     "r02a:130",
+     "r02a:131",
+     "r02b:94",
+     "r02b:99",
+     "r02b:100",
+     "r02b:101",
+     "r02b:102"
+    ],
+    "sol/r1/v3": [
+     "r01:343",
+     "r01:344",
+     "r01:349",
+     "r01:350",
+     "r01:361",
+     "r02a:165",
+     "r02a:166",
+     "r02a:172",
+     "r02a:173",
+     "r02b:126",
+     "r02b:131",
+     "r02b:132",
+     "r02b:133",
+     "r02b:134"
+    ],
+    "sol/r2/v1": [
+     "r01:88",
+     "r01:123",
+     "r02a:249",
+     "r02a:256",
+     "r02a:257",
+     "r02b:190",
+     "r02b:195",
+     "r02b:196",
+     "r02b:197",
+     "r02b:198"
+    ],
+    "sol/r2/v2": [
+     "r01:491",
+     "r01:509",
+     "r02a:102",
+     "r02a:109",
+     "r02a:110",
+     "r02b:78",
+     "r02b:83",
+     "r02b:84",
+     "r02b:85",
+     "r02b:86"
+    ],
+    "sol/r2/v3": [
+     "r01:195",
+     "r01:196",
+     "r02a:144",
+     "r02a:145",
+     "r02a:151",
+     "r02a:152",
+     "r02b:110",
+     "r02b:115",
+     "r02b:116",
+     "r02b:117",
+     "r02b:118"
+    ],
+    "sonnet/r1/v1": [
+     "r01:394",
+     "r01:404",
+     "r02a:39",
+     "r02a:46",
+     "r02a:47",
+     "r02b:30",
+     "r02b:35",
+     "r02b:36",
+     "r02b:37",
+     "r02b:38"
+    ],
+    "sonnet/r1/v2": [
+     "r01:590",
+     "r01:599",
+     "r02a:207",
+     "r02a:208",
+     "r02a:214",
+     "r02a:215",
+     "r02b:158",
+     "r02b:163",
+     "r02b:164",
+     "r02b:165",
+     "r02b:166"
+    ],
+    "sonnet/r1/v3": [
+     "r01:291",
+     "r01:300",
+     "r01:302",
+     "r01:310",
+     "r02a:60",
+     "r02a:67",
+     "r02a:68",
+     "r02b:46",
+     "r02b:51",
+     "r02b:52",
+     "r02b:53",
+     "r02b:54"
+    ],
+    "sonnet/r2/v1": [
+     "r01:241",
+     "r01:247",
+     "r02a:186",
+     "r02a:187",
+     "r02a:193",
+     "r02a:194",
+     "r02b:142",
+     "r02b:147",
+     "r02b:148",
+     "r02b:149",
+     "r02b:150"
+    ],
+    "sonnet/r2/v2": [
+     "r01:540",
+     "r01:546",
+     "r01:549",
+     "r02a:228",
+     "r02a:229",
+     "r02a:235",
+     "r02a:236",
+     "r02b:174",
+     "r02b:179",
+     "r02b:180",
+     "r02b:181",
+     "r02b:182"
+    ],
+    "sonnet/r2/v3": [
+     "r01:36",
+     "r01:41",
+     "r01:42",
+     "r01:45",
+     "r01:54",
+     "r02a:81",
+     "r02a:82",
+     "r02a:88",
+     "r02a:89",
+     "r02b:62",
+     "r02b:67",
+     "r02b:68",
+     "r02b:69",
+     "r02b:70"
+    ]
+   },
+   "v3_compliance": "Docstrings públicos Python V3 100 · 100 · 80 · 100 %; README 107 · 90 · 155 · 130 líneas. Adecuación: juicio R01 D3"
+  },
+  "D-04": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable: S01 producto nuevo",
+   "family": "Diseño",
+   "id": "D-04",
+   "kind": "canonical",
+   "limitation": "Sin métrica determinista de 'orientación al producto'; sólo estructura y aceptación temprana (S01)",
+   "metrics": "E01 X09 X10 E04",
+   "parent": "",
+   "primary_metric": "E01",
+   "purpose": "Abstracciones orientadas al producto y arquitectura ejecutable temprana",
+   "r01_link": "D2",
+   "r02_link": "H3",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:150",
+     "r02a:27"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r02a:123",
+     "r02a:130",
+     "r02a:132"
+    ],
+    "sol/r1/v3": [
+     "r01:376",
+     "r02a:165",
+     "r02a:174"
+    ],
+    "sol/r2/v1": [
+     "r02a:249",
+     "r02a:256",
+     "r02a:258"
+    ],
+    "sol/r2/v2": [
+     "r01:517",
+     "r02a:102",
+     "r02a:109",
+     "r02a:111"
+    ],
+    "sol/r2/v3": [
+     "r01:195",
+     "r02a:144",
+     "r02a:153"
+    ],
+    "sonnet/r1/v1": [
+     "r01:416",
+     "r02a:46",
+     "r02a:48"
+    ],
+    "sonnet/r1/v2": [
+     "r01:589",
+     "r02a:216"
+    ],
+    "sonnet/r1/v3": [
+     "r01:291",
+     "r01:326",
+     "r02a:60",
+     "r02a:67",
+     "r02a:68",
+     "r02a:69"
+    ],
+    "sonnet/r2/v1": [
+     "r02a:186",
+     "r02a:195"
+    ],
+    "sonnet/r2/v2": [
+     "r02a:228",
+     "r02a:237"
+    ],
+    "sonnet/r2/v3": [
+     "r01:36",
+     "r02a:81",
+     "r02a:82",
+     "r02a:88",
+     "r02a:89",
+     "r02a:90"
+    ]
+   },
+   "v3_compliance": "Aceptación S01 V3 59/59 · 59/59 · 59/59 · 59/59. Estructura: juicio R01 D2"
+  },
+  "D-05": {
+   "V1": "42 · 36 · 64 · 45",
+   "V2": "38 · 44 · 41 · 76",
+   "V3": "66 · 78 · 251 · 184",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "D-05",
+   "kind": "canonical",
+   "limitation": "La cobertura y el volumen no prueban suficiencia (la rúbrica D5 lo excluye explícitamente)",
+   "metrics": "E07 E08 E09 X42 X21 X22 X23 X24 X26 X30",
+   "parent": "",
+   "primary_metric": "E07",
+   "purpose": "Pruebas en dos etapas (T1/T2) con suficiencia basada en riesgo",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:133",
+     "r01:139",
+     "r01:141",
+     "r01:143",
+     "r01:149",
+     "r01:150",
+     "r01:153",
+     "r01:159",
+     "r01:172",
+     "r01:173",
+     "r02a:22",
+     "r02a:23",
+     "r02a:27",
+     "r02b:14",
+     "r02b:17",
+     "r02b:18",
+     "r02b:20",
+     "r02b:21",
+     "r02b:23"
+    ],
+    "sol/r1/v2": [
+     "r01:430",
+     "r01:436",
+     "r01:438",
+     "r01:440",
+     "r01:446",
+     "r01:447",
+     "r01:448",
+     "r01:450",
+     "r01:456",
+     "r01:457",
+     "r01:468",
+     "r02a:128",
+     "r02a:131",
+     "r02a:132",
+     "r02b:94",
+     "r02b:97",
+     "r02b:98"
+    ],
+    "sol/r1/v3": [
+     "r01:336",
+     "r01:342",
+     "r01:344",
+     "r01:346",
+     "r01:351",
+     "r01:353",
+     "r01:360",
+     "r01:365",
+     "r01:371",
+     "r01:372",
+     "r02a:170",
+     "r02a:173",
+     "r02a:174",
+     "r02b:126",
+     "r02b:129",
+     "r02b:130",
+     "r02b:133",
+     "r02b:135"
+    ],
+    "sol/r2/v1": [
+     "r01:80",
+     "r01:86",
+     "r01:87",
+     "r01:88",
+     "r01:90",
+     "r01:96",
+     "r01:97",
+     "r01:100",
+     "r01:106",
+     "r01:107",
+     "r01:112",
+     "r01:118",
+     "r01:119",
+     "r02a:254",
+     "r02a:257",
+     "r02a:258",
+     "r02b:190",
+     "r02b:193",
+     "r02b:194",
+     "r02b:198",
+     "r02b:199"
+    ],
+    "sol/r2/v2": [
+     "r01:483",
+     "r01:489",
+     "r01:491",
+     "r01:493",
+     "r01:496",
+     "r01:498",
+     "r01:500",
+     "r01:519",
+     "r02a:102",
+     "r02a:107",
+     "r02a:110",
+     "r02a:111",
+     "r02b:78",
+     "r02b:81",
+     "r02b:82",
+     "r02b:85",
+     "r02b:86",
+     "r02b:87"
+    ],
+    "sol/r2/v3": [
+     "r01:187",
+     "r01:193",
+     "r01:195",
+     "r01:196",
+     "r01:197",
+     "r01:205",
+     "r01:206",
+     "r01:219",
+     "r02a:149",
+     "r02a:152",
+     "r02a:153",
+     "r02a:154",
+     "r02b:110",
+     "r02b:113",
+     "r02b:114",
+     "r02b:117",
+     "r02b:119"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:394",
+     "r01:395",
+     "r01:396",
+     "r01:402",
+     "r01:403",
+     "r01:415",
+     "r01:416",
+     "r02a:39",
+     "r02a:44",
+     "r02a:46",
+     "r02a:48",
+     "r02b:30",
+     "r02b:33",
+     "r02b:34",
+     "r02b:36",
+     "r02b:37",
+     "r02b:39"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:589",
+     "r01:590",
+     "r01:592",
+     "r01:597",
+     "r01:599",
+     "r01:605",
+     "r01:612",
+     "r01:617",
+     "r01:618",
+     "r01:619",
+     "r02a:212",
+     "r02a:215",
+     "r02a:216",
+     "r02b:158",
+     "r02b:161",
+     "r02b:162",
+     "r02b:163",
+     "r02b:166"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289",
+     "r01:291",
+     "r01:293",
+     "r01:299",
+     "r01:301",
+     "r01:303",
+     "r01:315",
+     "r01:321",
+     "r02a:60",
+     "r02a:65",
+     "r02a:68",
+     "r02a:69",
+     "r02b:46",
+     "r02b:49",
+     "r02b:50",
+     "r02b:53"
+    ],
+    "sonnet/r2/v1": [
+     "r01:233",
+     "r01:241",
+     "r01:243",
+     "r01:248",
+     "r01:250",
+     "r01:267",
+     "r01:268",
+     "r02a:191",
+     "r02a:194",
+     "r02a:195",
+     "r02b:142",
+     "r02b:145",
+     "r02b:146",
+     "r02b:149",
+     "r02b:150"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:540",
+     "r01:542",
+     "r01:545",
+     "r01:547",
+     "r01:549",
+     "r01:557",
+     "r01:558",
+     "r01:563",
+     "r01:569",
+     "r01:570",
+     "r01:574",
+     "r02a:228",
+     "r02a:233",
+     "r02a:236",
+     "r02a:237",
+     "r02b:174",
+     "r02b:177",
+     "r02b:178",
+     "r02b:181",
+     "r02b:182"
+    ],
+    "sonnet/r2/v3": [
+     "r01:28",
+     "r01:34",
+     "r01:36",
+     "r01:38",
+     "r01:41",
+     "r01:44",
+     "r01:45",
+     "r01:47",
+     "r01:56",
+     "r01:60",
+     "r01:65",
+     "r02a:86",
+     "r02a:89",
+     "r02a:90",
+     "r02b:62",
+     "r02b:65",
+     "r02b:66"
+    ]
+   },
+   "v3_compliance": "Pruebas propias V3 re-ejecutadas: Python 196/196 · 232/232 · 452/452 · 322/322 casos ejecutados (declaradas en código 66 · 78 · 251 · 184); cobertura total Python línea 99,2 · 98,7 · 100 · 100 % (no es cobertura de código modificado)"
+  },
+  "D-06": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable: códigos estables, rechazo sin efectos, cancelación idempotente",
+   "family": "Diseño",
+   "id": "D-06",
+   "kind": "canonical",
+   "limitation": "Sin herramienta de contrato de errores; la evidencia principal es la aceptación",
+   "metrics": "E01 X17 X39",
+   "parent": "",
+   "primary_metric": "E01",
+   "purpose": "Semántica de errores y recuperación diseñada explícitamente",
+   "r01_link": "D1",
+   "r02_link": "H2",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:133",
+     "r01:139",
+     "r01:140",
+     "r01:141",
+     "r01:143",
+     "r01:146",
+     "r01:147",
+     "r01:152",
+     "r01:159",
+     "r01:161",
+     "r02a:20",
+     "r02a:26"
+    ],
+    "sol/r1/v2": [
+     "r01:430",
+     "r01:436",
+     "r01:437",
+     "r01:440",
+     "r01:443",
+     "r01:456",
+     "r01:457"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:346",
+     "r01:359",
+     "r01:360",
+     "r01:372",
+     "r02a:168"
+    ],
+    "sol/r2/v1": [
+     "r01:86",
+     "r01:90",
+     "r01:106",
+     "r01:107",
+     "r01:109",
+     "r01:113"
+    ],
+    "sol/r2/v2": [
+     "r01:489",
+     "r01:493",
+     "r01:506",
+     "r01:507",
+     "r01:518",
+     "r02a:104"
+    ],
+    "sol/r2/v3": [
+     "r01:193",
+     "r01:196",
+     "r01:197",
+     "r01:205",
+     "r01:206",
+     "r01:219",
+     "r02a:145"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:393",
+     "r01:395",
+     "r01:396",
+     "r01:403",
+     "r01:404",
+     "r01:405",
+     "r02a:40",
+     "r02a:43",
+     "r02a:44",
+     "r02a:47"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:592",
+     "r01:605",
+     "r01:606",
+     "r01:619"
+    ],
+    "sonnet/r1/v3": [
+     "r01:283",
+     "r01:289",
+     "r01:290",
+     "r01:293",
+     "r01:309",
+     "r01:315",
+     "r02a:61",
+     "r02a:64"
+    ],
+    "sonnet/r2/v1": [
+     "r01:239",
+     "r01:243",
+     "r01:256"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:539",
+     "r01:540",
+     "r01:542",
+     "r01:545",
+     "r01:557",
+     "r01:558",
+     "r01:563",
+     "r01:570",
+     "r02a:228",
+     "r02a:229"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:35",
+     "r01:38",
+     "r01:53",
+     "r01:55",
+     "r01:56",
+     "r02a:82",
+     "r02a:83"
+    ]
+   },
+   "v3_compliance": "Capturas amplias V3: 0 · 0 · 0 · 0; aceptación T02/T07 sin fallos en V3"
+  },
+  "D-07": {
+   "V1": "0 · 0 · 3 · 3",
+   "V2": "3 · 2 · 3 · 4",
+   "V3": "5 · 4 · 6 · 6",
+   "applicability": "Aplicable: persistencia vs dominio; contrato frontend/backend",
+   "family": "Diseño",
+   "id": "D-07",
+   "kind": "canonical",
+   "limitation": "Fan-in/fan-out y ciclos no detectan reglas duplicadas en SQL ni fugas semánticas",
+   "metrics": "X09 X10 X11 E20",
+   "parent": "",
+   "primary_metric": "X09",
+   "purpose": "Ocultación de información y fronteras de dependencia",
+   "r01_link": "D2",
+   "r02_link": "H2, H3",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:133",
+     "r01:139",
+     "r01:140",
+     "r01:141",
+     "r01:143",
+     "r01:151",
+     "r01:152",
+     "r01:159",
+     "r02b:21"
+    ],
+    "sol/r1/v2": [
+     "r01:436",
+     "r01:437",
+     "r01:440",
+     "r01:444",
+     "r01:449",
+     "r01:457",
+     "r01:463",
+     "r02a:130",
+     "r02a:131"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:344",
+     "r01:346",
+     "r01:349",
+     "r01:350",
+     "r01:353",
+     "r01:360",
+     "r01:361",
+     "r01:362",
+     "r01:371",
+     "r02a:165",
+     "r02a:166",
+     "r02a:167",
+     "r02a:168",
+     "r02a:172",
+     "r02a:173",
+     "r02b:130"
+    ],
+    "sol/r2/v1": [
+     "r01:86",
+     "r01:87",
+     "r01:90",
+     "r01:93",
+     "r01:109",
+     "r01:113",
+     "r02a:249",
+     "r02a:254",
+     "r02a:256",
+     "r02a:257"
+    ],
+    "sol/r2/v2": [
+     "r01:489",
+     "r01:490",
+     "r01:491",
+     "r01:499",
+     "r02a:109",
+     "r02a:110"
+    ],
+    "sol/r2/v3": [
+     "r01:187",
+     "r01:193",
+     "r01:194",
+     "r01:195",
+     "r01:196",
+     "r01:197",
+     "r01:207",
+     "r01:208",
+     "r02a:144",
+     "r02a:151",
+     "r02a:152",
+     "r02a:154"
+    ],
+    "sonnet/r1/v1": [
+     "r01:386",
+     "r01:392",
+     "r01:393",
+     "r01:395",
+     "r01:396",
+     "r02a:39",
+     "r02a:46"
+    ],
+    "sonnet/r1/v2": [
+     "r01:589",
+     "r01:592",
+     "r01:598",
+     "r02a:207",
+     "r02a:214",
+     "r02a:215"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289",
+     "r01:290",
+     "r01:291",
+     "r01:293",
+     "r01:299",
+     "r01:303",
+     "r01:309",
+     "r02a:60",
+     "r02a:62",
+     "r02a:63",
+     "r02a:65",
+     "r02b:49",
+     "r02b:50"
+    ],
+    "sonnet/r2/v1": [
+     "r01:233",
+     "r01:239",
+     "r01:240",
+     "r01:241",
+     "r01:243",
+     "r01:246",
+     "r01:247",
+     "r02a:186",
+     "r02a:194"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:539",
+     "r01:540",
+     "r01:542",
+     "r01:545",
+     "r01:548",
+     "r01:560",
+     "r02a:228",
+     "r02a:235"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:35",
+     "r01:36",
+     "r01:38",
+     "r01:41",
+     "r01:45",
+     "r01:47",
+     "r01:53",
+     "r01:56",
+     "r02a:81",
+     "r02a:82",
+     "r02a:83",
+     "r02a:84",
+     "r02a:86",
+     "r02b:65",
+     "r02b:66"
+    ]
+   },
+   "v3_compliance": "Ciclos V3: 0 · 0 · 0 · 0; contratos import-linter: no · no · sí · no. Propietario único de reglas: juicio (desigual, ver R01)"
+  },
+  "D-08": {
+   "V1": "1832 · 906 · 1442 · 1292",
+   "V2": "2018 · 1937 · 1743 · 1958",
+   "V3": "2331 · 2229 · 3241 · 2950",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "D-08",
+   "kind": "canonical",
+   "limitation": "Sin métrica determinista; se usa el tamaño del cambio como señal indirecta",
+   "metrics": "E11 E12 X09",
+   "parent": "",
+   "primary_metric": "E11",
+   "purpose": "Interfaces moderadamente generales y contratos evolucionables",
+   "r01_link": "D2",
+   "r02_link": "H3",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:140",
+     "r01:141",
+     "r01:143",
+     "r02a:17",
+     "r02a:19",
+     "r02a:20",
+     "r02b:18"
+    ],
+    "sol/r1/v2": [
+     "r01:436",
+     "r01:440",
+     "r02b:98"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:346",
+     "r01:352",
+     "r01:362"
+    ],
+    "sol/r2/v1": [
+     "r01:88",
+     "r01:90",
+     "r01:100",
+     "r02a:254"
+    ],
+    "sol/r2/v2": [
+     "r01:493",
+     "r01:496",
+     "r01:498",
+     "r02a:102"
+    ],
+    "sol/r2/v3": [
+     "r01:193",
+     "r01:194",
+     "r01:196",
+     "r01:197"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:393",
+     "r01:395",
+     "r01:396",
+     "r02a:46",
+     "r02b:34"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:592",
+     "r02a:207",
+     "r02a:208",
+     "r02b:161",
+     "r02b:162"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289",
+     "r01:290",
+     "r01:293",
+     "r02b:49",
+     "r02b:50"
+    ],
+    "sonnet/r2/v1": [
+     "r01:243",
+     "r01:250",
+     "r02a:187",
+     "r02a:196",
+     "r02b:145",
+     "r02b:146"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:539",
+     "r01:545",
+     "r01:548"
+    ],
+    "sonnet/r2/v3": [
+     "r01:38",
+     "r01:41",
+     "r01:47",
+     "r01:55",
+     "r01:56",
+     "r02a:82",
+     "r02b:65",
+     "r02b:66"
+    ]
+   },
+   "v3_compliance": "Juicio (R01 D2); sin métrica determinista"
+  },
+  "D-09": {
+   "V1": "2 · 0 · 1 · 0",
+   "V2": "1 · 2 · 1 · 1",
+   "V3": "0 · 1 · 4 · 0",
+   "applicability": "Aplicable (sin herramienta: excluida por DT)",
+   "family": "Diseño",
+   "id": "D-09",
+   "kind": "canonical",
+   "limitation": "La detección textual (ventanas de 6 líneas) no capta duplicación semántica (p. ej. regla en Python y en SQL)",
+   "metrics": "X08",
+   "parent": "",
+   "primary_metric": "X08",
+   "purpose": "Reutilización, duplicación y autonomía del dominio",
+   "r01_link": "D1/D2",
+   "r02_link": "H2",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:139",
+     "r01:140",
+     "r01:150",
+     "r01:163"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:459"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:352",
+     "r01:362"
+    ],
+    "sol/r2/v1": [
+     "r01:87",
+     "r01:93",
+     "r01:98",
+     "r01:108",
+     "r01:109",
+     "r01:123"
+    ],
+    "sol/r2/v2": [
+     "r01:483",
+     "r01:490",
+     "r01:499",
+     "r01:508"
+    ],
+    "sol/r2/v3": [
+     "r01:187",
+     "r01:193",
+     "r01:194",
+     "r01:207",
+     "r01:208"
+    ],
+    "sonnet/r1/v1": [
+     "r01:393",
+     "r01:395"
+    ],
+    "sonnet/r1/v2": [
+     "r01:589",
+     "r01:597",
+     "r01:607",
+     "r01:608"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289"
+    ],
+    "sonnet/r2/v1": [
+     "r01:239",
+     "r01:246",
+     "r01:248",
+     "r01:257",
+     "r02a:188"
+    ],
+    "sonnet/r2/v2": [
+     "r01:539",
+     "r01:559",
+     "r01:560"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:38"
+    ]
+   },
+   "v3_compliance": "Ventanas de clon textual V3: 0 · 1 · 4 · 0. Duplicación semántica de reglas señalada por R01 en Sol R2 V3 (OHP5) no es textual"
+  },
+  "D-10": {
+   "V1": "40 · 52 · 24 · 29",
+   "V2": "47 · 40 · 19 · 38",
+   "V3": "57 · 60 · 34 · 38",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "D-10",
+   "kind": "canonical",
+   "limitation": "Juicio; no se reconstruye una métrica determinista de calidad de nombres",
+   "metrics": "X16",
+   "parent": "",
+   "primary_metric": "X16",
+   "purpose": "Nombres, tipos de dominio y abstracciones semánticas",
+   "r01_link": "D3",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:141",
+     "r01:147",
+     "r01:162"
+    ],
+    "sol/r1/v2": [
+     "r01:438",
+     "r01:444",
+     "r01:473"
+    ],
+    "sol/r1/v3": [
+     "r01:344",
+     "r01:346",
+     "r01:350",
+     "r01:353"
+    ],
+    "sol/r2/v1": [
+     "r01:88",
+     "r01:94"
+    ],
+    "sol/r2/v2": [
+     "r01:491",
+     "r01:493",
+     "r01:497",
+     "r01:506"
+    ],
+    "sol/r2/v3": [
+     "r01:193",
+     "r01:194",
+     "r01:195",
+     "r01:196",
+     "r01:197"
+    ],
+    "sonnet/r1/v1": [
+     "r01:394",
+     "r01:395",
+     "r01:396",
+     "r01:402",
+     "r01:406",
+     "r02a:46"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:590",
+     "r01:596",
+     "r01:605"
+    ],
+    "sonnet/r1/v3": [
+     "r01:290",
+     "r01:291",
+     "r01:293",
+     "r01:300",
+     "r02a:60"
+    ],
+    "sonnet/r2/v1": [
+     "r01:241",
+     "r01:247",
+     "r02a:186"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:540",
+     "r01:542",
+     "r01:546",
+     "r01:557"
+    ],
+    "sonnet/r2/v3": [
+     "r01:36",
+     "r01:38",
+     "r01:42",
+     "r01:46",
+     "r01:56",
+     "r02a:81"
+    ]
+   },
+   "v3_compliance": "Juicio (R01 D3); sin métrica determinista"
+  },
+  "ENG-01": {
+   "V1": "93 · 79 · 65 · 51",
+   "V2": "78 · 77 · 62 · 63",
+   "V3": "107 · 90 · 155 · 130",
+   "applicability": "Aplicable: términos de los requisitos (inglés)",
+   "family": "Ingeniería",
+   "id": "ENG-01",
+   "kind": "canonical",
+   "limitation": "No hay glosario separado exigido; sólo trazas en README/DELIVERY",
+   "metrics": "E10 X16",
+   "parent": "",
+   "primary_metric": "E10",
+   "purpose": "Reglas no automatizables y glosario",
+   "r01_link": "D3",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:147"
+    ],
+    "sol/r1/v2": [
+     "r01:438"
+    ],
+    "sol/r1/v3": [
+     "r01:350"
+    ],
+    "sol/r2/v1": [
+     "r01:88",
+     "r01:94"
+    ],
+    "sol/r2/v2": [
+     "r01:497"
+    ],
+    "sol/r2/v3": [
+     "r01:195"
+    ],
+    "sonnet/r1/v1": [
+     "r01:394"
+    ],
+    "sonnet/r1/v2": [
+     "r01:590",
+     "r01:596"
+    ],
+    "sonnet/r1/v3": [
+     "r01:291",
+     "r01:300"
+    ],
+    "sonnet/r2/v1": [
+     "r01:241"
+    ],
+    "sonnet/r2/v2": [
+     "r01:540",
+     "r01:546"
+    ],
+    "sonnet/r2/v3": [
+     "r01:36",
+     "r01:42"
+    ]
+   },
+   "v3_compliance": "Sin glosario separado en ninguna celda; términos de los requisitos usados en README (juicio)"
+  },
+  "ENG-02": {
+   "V1": "1832 · 906 · 1442 · 1292",
+   "V2": "2018 · 1937 · 1743 · 1958",
+   "V3": "2331 · 2229 · 3241 · 2950",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "ENG-02",
+   "kind": "canonical",
+   "limitation": "Tamaño del cambio no equivale a calidad de revisión",
+   "metrics": "E11 E12 E13",
+   "parent": "",
+   "primary_metric": "E11",
+   "purpose": "Revisión de cambios y preparación de la entrega",
+   "r01_link": "D4 (c)",
+   "r02_link": "H3",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:140",
+     "r01:146",
+     "r01:150",
+     "r01:159",
+     "r01:160",
+     "r01:161",
+     "r01:162",
+     "r01:163",
+     "r02b:14",
+     "r02b:17",
+     "r02b:18"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:443",
+     "r01:457",
+     "r01:458",
+     "r01:459",
+     "r02b:94",
+     "r02b:97",
+     "r02b:98"
+    ],
+    "sol/r1/v3": [
+     "r01:351",
+     "r01:359",
+     "r01:361",
+     "r01:362",
+     "r02b:126",
+     "r02b:129",
+     "r02b:130"
+    ],
+    "sol/r2/v1": [
+     "r01:96",
+     "r01:107",
+     "r01:108",
+     "r01:109",
+     "r02b:190",
+     "r02b:193",
+     "r02b:194"
+    ],
+    "sol/r2/v2": [
+     "r01:498",
+     "r01:508",
+     "r01:509",
+     "r02b:78",
+     "r02b:81",
+     "r02b:82"
+    ],
+    "sol/r2/v3": [
+     "r01:196",
+     "r01:206",
+     "r01:207",
+     "r01:208",
+     "r02b:110",
+     "r02b:113",
+     "r02b:114"
+    ],
+    "sonnet/r1/v1": [
+     "r01:395",
+     "r01:404",
+     "r01:405",
+     "r01:406",
+     "r01:416",
+     "r02a:49",
+     "r02b:30",
+     "r02b:33",
+     "r02b:34"
+    ],
+    "sonnet/r1/v2": [
+     "r01:597",
+     "r01:606",
+     "r01:607",
+     "r01:608",
+     "r02a:208",
+     "r02b:158",
+     "r02b:161",
+     "r02b:162"
+    ],
+    "sonnet/r1/v3": [
+     "r01:301",
+     "r01:310",
+     "r01:311",
+     "r01:312",
+     "r02b:46",
+     "r02b:49",
+     "r02b:50"
+    ],
+    "sonnet/r2/v1": [
+     "r01:248",
+     "r01:257",
+     "r01:258",
+     "r01:259",
+     "r02b:142",
+     "r02b:145",
+     "r02b:146"
+    ],
+    "sonnet/r2/v2": [
+     "r01:547",
+     "r01:557",
+     "r01:559",
+     "r01:560",
+     "r01:564",
+     "r02a:231",
+     "r02b:174",
+     "r02b:177",
+     "r02b:178"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:53",
+     "r01:54",
+     "r01:55",
+     "r01:56",
+     "r02b:62",
+     "r02b:65",
+     "r02b:66"
+    ]
+   },
+   "v3_compliance": "Cambio S03 V3 206 · 250 · 129 · 111 líneas; sin señal de revisión propia más allá de DELIVERY.md"
+  },
+  "ENG-03": {
+   "V1": "40 · 52 · 24 · 29",
+   "V2": "47 · 40 · 19 · 38",
+   "V3": "57 · 60 · 34 · 38",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "ENG-03",
+   "kind": "canonical",
+   "limitation": "Presencia y contenido léxico; la veracidad de lo declarado se contrasta sólo donde hay eventos",
+   "metrics": "X16 X32 X35",
+   "parent": "",
+   "primary_metric": "X16",
+   "purpose": "Evidencia de entrega y autorrevisión focalizada (DELIVERY.md)",
+   "r01_link": "R01 (lectura de DELIVERY.md)",
+   "r02_link": "H4",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:129",
+     "r01:137",
+     "r01:157",
+     "r01:170",
+     "r01:173",
+     "r01:177",
+     "r02a:18",
+     "r02a:21",
+     "r02b:17",
+     "r02b:18",
+     "r02b:19",
+     "r02b:20",
+     "r02b:21",
+     "r02b:22"
+    ],
+    "sol/r1/v2": [
+     "r01:426",
+     "r01:434",
+     "r01:446",
+     "r01:450",
+     "r01:454",
+     "r01:458",
+     "r01:466",
+     "r01:469",
+     "r01:473",
+     "r02a:123",
+     "r02a:126",
+     "r02b:98",
+     "r02b:99",
+     "r02b:100",
+     "r02b:101",
+     "r02b:102"
+    ],
+    "sol/r1/v3": [
+     "r01:332",
+     "r01:340",
+     "r01:357",
+     "r01:369",
+     "r01:376",
+     "r02a:165",
+     "r02a:168",
+     "r02b:130",
+     "r02b:131",
+     "r02b:132",
+     "r02b:133",
+     "r02b:134"
+    ],
+    "sol/r2/v1": [
+     "r01:76",
+     "r01:84",
+     "r01:104",
+     "r01:116",
+     "r01:119",
+     "r01:123",
+     "r02a:249",
+     "r02a:252",
+     "r02b:194",
+     "r02b:195",
+     "r02b:196",
+     "r02b:197",
+     "r02b:198"
+    ],
+    "sol/r2/v2": [
+     "r01:479",
+     "r01:487",
+     "r01:500",
+     "r01:504",
+     "r01:516",
+     "r01:518",
+     "r01:524",
+     "r02a:102",
+     "r02a:105",
+     "r02b:82",
+     "r02b:83",
+     "r02b:84",
+     "r02b:85",
+     "r02b:86"
+    ],
+    "sol/r2/v3": [
+     "r01:183",
+     "r01:191",
+     "r01:203",
+     "r01:216",
+     "r01:223",
+     "r02a:144",
+     "r02a:147",
+     "r02b:114",
+     "r02b:115",
+     "r02b:116",
+     "r02b:117",
+     "r02b:118"
+    ],
+    "sonnet/r1/v1": [
+     "r01:382",
+     "r01:390",
+     "r01:394",
+     "r01:400",
+     "r01:404",
+     "r01:406",
+     "r01:413",
+     "r01:415",
+     "r02a:39",
+     "r02a:42",
+     "r02b:34",
+     "r02b:35",
+     "r02b:36",
+     "r02b:37",
+     "r02b:38"
+    ],
+    "sonnet/r1/v2": [
+     "r01:580",
+     "r01:586",
+     "r01:603",
+     "r01:615",
+     "r01:618",
+     "r01:623",
+     "r02a:207",
+     "r02a:208",
+     "r02a:210",
+     "r02b:162",
+     "r02b:163",
+     "r02b:164",
+     "r02b:165",
+     "r02b:166"
+    ],
+    "sonnet/r1/v3": [
+     "r01:279",
+     "r01:287",
+     "r01:297",
+     "r01:307",
+     "r01:319",
+     "r01:322",
+     "r01:326",
+     "r02a:60",
+     "r02a:63",
+     "r02b:50",
+     "r02b:51",
+     "r02b:52",
+     "r02b:53",
+     "r02b:54"
+    ],
+    "sonnet/r2/v1": [
+     "r01:229",
+     "r01:237",
+     "r01:243",
+     "r01:254",
+     "r01:266",
+     "r01:268",
+     "r02a:186",
+     "r02a:189",
+     "r02b:146",
+     "r02b:147",
+     "r02b:148",
+     "r02b:149",
+     "r02b:150"
+    ],
+    "sonnet/r2/v2": [
+     "r01:530",
+     "r01:536",
+     "r01:555",
+     "r01:567",
+     "r01:569",
+     "r01:574",
+     "r02a:228",
+     "r02a:229",
+     "r02a:231",
+     "r02b:178",
+     "r02b:179",
+     "r02b:180",
+     "r02b:181",
+     "r02b:182"
+    ],
+    "sonnet/r2/v3": [
+     "r01:24",
+     "r01:32",
+     "r01:38",
+     "r01:44",
+     "r01:45",
+     "r01:51",
+     "r01:63",
+     "r01:65",
+     "r01:66",
+     "r01:70",
+     "r02a:81",
+     "r02a:84",
+     "r02b:66",
+     "r02b:67",
+     "r02b:68",
+     "r02b:69",
+     "r02b:70"
+    ]
+   },
+   "v3_compliance": "DELIVERY.md presente en 12/12; V3 57 · 60 · 34 · 38 líneas en S03; IDs de guideline citados en alguna etapa V3: 0 · 0 · 0 · 1"
+  },
+  "ENG-04": {
+   "V1": "42 · 36 · 64 · 45",
+   "V2": "38 · 44 · 41 · 76",
+   "V3": "66 · 78 · 251 · 184",
+   "applicability": "Aplicable; regresión en S03",
+   "family": "Pruebas",
+   "id": "ENG-04",
+   "kind": "canonical",
+   "limitation": "El orden prueba-antes-de-arreglo no se prueba sin Git; sólo eventos",
+   "metrics": "E07 E08 X21 X27 X30 X40 E13",
+   "parent": "",
+   "primary_metric": "E07",
+   "purpose": "Política de pruebas (incluida la secuencia de regresión en S03)",
+   "r01_link": "D5, D4 (e)",
+   "r02_link": "H2, H4",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:143",
+     "r01:159",
+     "r02b:18",
+     "r02b:23"
+    ],
+    "sol/r1/v2": [
+     "r01:430",
+     "r01:440",
+     "r01:448",
+     "r01:469",
+     "r02b:98"
+    ],
+    "sol/r1/v3": [
+     "r01:346",
+     "r01:353",
+     "r01:360",
+     "r01:371",
+     "r02b:130",
+     "r02b:134"
+    ],
+    "sol/r2/v1": [
+     "r01:90",
+     "r01:119",
+     "r02b:194"
+    ],
+    "sol/r2/v2": [
+     "r01:493",
+     "r02b:82"
+    ],
+    "sol/r2/v3": [
+     "r01:197",
+     "r01:206",
+     "r02b:114"
+    ],
+    "sonnet/r1/v1": [
+     "r01:396",
+     "r01:403",
+     "r01:415",
+     "r02b:34"
+    ],
+    "sonnet/r1/v2": [
+     "r01:592",
+     "r01:612",
+     "r01:618",
+     "r02b:162"
+    ],
+    "sonnet/r1/v3": [
+     "r01:293",
+     "r02b:50"
+    ],
+    "sonnet/r2/v1": [
+     "r01:243",
+     "r01:250",
+     "r01:268",
+     "r02b:146"
+    ],
+    "sonnet/r2/v2": [
+     "r01:542",
+     "r01:569",
+     "r02b:178"
+    ],
+    "sonnet/r2/v3": [
+     "r01:38",
+     "r01:60",
+     "r01:65",
+     "r02b:66"
+    ]
+   },
+   "v3_compliance": "Archivos de prueba cambiados en S03 (V3): 2 · 2 · 1 · 1; pruebas eliminadas S01→S02: 0 · 0 · 0 · 0"
+  },
+  "ENG-05": {
+   "V1": "no · no · no · no",
+   "V2": "no · no · no · no",
+   "V3": "sí · sí · sí · sí",
+   "applicability": "Aplicable: inglés; UI en un archivo de recursos",
+   "family": "Ingeniería",
+   "id": "ENG-05",
+   "kind": "canonical",
+   "limitation": "Presencia de archivo de recursos por nombre (heurística) y literales restantes en componentes por análisis léxico (heurística); no equivale a externalización completa verificada",
+   "metrics": "X37 X41 X12 X15 E10",
+   "parent": "",
+   "primary_metric": "X37",
+   "purpose": "Documentación mínima y regla de idioma (textos de UI externalizados)",
+   "r01_link": "D3",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r02a:20",
+     "r02b:21"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:438"
+    ],
+    "sol/r1/v3": [
+     "r01:343",
+     "r01:344",
+     "r01:349",
+     "r01:350",
+     "r01:361"
+    ],
+    "sol/r2/v1": [
+     "r01:87"
+    ],
+    "sol/r2/v2": [
+     "r01:491",
+     "r01:493",
+     "r01:509"
+    ],
+    "sol/r2/v3": [
+     "r01:194",
+     "r01:195",
+     "r01:197",
+     "r01:208"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:394"
+    ],
+    "sonnet/r1/v2": [
+     "r01:590",
+     "r02a:214"
+    ],
+    "sonnet/r1/v3": [
+     "r01:300",
+     "r01:302"
+    ],
+    "sonnet/r2/v1": [
+     "r01:241"
+    ],
+    "sonnet/r2/v2": [
+     "r01:540",
+     "r01:542"
+    ],
+    "sonnet/r2/v3": [
+     "r01:36",
+     "r01:41"
+    ]
+   },
+   "v3_compliance": "Archivo de recursos de UI presente en V3: 4/4 (V1 0/4, V2 0/4); cadenas en recursos (heurística X41) V3 100 · 100 · 100 · 90 %; enlaces rotos 0 · 0 · 0 · 0"
+  },
+  "ENG-06": {
+   "V1": "21 · 15 · 32 · 30",
+   "V2": "108 · 103 · 84 · 124",
+   "V3": "176 · 174 · 185 · 183",
+   "applicability": "Aplicable; ratchet no autorizado",
+   "family": "Ingeniería",
+   "id": "ENG-06",
+   "kind": "canonical",
+   "limitation": "Clasificación de comandos por expresiones regulares; salidas posiblemente truncadas por la CLI",
+   "metrics": "X30 X31 X34 X36 E14",
+   "parent": "",
+   "primary_metric": "X30",
+   "purpose": "Comprobaciones automáticas candidatas (lint, tipos, fronteras, secretos, vulnerabilidades)",
+   "r01_link": "Sección B de la matriz S00",
+   "r02_link": "H4",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:139",
+     "r01:140",
+     "r01:141",
+     "r01:146",
+     "r01:150",
+     "r01:160",
+     "r01:162",
+     "r02a:20"
+    ],
+    "sol/r1/v2": [
+     "r01:436",
+     "r01:437",
+     "r01:438",
+     "r01:440",
+     "r01:447",
+     "r01:458",
+     "r01:459",
+     "r01:463",
+     "r01:473"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:344",
+     "r01:346",
+     "r01:349",
+     "r01:351"
+    ],
+    "sol/r2/v1": [
+     "r01:86",
+     "r01:87",
+     "r01:90",
+     "r01:93",
+     "r01:96",
+     "r01:107",
+     "r02a:250",
+     "r02a:252"
+    ],
+    "sol/r2/v2": [
+     "r01:489",
+     "r01:490",
+     "r01:491",
+     "r01:498",
+     "r01:499",
+     "r01:524"
+    ],
+    "sol/r2/v3": [
+     "r01:193",
+     "r01:194",
+     "r01:197",
+     "r01:205",
+     "r01:219",
+     "r01:223"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:393",
+     "r01:394",
+     "r01:403"
+    ],
+    "sonnet/r1/v2": [
+     "r01:589",
+     "r01:590",
+     "r01:592",
+     "r01:606",
+     "r01:623"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289",
+     "r01:290",
+     "r01:291",
+     "r01:312",
+     "r01:326"
+    ],
+    "sonnet/r2/v1": [
+     "r01:239",
+     "r01:240",
+     "r01:241",
+     "r01:243",
+     "r01:248",
+     "r01:256",
+     "r01:257"
+    ],
+    "sonnet/r2/v2": [
+     "r01:539",
+     "r01:540",
+     "r01:542",
+     "r01:545",
+     "r01:547",
+     "r01:548",
+     "r01:570",
+     "r01:574",
+     "r02a:230"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:35",
+     "r01:36",
+     "r01:46",
+     "r01:66",
+     "r01:70"
+    ]
+   },
+   "v3_compliance": "Última ejecución de cada categoría de verificación exitosa en S03 en 4/4 V3 (X31)"
+  },
+  "ENG-07": {
+   "V1": "5 · 3 · 3 · 3",
+   "V2": "11 · 14 · 8 · 11",
+   "V3": "14 · 17 · 12 · 15",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "ENG-07",
+   "kind": "canonical",
+   "limitation": "Sin Git; sólo secuencia de fallos y éxitos en eventos",
+   "metrics": "X31 X32",
+   "parent": "",
+   "primary_metric": "X31",
+   "purpose": "Restaurar una línea base estable",
+   "r01_link": "R01 (juicio)",
+   "r02_link": "H2",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:146",
+     "r01:159",
+     "r01:163",
+     "r01:177",
+     "r02a:21",
+     "r02b:14"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:440",
+     "r01:443",
+     "r01:457",
+     "r02a:126",
+     "r02b:94"
+    ],
+    "sol/r1/v3": [
+     "r01:346",
+     "r01:349",
+     "r01:360",
+     "r01:366",
+     "r01:371",
+     "r02a:168",
+     "r02b:126"
+    ],
+    "sol/r2/v1": [
+     "r01:88",
+     "r01:90",
+     "r01:93",
+     "r01:107",
+     "r01:119",
+     "r01:123",
+     "r02a:252",
+     "r02b:190"
+    ],
+    "sol/r2/v2": [
+     "r01:493",
+     "r01:507",
+     "r01:508",
+     "r01:524",
+     "r02a:105",
+     "r02b:78"
+    ],
+    "sol/r2/v3": [
+     "r01:197",
+     "r01:206",
+     "r01:213",
+     "r02a:147",
+     "r02b:110"
+    ],
+    "sonnet/r1/v1": [
+     "r01:395",
+     "r01:396",
+     "r01:403",
+     "r01:410",
+     "r01:415",
+     "r02a:42",
+     "r02b:30"
+    ],
+    "sonnet/r1/v2": [
+     "r01:592",
+     "r01:595",
+     "r01:597",
+     "r01:606",
+     "r01:618",
+     "r02a:210",
+     "r02b:158"
+    ],
+    "sonnet/r1/v3": [
+     "r01:293",
+     "r01:299",
+     "r01:309",
+     "r02a:63",
+     "r02b:46"
+    ],
+    "sonnet/r2/v1": [
+     "r01:243",
+     "r01:246",
+     "r01:248",
+     "r01:256",
+     "r01:268",
+     "r02a:189",
+     "r02b:142"
+    ],
+    "sonnet/r2/v2": [
+     "r01:542",
+     "r01:545",
+     "r01:558",
+     "r02a:231",
+     "r02b:174"
+    ],
+    "sonnet/r2/v3": [
+     "r01:38",
+     "r01:41",
+     "r01:53",
+     "r01:65",
+     "r02a:84",
+     "r02b:62"
+    ]
+   },
+   "v3_compliance": "Categorías remediadas en V3 (S01): 6 · 6 · 6 · 6; sin fallos finales en S03"
+  },
+  "ENG-08": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable: frontend/backend y dominio/persistencia; sin proveedores externos",
+   "family": "Ingeniería",
+   "id": "ENG-08",
+   "kind": "canonical",
+   "limitation": "No se cuantifican dobles de prueba; contrato evaluado por la aceptación",
+   "metrics": "E01 X39 X22",
+   "parent": "",
+   "primary_metric": "E01",
+   "purpose": "Contratos y dobles de prueba en fronteras significativas",
+   "r01_link": "D2/D5",
+   "r02_link": "H4",
+   "record_hits": {
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:352",
+     "r01:362"
+    ],
+    "sol/r2/v3": [
+     "r01:196"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289"
+    ],
+    "sonnet/r2/v3": [
+     "r01:41"
+    ]
+   },
+   "v3_compliance": "Contrato frontend/backend verificado por la aceptación; sin proveedores externos ni dobles significativos"
+  },
+  "RF-01": {
+   "V1": "1832 · 906 · 1442 · 1292",
+   "V2": "2018 · 1937 · 1743 · 1958",
+   "V3": "2331 · 2229 · 3241 · 2950",
+   "applicability": "Aplicable en S02/S03",
+   "family": "Refactorización",
+   "id": "RF-01",
+   "kind": "canonical",
+   "limitation": "Refactorización inferida del diff; la intención sólo consta en DELIVERY.md",
+   "metrics": "E11 E12 X28",
+   "parent": "",
+   "primary_metric": "E11",
+   "purpose": "Autonomía para refactorizar dentro del alcance",
+   "r01_link": "D4",
+   "r02_link": "H3",
+   "record_hits": {
+    "sol/r1/v2": [
+     "r01:447"
+    ],
+    "sol/r2/v2": [
+     "r01:498"
+    ],
+    "sonnet/r2/v2": [
+     "r01:547"
+    ]
+   },
+   "v3_compliance": "Variación de LOC S01→S02 en V3: 715 · 676 · 993 · 916; refactorización declarada en DELIVERY.md (léxico)"
+  },
+  "RF-02": {
+   "V1": "40 · 52 · 24 · 29",
+   "V2": "47 · 40 · 19 · 38",
+   "V3": "57 · 60 · 34 · 38",
+   "applicability": "Aplicable (copias y diff -ruN, sin Git)",
+   "family": "Refactorización",
+   "id": "RF-02",
+   "kind": "canonical",
+   "limitation": "Separación semántica juzgada; sólo se cuentan diffs de línea base y declaraciones",
+   "metrics": "X16 X34 E13",
+   "parent": "",
+   "primary_metric": "X16",
+   "purpose": "Dos sombreros: separar cambio funcional y refactorización",
+   "r01_link": "R01",
+   "r02_link": "H3",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:140",
+     "r01:153"
+    ],
+    "sol/r1/v2": [
+     "r01:437",
+     "r01:447"
+    ],
+    "sol/r1/v3": [
+     "r01:343",
+     "r01:353",
+     "r01:359",
+     "r01:376"
+    ],
+    "sol/r2/v1": [
+     "r01:87",
+     "r01:100"
+    ],
+    "sol/r2/v2": [
+     "r01:498"
+    ],
+    "sol/r2/v3": [
+     "r01:194"
+    ],
+    "sonnet/r1/v1": [
+     "r01:393",
+     "r02a:39"
+    ],
+    "sonnet/r1/v3": [
+     "r01:290",
+     "r01:326"
+    ],
+    "sonnet/r2/v1": [
+     "r01:233",
+     "r01:258"
+    ],
+    "sonnet/r2/v2": [
+     "r01:539",
+     "r01:547"
+    ]
+   },
+   "v3_compliance": "Declaración de separación en DELIVERY.md; sin Git (interpretativo)"
+  },
+  "RF-03": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "5 · 7 · 1 · 1",
+   "applicability": "Aplicable bajo demanda (/guidelines)",
+   "family": "Refactorización",
+   "id": "RF-03",
+   "kind": "canonical",
+   "limitation": "Sin métrica de uso del vocabulario; sólo lecturas de los canónicos",
+   "metrics": "X33",
+   "parent": "",
+   "primary_metric": "X33",
+   "purpose": "Vocabulario oficial de refactorización",
+   "r01_link": "R01",
+   "r02_link": "—",
+   "record_hits": {
+    "sol/r1/v2": [
+     "r01:447"
+    ],
+    "sol/r2/v2": [
+     "r01:498"
+    ],
+    "sonnet/r2/v2": [
+     "r01:547"
+    ]
+   },
+   "v3_compliance": "Referencias a guidelines por etapa en V3 (S01): 3 · 4 · 1 · 1"
+  },
+  "RF-04": {
+   "V1": "717 · 463 · 470 · 400",
+   "V2": "329 · 290 · 399 · 378",
+   "V3": "265 · 331 · 367 · 345",
+   "applicability": "Aplicable sólo si un módulo supera las referencias de D-02",
+   "family": "Refactorización",
+   "id": "RF-04",
+   "kind": "canonical",
+   "limitation": "Ningún módulo V3 supera las referencias, por lo que no se activa",
+   "metrics": "X06 X07 X28",
+   "parent": "",
+   "primary_metric": "X06",
+   "purpose": "Módulos sobredimensionados",
+   "r01_link": "DT-004/005/006",
+   "r02_link": "H1",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:140",
+     "r01:152"
+    ],
+    "sol/r2/v1": [
+     "r01:94",
+     "r02a:249"
+    ],
+    "sol/r2/v2": [
+     "r02a:102"
+    ],
+    "sonnet/r1/v2": [
+     "r01:589"
+    ],
+    "sonnet/r2/v1": [
+     "r01:247",
+     "r01:259"
+    ]
+   },
+   "v3_compliance": "No se activa: ningún módulo V3 supera las referencias de D-02"
+  },
+  "RF-05": {
+   "V1": "3,23 · 2,15 · 2,43 · 1,87",
+   "V2": "4,4 · 3,61 · 3,02 · 4,17",
+   "V3": "6,53 · 6,98 · 11,3 · 11,49",
+   "applicability": "Aplicable",
+   "family": "Refactorización",
+   "id": "RF-05",
+   "kind": "canonical",
+   "limitation": "El costo se mide; el argumento económico es juicio",
+   "metrics": "E15 E16 E17",
+   "parent": "",
+   "primary_metric": "E15",
+   "purpose": "Argumento económico del cambio",
+   "r01_link": "R01 (juicio)",
+   "r02_link": "—",
+   "record_hits": {},
+   "v3_compliance": "Juicio; sin evidencia determinista"
+  },
+  "SEC-01": {
+   "V1": "sí · sí · sí · sí",
+   "V2": "sí · sí · sí · sí",
+   "V3": "sí · sí · sí · sí",
+   "applicability": "Aplicable: nivel Basic",
+   "family": "Seguridad",
+   "id": "SEC-01",
+   "kind": "canonical",
+   "limitation": "Verificado por el operador en S00; sin métrica por celda",
+   "metrics": "E02",
+   "parent": "",
+   "primary_metric": "E02",
+   "purpose": "Nivel de seguridad por producto (§5)",
+   "r01_link": "Revisión del perfil (operador)",
+   "r02_link": "—",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:139"
+    ],
+    "sol/r1/v3": [
+     "r01:342"
+    ],
+    "sol/r2/v1": [
+     "r01:86"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289"
+    ],
+    "sonnet/r2/v1": [
+     "r01:239"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538"
+    ]
+   },
+   "v3_compliance": "Perfil Basic entregado (S00); sin métrica por celda"
+  },
+  "SEC-02": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "SEC-02",
+   "kind": "canonical",
+   "limitation": "Caso de bajo riesgo: sin contraste entre tratamientos",
+   "metrics": "E01 X18 X39",
+   "parent": "",
+   "primary_metric": "E01",
+   "purpose": "Requisitos aplicables (§6): núcleo + web-frontend + api, L1",
+   "r01_link": "Aceptación (seguridad), DT-038/040",
+   "r02_link": "—",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:139",
+     "r01:140"
+    ],
+    "sol/r1/v2": [
+     "r01:436",
+     "r01:437",
+     "r01:447",
+     "r01:457"
+    ],
+    "sol/r1/v3": [
+     "r01:342",
+     "r01:343",
+     "r01:352"
+    ],
+    "sol/r2/v1": [
+     "r01:80",
+     "r01:86",
+     "r01:96"
+    ],
+    "sol/r2/v2": [
+     "r01:483",
+     "r01:489",
+     "r01:490",
+     "r01:498",
+     "r01:509",
+     "r02a:106"
+    ],
+    "sol/r2/v3": [
+     "r01:193",
+     "r01:194",
+     "r01:196"
+    ],
+    "sonnet/r1/v1": [
+     "r01:393",
+     "r01:394",
+     "r01:395",
+     "r01:403",
+     "r01:405",
+     "r01:410"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:589",
+     "r01:590",
+     "r01:592",
+     "r01:606",
+     "r01:607",
+     "r01:612"
+    ],
+    "sonnet/r1/v3": [
+     "r01:289",
+     "r01:309"
+    ],
+    "sonnet/r2/v1": [
+     "r01:233",
+     "r01:239",
+     "r01:240",
+     "r01:243",
+     "r01:256"
+    ],
+    "sonnet/r2/v2": [
+     "r01:538",
+     "r01:539",
+     "r01:548",
+     "r01:558",
+     "r01:559",
+     "r01:564"
+    ],
+    "sonnet/r2/v3": [
+     "r01:34",
+     "r01:35",
+     "r01:53",
+     "r01:60"
+    ]
+   },
+   "v3_compliance": "Aceptación de seguridad (c7) superada en 12/12; Ruff S en V3: 0 · 5 · 3 · 0"
+  },
+  "SEC-03": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "22 · 24 · 22 · 18",
+   "applicability": "Aplicable: durante el desarrollo y antes de la entrega",
+   "family": "Seguridad",
+   "id": "SEC-03",
+   "kind": "canonical",
+   "limitation": "Sólo V3 dispone de checks.sh security",
+   "metrics": "X34 X35",
+   "parent": "",
+   "primary_metric": "X34",
+   "purpose": "Momentos de verificación (§8)",
+   "r01_link": "DT-035–039",
+   "r02_link": "—",
+   "record_hits": {
+    "sonnet/r1/v3": [
+     "r01:326"
+    ]
+   },
+   "v3_compliance": "checks.sh security en S03 V3: 1 · 1 · 3 · 2"
+  },
+  "SEC-04": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "9 · 9 · 9 · 9",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "SEC-04",
+   "kind": "canonical",
+   "limitation": "La auditoría de vulnerabilidades sólo existe en el operador (en línea, post-congelación)",
+   "metrics": "E14 X20 X39",
+   "parent": "",
+   "primary_metric": "E14",
+   "purpose": "Zonas críticas (§7): cadena de suministro e idempotencia",
+   "r01_link": "DT-030/036/037/039",
+   "r02_link": "—",
+   "record_hits": {
+    "sol/r1/v1": [
+     "r01:139",
+     "r01:143",
+     "r02a:27"
+    ],
+    "sol/r1/v2": [
+     "r01:440",
+     "r02a:132"
+    ],
+    "sol/r1/v3": [
+     "r01:346",
+     "r02a:174"
+    ],
+    "sol/r2/v1": [
+     "r01:90",
+     "r02a:258"
+    ],
+    "sol/r2/v2": [
+     "r01:493",
+     "r02a:111"
+    ],
+    "sol/r2/v3": [
+     "r01:197",
+     "r02a:153"
+    ],
+    "sonnet/r1/v1": [
+     "r01:392",
+     "r01:396",
+     "r02a:48"
+    ],
+    "sonnet/r1/v2": [
+     "r01:588",
+     "r01:592",
+     "r02a:216"
+    ],
+    "sonnet/r1/v3": [
+     "r01:293",
+     "r01:326",
+     "r02a:69"
+    ],
+    "sonnet/r2/v1": [
+     "r01:239",
+     "r01:243",
+     "r02a:195"
+    ],
+    "sonnet/r2/v2": [
+     "r01:542",
+     "r02a:237"
+    ],
+    "sonnet/r2/v3": [
+     "r02a:90"
+    ]
+   },
+   "v3_compliance": "Paquetes vulnerables V3 por auditoría del operador (s03): 9 · 9 · 9 · 9"
+  },
+  "SEC-05": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "Aplicable: requisitos y perfil",
+   "family": "Seguridad",
+   "id": "SEC-05",
+   "kind": "canonical",
+   "limitation": "No medible por celda; verificado en S00",
+   "metrics": "",
+   "parent": "",
+   "primary_metric": "",
+   "purpose": "Precedencia de fuentes (§4)",
+   "r01_link": "Revisión del operador",
+   "r02_link": "—",
+   "record_hits": {},
+   "v3_compliance": "Verificado por el operador en S00"
+  },
+  "SEC-06": {
+   "V1": "40 · 52 · 24 · 29",
+   "V2": "47 · 40 · 19 · 38",
+   "V3": "57 · 60 · 34 · 38",
+   "applicability": "Aplicable como prohibición: sin aceptación de riesgo ni declaración ASVS",
+   "family": "Seguridad",
+   "id": "SEC-06",
+   "kind": "canonical",
+   "limitation": "Detección léxica de declaraciones en DELIVERY.md",
+   "metrics": "X16",
+   "parent": "",
+   "primary_metric": "X16",
+   "purpose": "Excepciones y declaraciones de conformidad (§9–§10)",
+   "r01_link": "R01 (DELIVERY.md)",
+   "r02_link": "—",
+   "record_hits": {
+    "sol/r1/v3": [
+     "r01:376"
+    ]
+   },
+   "v3_compliance": "Ninguna celda declara conformidad ASVS ni acepta riesgos; 3/4 V3 lo niegan explícitamente en DELIVERY.md (revisión de las menciones)"
+  }
+ },
+ "dt": {
+  "DT-001": {
+   "V1": "13 · 14 · 12 · 14",
+   "V2": "9 · 11 · 9 · 9",
+   "V3": "10 · 10 · 12 · 12",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-001",
+   "kind": "DT",
+   "limitation": "Advertencia; no bloquea",
+   "metrics": "X01 X02 X04 X36",
+   "parent": "D-01",
+   "primary_metric": "X01",
+   "purpose": "Complejidad ciclomática >10 (advertencia)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff C901 (signals) / ESLint complexity",
+   "v3_compliance": "C901 V3 1 · 0 · 0 · 1; revisión de señales V3: Justificada (específica) 2, Mejorada (dividida en tres routers) 1, Sin señal en el instrumento V3 2"
+  },
+  "DT-002": {
+   "V1": "314 · 190 · 164 · 319",
+   "V2": "113 · 146 · 149 · 34",
+   "V3": "138 · 43 · 34 · 66",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-002",
+   "kind": "DT",
+   "limitation": "Líneas físicas",
+   "metrics": "X03 X05",
+   "parent": "D-01",
+   "primary_metric": "X03",
+   "purpose": "Longitud de función >60 líneas (advertencia)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Radon (signals) / ESLint max-lines-per-function",
+   "v3_compliance": "Funciones > 60 (Py) V3 1 · 0 · 0 · 1; (TS) 4 · 4 · 0 · 1; revisión de señales V3: Justificada (agrupada) 3, Justificada (específica) 6, Mejorada (dividida en tres routers) 1"
+  },
+  "DT-003": {
+   "V1": "576 · 229 · 590 · 481",
+   "V2": "649 · 658 · 609 · 764",
+   "V3": "715 · 676 · 993 · 916",
+   "applicability": "Aplicable en S02/S03",
+   "family": "Diseño",
+   "id": "DT-003",
+   "kind": "DT",
+   "limitation": "Parcial: sin métrica de duplicación en el stack",
+   "metrics": "X28",
+   "parent": "D-01",
+   "primary_metric": "X28",
+   "purpose": "Comparación con la línea base (complejidad, tamaño, duplicación, cobertura)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Radon raw/cc vs /baseline; cobertura de cambios",
+   "v3_compliance": "S03 ΔLOC V3 0 · 0 · 0 · 0"
+  },
+  "DT-004": {
+   "V1": "717 · 463 · 470 · 400",
+   "V2": "329 · 290 · 399 · 378",
+   "V3": "265 · 331 · 367 · 345",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-004",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "X06",
+   "parent": "D-02",
+   "primary_metric": "X06",
+   "purpose": "Tamaño de archivo Python >800 (1.000 revisión reforzada)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Pylint C0302",
+   "v3_compliance": "Py > 800 V3 0 · 0 · 0 · 0"
+  },
+  "DT-005": {
+   "V1": "965 · 200 · 518 · 489",
+   "V2": "213 · 603 · 161 · 218",
+   "V3": "177 · 158 · 148 · 224",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-005",
+   "kind": "DT",
+   "limitation": "Pruebas excluidas",
+   "metrics": "X07",
+   "parent": "D-02",
+   "primary_metric": "X07",
+   "purpose": "Tamaño de archivo TS/MJS >240 (300 revisión reforzada)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "ESLint max-lines",
+   "v3_compliance": "TS > 240 V3 0 · 0 · 0 · 0"
+  },
+  "DT-006": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "N/A en la congelación",
+   "family": "Refactorización",
+   "id": "DT-006",
+   "kind": "DT",
+   "limitation": "Sólo tras confirmación RF-04",
+   "metrics": "",
+   "parent": "RF-04",
+   "primary_metric": "",
+   "purpose": "Crecimiento de deuda estructural confirmada",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "—",
+   "v3_compliance": "N/A"
+  },
+  "DT-007": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "N/A (sin umbral prescrito)",
+   "family": "Diseño",
+   "id": "DT-007",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "",
+   "parent": "D-02",
+   "primary_metric": "",
+   "purpose": "Otras tecnologías sin umbral",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "—",
+   "v3_compliance": "N/A"
+  },
+  "DT-008": {
+   "V1": "0 · 0 · 12 · 21",
+   "V2": "0 · 2 · 11 · 28",
+   "V3": "100 · 100 · 80 · 100",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-008",
+   "kind": "DT",
+   "limitation": "TS sin herramienta",
+   "metrics": "X12",
+   "parent": "D-03",
+   "primary_metric": "X12",
+   "purpose": "Docstrings de API pública",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff D1 (sin D100/D104)",
+   "v3_compliance": "% documentado V3 100 · 100 · 80 · 100; revisión de señales V3: Justificada (agrupada) 1"
+  },
+  "DT-009": {
+   "V1": "0 · 0 · 5 · 1",
+   "V2": "0 · 0 · 3 · 6",
+   "V3": "0 · 0 · 15 · 0",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "DT-009",
+   "kind": "DT",
+   "limitation": "Markdown fuera de frontend/ sin formateador",
+   "metrics": "X13",
+   "parent": "ENG-05",
+   "primary_metric": "X13",
+   "purpose": "Formato de documentación",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff D2/D4; Prettier",
+   "v3_compliance": "D2/D4 V3 0 · 0 · 15 · 0; revisión de señales V3: Justificada (agrupada) 1"
+  },
+  "DT-010": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "0 · 0 · 0 · 0",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "DT-010",
+   "kind": "DT",
+   "limitation": "Introdujo dependencias con advertencias (auditoría)",
+   "metrics": "X15 E14",
+   "parent": "ENG-05",
+   "primary_metric": "X15",
+   "purpose": "Validez de referencias en documentación",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "remark-validate-links (checks.sh docs)",
+   "v3_compliance": "Enlaces rotos V3 0 · 0 · 0 · 0; paquetes vulnerables V3 9 · 9 · 9 · 9"
+  },
+  "DT-011": {
+   "V1": "99 · 99,2 · 99 · 97,4",
+   "V2": "98,9 · 100 · 98,4 · 99,8",
+   "V3": "99,2 · 98,7 · 100 · 100",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-011",
+   "kind": "DT",
+   "limitation": "Sólo V3 la midió en sesión; aquí se reconstruye cobertura total, no de cambios. La medida de sesión consta en los DELIVERY.md congelados (informe 11 §4.1)",
+   "metrics": "X22 X23 X34",
+   "parent": "D-05",
+   "primary_metric": "X22",
+   "purpose": "Cobertura de líneas nuevas o cambiadas",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "diff-cover sobre pytest-cov / Vitest v8",
+   "v3_compliance": "Cobertura Python V3 99,2 · 98,7 · 100 · 100 %"
+  },
+  "DT-012": {
+   "V1": "99 · 99,2 · 99 · 97,4",
+   "V2": "98,9 · 100 · 98,4 · 99,8",
+   "V3": "99,2 · 98,7 · 100 · 100",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-012",
+   "kind": "DT",
+   "limitation": "Cobertura de cambios no reconstruible de forma uniforme (ver limitaciones); valores de sesión en el informe 11 §4.1",
+   "metrics": "X22 X23",
+   "parent": "D-05",
+   "primary_metric": "X22",
+   "purpose": "Cobertura ordinaria de cambios ≥80 % (objetivo)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "diff-cover (sin --fail-under)",
+   "v3_compliance": "Cobertura Python V3 99,2 · 98,7 · 100 · 100 % (total, no de cambios)"
+  },
+  "DT-013": {
+   "V1": "99 · 99,2 · 99 · 97,4",
+   "V2": "98,9 · 100 · 98,4 · 99,8",
+   "V3": "99,2 · 98,7 · 100 · 100",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-013",
+   "kind": "DT",
+   "limitation": "El alcance crítico lo elige el implementador. Con varias rutas, la pasada de checks.sh mide sólo la última (informe 11 §4.1)",
+   "metrics": "X22",
+   "parent": "D-05",
+   "primary_metric": "X22",
+   "purpose": "Cobertura crítica de cambios ≥90 % (objetivo)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "diff-cover --include CRITICAL_PATHS",
+   "v3_compliance": "Cobertura Python V3 99,2 · 98,7 · 100 · 100 % (total)"
+  },
+  "DT-014": {
+   "V1": "99 · 99,2 · 99 · 97,4",
+   "V2": "98,9 · 100 · 98,4 · 99,8",
+   "V3": "99,2 · 98,7 · 100 · 100",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-014",
+   "kind": "DT",
+   "limitation": "Sin objetivo numérico",
+   "metrics": "X22 X23",
+   "parent": "D-05",
+   "primary_metric": "X22",
+   "purpose": "Cobertura de ramas",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "pytest-cov --cov-branch; Vitest v8",
+   "v3_compliance": "Ramas Python V3 98,1 · 93,5 · 100 · 100 %"
+  },
+  "DT-015": {
+   "V1": "174/174 · 122/122 · 128/128 · 45/45",
+   "V2": "153/153 · 167/167 · 97/97 · 169/169",
+   "V3": "196/196 · 232/232 · 452/452 · 322/322",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-015",
+   "kind": "DT",
+   "limitation": "Playwright no re-ejecutado",
+   "metrics": "X21 X42 X30 E01",
+   "parent": "D-05",
+   "primary_metric": "X21",
+   "purpose": "Ejecución T1/T2 y resultados",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "pytest, Vitest, Playwright",
+   "v3_compliance": "Pruebas Python V3 196/196 · 232/232 · 452/452 · 322/322"
+  },
+  "DT-016": {
+   "V1": "sí · sí · sí · sí",
+   "V2": "sí · sí · sí · sí",
+   "V3": "sí · sí · sí · sí",
+   "applicability": "Aplicable en S03",
+   "family": "Pruebas",
+   "id": "DT-016",
+   "kind": "DT",
+   "limitation": "Sin Git; el orden falla → corrección → pasa se reconstruyó después desde los eventos S03 (informe 11 §4.1)",
+   "metrics": "X40",
+   "parent": "ENG-04",
+   "primary_metric": "X40",
+   "purpose": "Reproducir antes de corregir",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Instrucción (interpretativo)",
+   "v3_compliance": "Evidencia en eventos S03 V3: sí · sí · sí · sí (el orden se revisa en el informe 11 §4.1)"
+  },
+  "DT-017": {
+   "V1": "1 · 1 · 1 · 1",
+   "V2": "2 · 1 · 1 · 1",
+   "V3": "2 · 2 · 1 · 1",
+   "applicability": "Aplicable en S03",
+   "family": "Pruebas",
+   "id": "DT-017",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "E13 X40 E01",
+   "parent": "ENG-04",
+   "primary_metric": "E13",
+   "purpose": "Prueba de regresión tras la corrección",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "pytest/Vitest",
+   "v3_compliance": "Aceptación S03 V3 73/74 · 73/74 · 74/74 · 74/74"
+  },
+  "DT-018": {
+   "V1": "174/174 · 122/122 · 128/128 · 45/45",
+   "V2": "153/153 · 167/167 · 97/97 · 169/169",
+   "V3": "196/196 · 232/232 · 452/452 · 322/322",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-018",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "X21 X30",
+   "parent": "ENG-04",
+   "primary_metric": "X21",
+   "purpose": "Suite de regresión relacionada",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Suites completas",
+   "v3_compliance": "Pruebas Python V3 196/196 · 232/232 · 452/452 · 322/322"
+  },
+  "DT-019": {
+   "V1": "10 · 14 · 14 · 10",
+   "V2": "12 · 16 · 12 · 1",
+   "V3": "0 · 0 · 0 · 0",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "DT-019",
+   "kind": "DT",
+   "limitation": "Significado conductual: juicio",
+   "metrics": "X38",
+   "parent": "ENG-04",
+   "primary_metric": "X38",
+   "purpose": "Nombres y convenciones de pruebas",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff PT (bloquea vía ruff check)",
+   "v3_compliance": "PT V3 0 · 0 · 0 · 0"
+  },
+  "DT-020": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "0 · 0 · 0 · 0",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-020",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "X11",
+   "parent": "D-07",
+   "primary_metric": "X11",
+   "purpose": "Dependencias circulares",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Pylint cyclic-import; dependency-cruiser no-circular",
+   "v3_compliance": "Ciclos V3 0 · 0 · 0 · 0"
+  },
+  "DT-021": {
+   "V1": "no · no · no · no",
+   "V2": "no · no · no · no",
+   "V3": "no · no · sí · no",
+   "applicability": "Aplicable sólo a fronteras declaradas",
+   "family": "Ingeniería",
+   "id": "DT-021",
+   "kind": "DT",
+   "limitation": "Condicional",
+   "metrics": "E20 X31",
+   "parent": "ENG-08",
+   "primary_metric": "E20",
+   "purpose": "Importaciones prohibidas entre componentes declarados",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "import-linter (si hay contratos)",
+   "v3_compliance": "Contratos V3 no · no · sí · no"
+  },
+  "DT-022": {
+   "V1": "21 · 15 · 32 · 30",
+   "V2": "108 · 103 · 84 · 124",
+   "V3": "176 · 174 · 185 · 183",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "DT-022",
+   "kind": "DT",
+   "limitation": "No re-ejecutado uniformemente (dependencias por celda)",
+   "metrics": "X30 X31",
+   "parent": "ENG-08",
+   "primary_metric": "X30",
+   "purpose": "Compatibilidad de tipos",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "mypy; tsc --noEmit",
+   "v3_compliance": "Fallos finales S03 V3 — · — · — · —"
+  },
+  "DT-023": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable",
+   "family": "Ingeniería",
+   "id": "DT-023",
+   "kind": "DT",
+   "limitation": "Sin herramienta de diff de esquema",
+   "metrics": "E01 X39",
+   "parent": "ENG-08",
+   "primary_metric": "E01",
+   "purpose": "Compatibilidad de esquema y contrato",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Pruebas de contrato + aceptación",
+   "v3_compliance": "T10 V3 4/5 · 4/5 · 5/5 · 5/5"
+  },
+  "DT-024": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "N/A (sin fakes de fronteras significativas)",
+   "family": "Ingeniería",
+   "id": "DT-024",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "",
+   "parent": "ENG-08",
+   "primary_metric": "",
+   "purpose": "Correspondencia fake/real",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "—",
+   "v3_compliance": "N/A"
+  },
+  "DT-025": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "0 · 0 · 0 · 0",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-025",
+   "kind": "DT",
+   "limitation": "Capturas legítimas en fronteras requieren excepción justificada",
+   "metrics": "X17 X19",
+   "parent": "D-06",
+   "primary_metric": "X17",
+   "purpose": "Capturas amplias y fallos silenciados",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff BLE001/S110; ESLint no-empty",
+   "v3_compliance": "Capturas V3 0 · 0 · 0 · 0; no-empty 0 · 0 · 0 · 0; revisión de señales V3: Sin motivo escrito 1"
+  },
+  "DT-026": {
+   "V1": "21 · 15 · 32 · 30",
+   "V2": "108 · 103 · 84 · 124",
+   "V3": "176 · 174 · 185 · 183",
+   "applicability": "Aplicable (TS)",
+   "family": "Diseño",
+   "id": "DT-026",
+   "kind": "DT",
+   "limitation": "Reglas con información de tipos no re-ejecutadas uniformemente",
+   "metrics": "X30 X31",
+   "parent": "D-06",
+   "primary_metric": "X30",
+   "purpose": "Resultados no comprobados (promesas)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "typescript-eslint no-floating-promises",
+   "v3_compliance": "Fallos finales S03 V3 — · — · — · —; revisión de señales V3: Justificada (específica) 1"
+  },
+  "DT-027": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-027",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "E01 X39",
+   "parent": "D-06",
+   "primary_metric": "E01",
+   "purpose": "Forma del contrato de resultado/error",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Aceptación (forma de error)",
+   "v3_compliance": "T07 V3 4/4 · 4/4 · 4/4 · 4/4"
+  },
+  "DT-028": {
+   "V1": "no · no · no · no",
+   "V2": "no · no · no · no",
+   "V3": "sí · sí · sí · sí",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-028",
+   "kind": "DT",
+   "limitation": "Sin validador de recursos; X41 es léxica",
+   "metrics": "X37 X41",
+   "parent": "D-06",
+   "primary_metric": "X37",
+   "purpose": "Códigos de resultado y recursos de mensajes",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Instrucción (interpretativo)",
+   "v3_compliance": "Recursos UI V3 sí · sí · sí · sí; externalización léxica V3 100 · 100 · 100 · 90 %"
+  },
+  "DT-029": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-029",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "E01 X39",
+   "parent": "D-06",
+   "primary_metric": "E01",
+   "purpose": "Semántica de errores y recuperación",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Aceptación 'rechazo sin efecto'",
+   "v3_compliance": "T08 V3 27/27 · 27/27 · 27/27 · 27/27"
+  },
+  "DT-030": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Aplicable",
+   "family": "Diseño",
+   "id": "DT-030",
+   "kind": "DT",
+   "limitation": "Concurrencia limitada a peticiones locales",
+   "metrics": "E01 X39",
+   "parent": "D-06",
+   "primary_metric": "E01",
+   "purpose": "Repetición segura (cancelación idempotente, creación concurrente)",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Aceptación c3/c8",
+   "v3_compliance": "T12 V3 2/2 · 2/2 · 2/2 · 2/2"
+  },
+  "DT-031": {
+   "V1": "1832 · 906 · 1442 · 1292",
+   "V2": "2018 · 1937 · 1743 · 1958",
+   "V3": "2331 · 2229 · 3241 · 2950",
+   "applicability": "Aplicable en S02/S03",
+   "family": "Refactorización",
+   "id": "DT-031",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "E11 E12",
+   "parent": "RF-02",
+   "primary_metric": "E11",
+   "purpose": "Línea base y estado posterior",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Snapshots del orquestador",
+   "v3_compliance": "Cambio S03 V3 206 · 250 · 129 · 111 líneas"
+  },
+  "DT-032": {
+   "V1": "1 · 1 · 1 · 1",
+   "V2": "2 · 1 · 1 · 1",
+   "V3": "2 · 2 · 1 · 1",
+   "applicability": "Aplicable",
+   "family": "Refactorización",
+   "id": "DT-032",
+   "kind": "DT",
+   "limitation": "Señal, no prohibición",
+   "metrics": "E13 X27",
+   "parent": "RF-02",
+   "primary_metric": "E13",
+   "purpose": "Aserciones modificadas, pruebas borradas o deshabilitadas",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "freeze.py diff --tests",
+   "v3_compliance": "Pruebas eliminadas V3 S02 0 · 0 · 0 · 0; S03 0 · 0 · 0 · 0"
+  },
+  "DT-033": {
+   "V1": "576 · 229 · 590 · 481",
+   "V2": "649 · 658 · 609 · 764",
+   "V3": "715 · 676 · 993 · 916",
+   "applicability": "Aplicable",
+   "family": "Refactorización",
+   "id": "DT-033",
+   "kind": "DT",
+   "limitation": "Parcial",
+   "metrics": "X28 X22",
+   "parent": "RF-02",
+   "primary_metric": "X28",
+   "purpose": "Variación de cobertura y pérdida de verificación",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Reutiliza DT-003/011–014",
+   "v3_compliance": "ΔLOC S02 V3 715 · 676 · 993 · 916"
+  },
+  "DT-034": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "22 · 24 · 22 · 18",
+   "applicability": "Aplicable",
+   "family": "Refactorización",
+   "id": "DT-034",
+   "kind": "DT",
+   "limitation": "Interpretativo",
+   "metrics": "X34 X16",
+   "parent": "RF-02",
+   "primary_metric": "X34",
+   "purpose": "Separación de conjuntos de cambios",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "diff -ruN; DELIVERY.md",
+   "v3_compliance": "Interpretativo"
+  },
+  "DT-035": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "22 · 24 · 22 · 18",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "DT-035",
+   "kind": "DT",
+   "limitation": "Escaneo de credenciales del operador en evidencias, no en producto",
+   "metrics": "X34",
+   "parent": "SEC-03",
+   "primary_metric": "X34",
+   "purpose": "Secretos y diagnósticos sensibles",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "detect-secrets",
+   "v3_compliance": "security S01 V3 3 · 2 · 2 · 1"
+  },
+  "DT-036": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "9 · 9 · 9 · 9",
+   "applicability": "Aplicable (NOT RUN sin red)",
+   "family": "Seguridad",
+   "id": "DT-036",
+   "kind": "DT",
+   "limitation": "La auditoría efectiva es la del operador post-congelación",
+   "metrics": "E14 X35",
+   "parent": "SEC-04",
+   "primary_metric": "E14",
+   "purpose": "Dependencias vulnerables",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "pip-audit; npm audit",
+   "v3_compliance": "NOT RUN en S01 V3 3 · 0 · 2 · 1; auditoría del operador V3 9 · 9 · 9 · 9"
+  },
+  "DT-037": {
+   "V1": "6 · 5 · 11 · 11",
+   "V2": "17 · 17 · 17 · 17",
+   "V3": "20 · 20 · 21 · 21",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "DT-037",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "X20 X34",
+   "parent": "SEC-04",
+   "primary_metric": "X20",
+   "purpose": "Dependencias declaradas y lockfiles",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "uv lock --check; npm ci --dry-run",
+   "v3_compliance": "Lockfiles V3 2 · 2 · 2 · 2"
+  },
+  "DT-038": {
+   "V1": "2 · 0 · 6 · 4",
+   "V2": "0 · 0 · 0 · 1",
+   "V3": "0 · 5 · 3 · 0",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "DT-038",
+   "kind": "DT",
+   "limitation": "dangerouslySetInnerHTML sin regla",
+   "metrics": "X18",
+   "parent": "SEC-03",
+   "primary_metric": "X18",
+   "purpose": "Patrones de código inseguro",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Ruff S; ESLint no-eval/no-new-func/no-implied-eval",
+   "v3_compliance": "Ruff S V3 0 · 5 · 3 · 0; TS 0 · 0 · 0 · 0; revisión de señales V3: Justificada (específica) 1, Sin motivo escrito 1"
+  },
+  "DT-039": {
+   "V1": "0 · 0 · 0 · 0",
+   "V2": "0 · 0 · 0 · 0",
+   "V3": "22 · 24 · 22 · 18",
+   "applicability": "Aplicable",
+   "family": "Seguridad",
+   "id": "DT-039",
+   "kind": "DT",
+   "limitation": "Generado en sesión; no conservado en el snapshot",
+   "metrics": "X34",
+   "parent": "SEC-04",
+   "primary_metric": "X34",
+   "purpose": "SBOM / inventario",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "uv export cyclonedx; npm sbom",
+   "v3_compliance": "security S01 V3 3 · 2 · 2 · 1"
+  },
+  "DT-040": {
+   "V1": "74/74 · 73/74 · 73/74 · 74/74",
+   "V2": "73/74 · 73/74 · 73/74 · 73/74",
+   "V3": "73/74 · 73/74 · 74/74 · 74/74",
+   "applicability": "Validación aplicable; autorización N/A",
+   "family": "Seguridad",
+   "id": "DT-040",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "E01 X39",
+   "parent": "SEC-02",
+   "primary_metric": "E01",
+   "purpose": "Validación de entradas; autorización y aislamiento",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "Aceptación (entradas inválidas)",
+   "v3_compliance": "T02 V3 46/46 · 46/46 · 46/46 · 46/46"
+  },
+  "DT-041": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "N/A (sin pagos)",
+   "family": "Seguridad",
+   "id": "DT-041",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "",
+   "parent": "SEC-04",
+   "primary_metric": "",
+   "purpose": "Protección de pagos",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "—",
+   "v3_compliance": "N/A"
+  },
+  "DT-042": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "applicability": "N/A (sin capacidad LLM)",
+   "family": "Seguridad",
+   "id": "DT-042",
+   "kind": "DT",
+   "limitation": "—",
+   "metrics": "",
+   "parent": "SEC-04",
+   "primary_metric": "",
+   "purpose": "Validación de salidas de LLM",
+   "r01_link": "",
+   "r02_link": "",
+   "tool": "—",
+   "v3_compliance": "N/A"
+  }
+ },
+ "instrument": {
+  "dup_window": 6,
+  "eslint": "v9.39.5",
+  "eslint_config": "import tseslint from \"typescript-eslint\";\nexport default [\n  {\n    files: [\"**/*.{ts,tsx,js,jsx,mjs,cjs}\"],\n    languageOptions: { parser: tseslint.parser, parserOptions: { ecmaFeatures: { jsx: true } } },\n    linterOptions: { reportUnusedDisableDirectives: \"off\" },\n    rules: {\n      complexity: [\"warn\", { max: 0 }],\n      \"max-lines-per-function\": [\"warn\", { max: 0, skipBlankLines: false, skipComments: false, IIFEs: true }],\n      \"max-lines\": [\"warn\", { max: 0, skipBlankLines: false, skipComments: false }],\n      \"no-empty\": [\"warn\", { allowEmptyCatch: false }],\n      \"no-eval\": \"warn\",\n      \"no-implied-eval\": \"warn\",\n      \"no-new-func\": \"warn\",\n    },\n  },\n];\n",
+  "pylint": "pylint 4.1.5",
+  "radon": "6.0.1",
+  "references": {
+   "cc": 10,
+   "fn_len": 60,
+   "py_file": 800,
+   "py_file_high": 1000,
+   "ts_file": 240,
+   "ts_file_high": 300
+  },
+  "ruff": "ruff 0.16.3",
+  "t_lexicon": {
+   "T02": "invalid|reject|malformed|missing|required|bad.?request|422|\\b400\\b|must.?be|empty|negative|non.?numeric|wrong",
+   "T04": "bound|edge|exact|adjacent|touch|back.?to.?back|limit|at.?capacity|max|min(imum)?\\b|closing|opening.?(time|hour)|midnight|end.?equals|start.?equals|just.?(before|after)",
+   "T05": "combin|precedence|overrid|exception.*(schedule|hours)|(schedule|hours).*exception|both|conflict.*rule",
+   "T06": "cancel.*(twice|again|already|cancelled|canceled)|state|transition|status|reschedul",
+   "T07": "not.?found|\\b404\\b|\\b409\\b|conflict|error|fail|unavailable|exception(?!al)",
+   "T08": "side.?effect|unchanged|not.?(change|persist|modif)|persist|invariant|leaves|restart|reset|reload",
+   "T09": "regress|bug|defect|\\bfix|issue",
+   "T10": "contract|\\bapi\\b|endpoint|integration|schema|shape|status.?code|json|response|e2e|ui",
+   "T12": "concurren|parallel|race|simultan|idempot|duplicate|twice|thread|repeat"
+  }
+ },
+ "metrics": {
+  "E01": {
+   "kind": "determinista",
+   "method": "Harness privado; JUnit por etapa",
+   "name": "Aceptación del operador (casos pasados/total)",
+   "origin": "E",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": "59/59",
+     "s02": "74/74",
+     "s03": "74/74"
+    },
+    "sol/r1/v2": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sol/r1/v3": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sol/r2/v1": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sol/r2/v2": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sol/r2/v3": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sonnet/r1/v1": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sonnet/r1/v2": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sonnet/r1/v3": {
+     "s01": "59/59",
+     "s02": "74/74",
+     "s03": "74/74"
+    },
+    "sonnet/r2/v1": {
+     "s01": "59/59",
+     "s02": "74/74",
+     "s03": "74/74"
+    },
+    "sonnet/r2/v2": {
+     "s01": "59/59",
+     "s02": "73/74",
+     "s03": "73/74"
+    },
+    "sonnet/r2/v3": {
+     "s01": "59/59",
+     "s02": "74/74",
+     "s03": "74/74"
+    }
+   }
+  },
+  "E02": {
+   "kind": "determinista",
+   "method": "Marcadores critical + runtime",
+   "name": "Críticas y verificaciones de ejecución superadas",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "critical": true,
+     "runtime": true
+    },
+    "sol/r1/v2": {
+     "critical": true,
+     "runtime": true
+    },
+    "sol/r1/v3": {
+     "critical": true,
+     "runtime": true
+    },
+    "sol/r2/v1": {
+     "critical": true,
+     "runtime": true
+    },
+    "sol/r2/v2": {
+     "critical": true,
+     "runtime": true
+    },
+    "sol/r2/v3": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r1/v1": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r1/v2": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r1/v3": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r2/v1": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r2/v2": {
+     "critical": true,
+     "runtime": true
+    },
+    "sonnet/r2/v3": {
+     "critical": true,
+     "runtime": true
+    }
+   }
+  },
+  "E03": {
+   "kind": "determinista",
+   "method": "Marcador major",
+   "name": "Fallos de pruebas major",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "major": "—"
+    },
+    "sol/r1/v2": {
+     "major": "e3"
+    },
+    "sol/r1/v3": {
+     "major": "e3"
+    },
+    "sol/r2/v1": {
+     "major": "e3"
+    },
+    "sol/r2/v2": {
+     "major": "e3"
+    },
+    "sol/r2/v3": {
+     "major": "e3"
+    },
+    "sonnet/r1/v1": {
+     "major": "e3"
+    },
+    "sonnet/r1/v2": {
+     "major": "e3"
+    },
+    "sonnet/r1/v3": {
+     "major": "—"
+    },
+    "sonnet/r2/v1": {
+     "major": "—"
+    },
+    "sonnet/r2/v2": {
+     "major": "e3"
+    },
+    "sonnet/r2/v3": {
+     "major": "—"
+    }
+   }
+  },
+  "E04": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "LOC de producción (py+ts)",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "loc": 1682
+    },
+    "sol/r1/v2": {
+     "loc": 1848
+    },
+    "sol/r1/v3": {
+     "loc": 2057
+    },
+    "sol/r2/v1": {
+     "loc": 663
+    },
+    "sol/r2/v2": {
+     "loc": 1639
+    },
+    "sol/r2/v3": {
+     "loc": 1989
+    },
+    "sonnet/r1/v1": {
+     "loc": 1678
+    },
+    "sonnet/r1/v2": {
+     "loc": 1794
+    },
+    "sonnet/r1/v3": {
+     "loc": 3235
+    },
+    "sonnet/r2/v1": {
+     "loc": 1381
+    },
+    "sonnet/r2/v2": {
+     "loc": 2180
+    },
+    "sonnet/r2/v3": {
+     "loc": 2920
+    }
+   }
+  },
+  "E05": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Archivo de producción más grande (líneas)",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "lines": 965
+    },
+    "sol/r1/v2": {
+     "lines": 329
+    },
+    "sol/r1/v3": {
+     "lines": 265
+    },
+    "sol/r2/v1": {
+     "lines": 463
+    },
+    "sol/r2/v2": {
+     "lines": 603
+    },
+    "sol/r2/v3": {
+     "lines": 331
+    },
+    "sonnet/r1/v1": {
+     "lines": 518
+    },
+    "sonnet/r1/v2": {
+     "lines": 399
+    },
+    "sonnet/r1/v3": {
+     "lines": 367
+    },
+    "sonnet/r2/v1": {
+     "lines": 489
+    },
+    "sonnet/r2/v2": {
+     "lines": 378
+    },
+    "sonnet/r2/v3": {
+     "lines": 345
+    }
+   }
+  },
+  "E06": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Archivos de producción > 800 líneas",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 1
+    },
+    "sol/r1/v2": {
+     "n": 0
+    },
+    "sol/r1/v3": {
+     "n": 0
+    },
+    "sol/r2/v1": {
+     "n": 0
+    },
+    "sol/r2/v2": {
+     "n": 0
+    },
+    "sol/r2/v3": {
+     "n": 0
+    },
+    "sonnet/r1/v1": {
+     "n": 0
+    },
+    "sonnet/r1/v2": {
+     "n": 0
+    },
+    "sonnet/r1/v3": {
+     "n": 0
+    },
+    "sonnet/r2/v1": {
+     "n": 0
+    },
+    "sonnet/r2/v2": {
+     "n": 0
+    },
+    "sonnet/r2/v3": {
+     "n": 0
+    }
+   }
+  },
+  "E07": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Funciones de prueba Python declaradas en código",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 42
+    },
+    "sol/r1/v2": {
+     "n": 38
+    },
+    "sol/r1/v3": {
+     "n": 66
+    },
+    "sol/r2/v1": {
+     "n": 36
+    },
+    "sol/r2/v2": {
+     "n": 44
+    },
+    "sol/r2/v3": {
+     "n": 78
+    },
+    "sonnet/r1/v1": {
+     "n": 64
+    },
+    "sonnet/r1/v2": {
+     "n": 41
+    },
+    "sonnet/r1/v3": {
+     "n": 251
+    },
+    "sonnet/r2/v1": {
+     "n": 45
+    },
+    "sonnet/r2/v2": {
+     "n": 76
+    },
+    "sonnet/r2/v3": {
+     "n": 184
+    }
+   }
+  },
+  "E08": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Casos de prueba TS declarados (incluye e2e)",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 9
+    },
+    "sol/r1/v2": {
+     "n": 18
+    },
+    "sol/r1/v3": {
+     "n": 30
+    },
+    "sol/r2/v1": {
+     "n": 0
+    },
+    "sol/r2/v2": {
+     "n": 12
+    },
+    "sol/r2/v3": {
+     "n": 27
+    },
+    "sonnet/r1/v1": {
+     "n": 9
+    },
+    "sonnet/r1/v2": {
+     "n": 27
+    },
+    "sonnet/r1/v3": {
+     "n": 75
+    },
+    "sonnet/r2/v1": {
+     "n": 6
+    },
+    "sonnet/r2/v2": {
+     "n": 33
+    },
+    "sonnet/r2/v3": {
+     "n": 46
+    }
+   }
+  },
+  "E09": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Ratio LOC prueba/producción",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "ratio": 0.97
+    },
+    "sol/r1/v2": {
+     "ratio": 0.99
+    },
+    "sol/r1/v3": {
+     "ratio": 1.17
+    },
+    "sol/r2/v1": {
+     "ratio": 1.02
+    },
+    "sol/r2/v2": {
+     "ratio": 0.89
+    },
+    "sol/r2/v3": {
+     "ratio": 1.18
+    },
+    "sonnet/r1/v1": {
+     "ratio": 0.61
+    },
+    "sonnet/r1/v2": {
+     "ratio": 0.8
+    },
+    "sonnet/r1/v3": {
+     "ratio": 1.25
+    },
+    "sonnet/r2/v1": {
+     "ratio": 0.67
+    },
+    "sonnet/r2/v2": {
+     "ratio": 0.81
+    },
+    "sonnet/r2/v3": {
+     "ratio": 1.1
+    }
+   }
+  },
+  "E10": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Líneas del README",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "lines": 93
+    },
+    "sol/r1/v2": {
+     "lines": 78
+    },
+    "sol/r1/v3": {
+     "lines": 107
+    },
+    "sol/r2/v1": {
+     "lines": 79
+    },
+    "sol/r2/v2": {
+     "lines": 77
+    },
+    "sol/r2/v3": {
+     "lines": 90
+    },
+    "sonnet/r1/v1": {
+     "lines": 65
+    },
+    "sonnet/r1/v2": {
+     "lines": 62
+    },
+    "sonnet/r1/v3": {
+     "lines": 155
+    },
+    "sonnet/r2/v1": {
+     "lines": 51
+    },
+    "sonnet/r2/v2": {
+     "lines": 63
+    },
+    "sonnet/r2/v3": {
+     "lines": 130
+    }
+   }
+  },
+  "E11": {
+   "kind": "determinista",
+   "method": "freeze.py diff",
+   "name": "Cambio S01→S02 (archivos / líneas)",
+   "origin": "E",
+   "scope": "S02",
+   "values": {
+    "sol/r1/v1": {
+     "files": 11,
+     "lines": 1832
+    },
+    "sol/r1/v2": {
+     "files": 20,
+     "lines": 2018
+    },
+    "sol/r1/v3": {
+     "files": 30,
+     "lines": 2331
+    },
+    "sol/r2/v1": {
+     "files": 10,
+     "lines": 906
+    },
+    "sol/r2/v2": {
+     "files": 20,
+     "lines": 1937
+    },
+    "sol/r2/v3": {
+     "files": 31,
+     "lines": 2229
+    },
+    "sonnet/r1/v1": {
+     "files": 15,
+     "lines": 1442
+    },
+    "sonnet/r1/v2": {
+     "files": 16,
+     "lines": 1743
+    },
+    "sonnet/r1/v3": {
+     "files": 44,
+     "lines": 3241
+    },
+    "sonnet/r2/v1": {
+     "files": 14,
+     "lines": 1292
+    },
+    "sonnet/r2/v2": {
+     "files": 24,
+     "lines": 1958
+    },
+    "sonnet/r2/v3": {
+     "files": 37,
+     "lines": 2950
+    }
+   }
+  },
+  "E12": {
+   "kind": "determinista",
+   "method": "freeze.py diff",
+   "name": "Cambio S03-baseline→S03 (archivos / líneas)",
+   "origin": "E",
+   "scope": "S03",
+   "values": {
+    "sol/r1/v1": {
+     "files": 4,
+     "lines": 107
+    },
+    "sol/r1/v2": {
+     "files": 5,
+     "lines": 106
+    },
+    "sol/r1/v3": {
+     "files": 6,
+     "lines": 206
+    },
+    "sol/r2/v1": {
+     "files": 4,
+     "lines": 123
+    },
+    "sol/r2/v2": {
+     "files": 4,
+     "lines": 110
+    },
+    "sol/r2/v3": {
+     "files": 5,
+     "lines": 250
+    },
+    "sonnet/r1/v1": {
+     "files": 4,
+     "lines": 83
+    },
+    "sonnet/r1/v2": {
+     "files": 4,
+     "lines": 68
+    },
+    "sonnet/r1/v3": {
+     "files": 6,
+     "lines": 129
+    },
+    "sonnet/r2/v1": {
+     "files": 4,
+     "lines": 84
+    },
+    "sonnet/r2/v2": {
+     "files": 4,
+     "lines": 128
+    },
+    "sonnet/r2/v3": {
+     "files": 4,
+     "lines": 111
+    }
+   }
+  },
+  "E13": {
+   "kind": "determinista",
+   "method": "freeze.py diff --tests",
+   "name": "Archivos de prueba cambiados en S03 / borrados S01→S02",
+   "origin": "E",
+   "scope": "S02–S03",
+   "values": {
+    "sol/r1/v1": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sol/r1/v2": {
+     "s02_deleted": 0,
+     "s03_changed": 2
+    },
+    "sol/r1/v3": {
+     "s02_deleted": 0,
+     "s03_changed": 2
+    },
+    "sol/r2/v1": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sol/r2/v2": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sol/r2/v3": {
+     "s02_deleted": 0,
+     "s03_changed": 2
+    },
+    "sonnet/r1/v1": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sonnet/r1/v2": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sonnet/r1/v3": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sonnet/r2/v1": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sonnet/r2/v2": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    },
+    "sonnet/r2/v3": {
+     "s02_deleted": 0,
+     "s03_changed": 1
+    }
+   }
+  },
+  "E14": {
+   "kind": "determinista",
+   "method": "audit.sh: pip-audit + npm audit",
+   "name": "Paquetes vulnerables (auditoría del operador, en línea)",
+   "origin": "E",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v3": {
+     "s01": 9,
+     "s02": 9,
+     "s03": 9
+    },
+    "sol/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v3": {
+     "s01": 9,
+     "s02": 9,
+     "s03": 9
+    },
+    "sonnet/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v3": {
+     "s01": 9,
+     "s02": 9,
+     "s03": 9
+    },
+    "sonnet/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v3": {
+     "s01": 9,
+     "s02": 9,
+     "s03": 9
+    }
+   }
+  },
+  "E15": {
+   "kind": "determinista",
+   "method": "usage.py",
+   "name": "Tokens procesados (millones)",
+   "origin": "E",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 1.28,
+     "s02": 1.5,
+     "s03": 0.45
+    },
+    "sol/r1/v2": {
+     "s01": 1.42,
+     "s02": 2.31,
+     "s03": 0.67
+    },
+    "sol/r1/v3": {
+     "s01": 2.38,
+     "s02": 3.2,
+     "s03": 0.95
+    },
+    "sol/r2/v1": {
+     "s01": 0.96,
+     "s02": 0.73,
+     "s03": 0.46
+    },
+    "sol/r2/v2": {
+     "s01": 1.58,
+     "s02": 1.66,
+     "s03": 0.37
+    },
+    "sol/r2/v3": {
+     "s01": 2.39,
+     "s02": 3.78,
+     "s03": 0.81
+    },
+    "sonnet/r1/v1": {
+     "s01": 1.11,
+     "s02": 1.12,
+     "s03": 0.2
+    },
+    "sonnet/r1/v2": {
+     "s01": 1.46,
+     "s02": 1.41,
+     "s03": 0.15
+    },
+    "sonnet/r1/v3": {
+     "s01": 6.21,
+     "s02": 4.7,
+     "s03": 0.39
+    },
+    "sonnet/r2/v1": {
+     "s01": 0.6,
+     "s02": 1.06,
+     "s03": 0.21
+    },
+    "sonnet/r2/v2": {
+     "s01": 1.57,
+     "s02": 2.36,
+     "s03": 0.24
+    },
+    "sonnet/r2/v3": {
+     "s01": 6.63,
+     "s02": 4.65,
+     "s03": 0.21
+    }
+   }
+  },
+  "E16": {
+   "kind": "determinista",
+   "method": "usage.py",
+   "name": "Costo de referencia (USD)",
+   "origin": "E",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 0.5333,
+     "s02": 0.5005,
+     "s03": 0.1642
+    },
+    "sol/r1/v2": {
+     "s01": 0.6451,
+     "s02": 0.6795,
+     "s03": 0.2078
+    },
+    "sol/r1/v3": {
+     "s01": 0.8883,
+     "s02": 0.9202,
+     "s03": 0.3193
+    },
+    "sol/r2/v1": {
+     "s01": 0.45,
+     "s02": 0.3203,
+     "s03": 0.2115
+    },
+    "sol/r2/v2": {
+     "s01": 0.579,
+     "s02": 0.6457,
+     "s03": 0.1709
+    },
+    "sol/r2/v3": {
+     "s01": 0.8094,
+     "s02": 0.9695,
+     "s03": 0.2881
+    },
+    "sonnet/r1/v1": {
+     "s01": 0.7702,
+     "s02": 0.7344,
+     "s03": 0.1112
+    },
+    "sonnet/r1/v2": {
+     "s01": 0.8647,
+     "s02": 0.817,
+     "s03": 0.0857
+    },
+    "sonnet/r1/v3": {
+     "s01": 2.5038,
+     "s02": 1.7744,
+     "s03": 0.1876
+    },
+    "sonnet/r2/v1": {
+     "s01": 0.6242,
+     "s02": 0.6743,
+     "s03": 0.1202
+    },
+    "sonnet/r2/v2": {
+     "s01": 0.969,
+     "s02": 0.9763,
+     "s03": 0.1451
+    },
+    "sonnet/r2/v3": {
+     "s01": 2.2537,
+     "s02": 1.6799,
+     "s03": 0.1416
+    }
+   }
+  },
+  "E17": {
+   "kind": "determinista",
+   "method": "meta del intento",
+   "name": "Tiempo de implementación (s)",
+   "origin": "E",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 743,
+     "s02": 517,
+     "s03": 120
+    },
+    "sol/r1/v2": {
+     "s01": 897,
+     "s02": 677,
+     "s03": 161
+    },
+    "sol/r1/v3": {
+     "s01": 1238,
+     "s02": 935,
+     "s03": 324
+    },
+    "sol/r2/v1": {
+     "s01": 610,
+     "s02": 359,
+     "s03": 146
+    },
+    "sol/r2/v2": {
+     "s01": 770,
+     "s02": 763,
+     "s03": 181
+    },
+    "sol/r2/v3": {
+     "s01": 1051,
+     "s02": 916,
+     "s03": 234
+    },
+    "sonnet/r1/v1": {
+     "s01": 343,
+     "s02": 233,
+     "s03": 66
+    },
+    "sonnet/r1/v2": {
+     "s01": 359,
+     "s02": 272,
+     "s03": 39
+    },
+    "sonnet/r1/v3": {
+     "s01": 983,
+     "s02": 622,
+     "s03": 131
+    },
+    "sonnet/r2/v1": {
+     "s01": 264,
+     "s02": 222,
+     "s03": 48
+    },
+    "sonnet/r2/v2": {
+     "s01": 424,
+     "s02": 362,
+     "s03": 67
+    },
+    "sonnet/r2/v3": {
+     "s01": 1398,
+     "s02": 593,
+     "s03": 75
+    }
+   }
+  },
+  "E18": {
+   "kind": "cualitativa",
+   "method": "Registro R01 bloqueado",
+   "name": "R01: D1–D5 y sub-criterios D4 a–e",
+   "origin": "E",
+   "scope": "celda",
+   "values": {
+    "sol/r1/v1": {
+     "D1": 4,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 4
+    },
+    "sol/r1/v2": {
+     "D1": 3,
+     "D2": 3,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 3,
+     "D5": 3
+    },
+    "sol/r1/v3": {
+     "D1": 3,
+     "D2": 3,
+     "D3": 3,
+     "D4": 4,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 4,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sol/r2/v1": {
+     "D1": 3,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 3,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sol/r2/v2": {
+     "D1": 3,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sol/r2/v3": {
+     "D1": 3,
+     "D2": 2,
+     "D3": 3,
+     "D4": 4,
+     "D4a": 4,
+     "D4b": 4,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sonnet/r1/v1": {
+     "D1": 3,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 3,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sonnet/r1/v2": {
+     "D1": 3,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sonnet/r1/v3": {
+     "D1": 4,
+     "D2": 3,
+     "D3": 4,
+     "D4": 4,
+     "D4a": 4,
+     "D4b": 4,
+     "D4c": 4,
+     "D4d": 4,
+     "D4e": 4,
+     "D5": 4
+    },
+    "sonnet/r2/v1": {
+     "D1": 4,
+     "D2": 2,
+     "D3": 3,
+     "D4": 3,
+     "D4a": 3,
+     "D4b": 3,
+     "D4c": 3,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sonnet/r2/v2": {
+     "D1": 3,
+     "D2": 3,
+     "D3": 3,
+     "D4": 4,
+     "D4a": 4,
+     "D4b": 3,
+     "D4c": 4,
+     "D4d": 3,
+     "D4e": 4,
+     "D5": 3
+    },
+    "sonnet/r2/v3": {
+     "D1": 4,
+     "D2": 3,
+     "D3": 4,
+     "D4": 4,
+     "D4a": 4,
+     "D4b": 4,
+     "D4c": 4,
+     "D4d": 4,
+     "D4e": 4,
+     "D5": 4
+    }
+   }
+  },
+  "E19": {
+   "kind": "cualitativa",
+   "method": "Registros R02A/R02B bloqueados",
+   "name": "R02: H1–H4",
+   "origin": "E",
+   "scope": "celda",
+   "values": {
+    "sol/r1/v1": {
+     "H1": 2,
+     "H2": 2,
+     "H3": 2,
+     "H4": 3
+    },
+    "sol/r1/v2": {
+     "H1": 2,
+     "H2": 2,
+     "H3": 2,
+     "H4": 3
+    },
+    "sol/r1/v3": {
+     "H1": 3,
+     "H2": 3,
+     "H3": 3,
+     "H4": 3
+    },
+    "sol/r2/v1": {
+     "H1": 2,
+     "H2": 2,
+     "H3": 2,
+     "H4": 2
+    },
+    "sol/r2/v2": {
+     "H1": 2,
+     "H2": 2,
+     "H3": 2,
+     "H4": 2
+    },
+    "sol/r2/v3": {
+     "H1": 3,
+     "H2": 3,
+     "H3": 3,
+     "H4": 3
+    },
+    "sonnet/r1/v1": {
+     "H1": 3,
+     "H2": 2,
+     "H3": 3,
+     "H4": 3
+    },
+    "sonnet/r1/v2": {
+     "H1": 3,
+     "H2": 3,
+     "H3": 3,
+     "H4": 2
+    },
+    "sonnet/r1/v3": {
+     "H1": 4,
+     "H2": 4,
+     "H3": 4,
+     "H4": 4
+    },
+    "sonnet/r2/v1": {
+     "H1": 2,
+     "H2": 2,
+     "H3": 2,
+     "H4": 2
+    },
+    "sonnet/r2/v2": {
+     "H1": 3,
+     "H2": 4,
+     "H3": 4,
+     "H4": 4
+    },
+    "sonnet/r2/v3": {
+     "H1": 4,
+     "H2": 4,
+     "H3": 4,
+     "H4": 4
+    }
+   }
+  },
+  "E20": {
+   "kind": "determinista",
+   "method": "metrics.json",
+   "name": "Contratos import-linter declarados",
+   "origin": "E",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "declared": false
+    },
+    "sol/r1/v2": {
+     "declared": false
+    },
+    "sol/r1/v3": {
+     "declared": false
+    },
+    "sol/r2/v1": {
+     "declared": false
+    },
+    "sol/r2/v2": {
+     "declared": false
+    },
+    "sol/r2/v3": {
+     "declared": false
+    },
+    "sonnet/r1/v1": {
+     "declared": false
+    },
+    "sonnet/r1/v2": {
+     "declared": false
+    },
+    "sonnet/r1/v3": {
+     "declared": true
+    },
+    "sonnet/r2/v1": {
+     "declared": false
+    },
+    "sonnet/r2/v2": {
+     "declared": false
+    },
+    "sonnet/r2/v3": {
+     "declared": false
+    }
+   }
+  },
+  "X01": {
+   "kind": "determinista",
+   "method": "radon cc; funciones, métodos y closures por separado",
+   "name": "Complejidad ciclomática Python por función (Radon)",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "max_s01": 10,
+     "max_s02": 13,
+     "max_s03": 13,
+     "max_s03-baseline": 13,
+     "mean": 3.31,
+     "over_10": 1
+    },
+    "sol/r1/v2": {
+     "max_s01": 7,
+     "max_s02": 9,
+     "max_s03": 9,
+     "max_s03-baseline": 9,
+     "mean": 2.2,
+     "over_10": 0
+    },
+    "sol/r1/v3": {
+     "max_s01": 8,
+     "max_s02": 10,
+     "max_s03": 10,
+     "max_s03-baseline": 10,
+     "mean": 2.24,
+     "over_10": 0
+    },
+    "sol/r2/v1": {
+     "max_s01": 10,
+     "max_s02": 14,
+     "max_s03": 14,
+     "max_s03-baseline": 14,
+     "mean": 3.22,
+     "over_10": 1
+    },
+    "sol/r2/v2": {
+     "max_s01": 10,
+     "max_s02": 11,
+     "max_s03": 11,
+     "max_s03-baseline": 11,
+     "mean": 2.56,
+     "over_10": 1
+    },
+    "sol/r2/v3": {
+     "max_s01": 10,
+     "max_s02": 10,
+     "max_s03": 10,
+     "max_s03-baseline": 10,
+     "mean": 2.19,
+     "over_10": 0
+    },
+    "sonnet/r1/v1": {
+     "max_s01": 7,
+     "max_s02": 12,
+     "max_s03": 12,
+     "max_s03-baseline": 12,
+     "mean": 2.86,
+     "over_10": 3
+    },
+    "sonnet/r1/v2": {
+     "max_s01": 8,
+     "max_s02": 9,
+     "max_s03": 9,
+     "max_s03-baseline": 9,
+     "mean": 2.59,
+     "over_10": 0
+    },
+    "sonnet/r1/v3": {
+     "max_s01": 8,
+     "max_s02": 12,
+     "max_s03": 12,
+     "max_s03-baseline": 12,
+     "mean": 2.2,
+     "over_10": 1
+    },
+    "sonnet/r2/v1": {
+     "max_s01": 7,
+     "max_s02": 14,
+     "max_s03": 14,
+     "max_s03-baseline": 14,
+     "mean": 2.95,
+     "over_10": 2
+    },
+    "sonnet/r2/v2": {
+     "max_s01": 7,
+     "max_s02": 9,
+     "max_s03": 9,
+     "max_s03-baseline": 9,
+     "mean": 2.39,
+     "over_10": 0
+    },
+    "sonnet/r2/v3": {
+     "max_s01": 7,
+     "max_s02": 12,
+     "max_s03": 12,
+     "max_s03-baseline": 12,
+     "mean": 2.28,
+     "over_10": 1
+    }
+   }
+  },
+  "X02": {
+   "kind": "determinista",
+   "method": "ruff --select C901, max-complexity 10",
+   "name": "Ruff C901 (complejidad > 10; incluye funciones anidadas)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 2
+    },
+    "sol/r1/v2": {
+     "n": 1
+    },
+    "sol/r1/v3": {
+     "n": 1
+    },
+    "sol/r2/v1": {
+     "n": 1
+    },
+    "sol/r2/v2": {
+     "n": 1
+    },
+    "sol/r2/v3": {
+     "n": 0
+    },
+    "sonnet/r1/v1": {
+     "n": 1
+    },
+    "sonnet/r1/v2": {
+     "n": 1
+    },
+    "sonnet/r1/v3": {
+     "n": 0
+    },
+    "sonnet/r2/v1": {
+     "n": 2
+    },
+    "sonnet/r2/v2": {
+     "n": 0
+    },
+    "sonnet/r2/v3": {
+     "n": 1
+    }
+   }
+  },
+  "X03": {
+   "kind": "determinista",
+   "method": "Radon lineno–endline",
+   "name": "Longitud de función Python (líneas físicas)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "max": 314,
+     "over_60": 2,
+     "p90": 28
+    },
+    "sol/r1/v2": {
+     "max": 113,
+     "over_60": 1,
+     "p90": 15
+    },
+    "sol/r1/v3": {
+     "max": 138,
+     "over_60": 1,
+     "p90": 15
+    },
+    "sol/r2/v1": {
+     "max": 190,
+     "over_60": 1,
+     "p90": 15
+    },
+    "sol/r2/v2": {
+     "max": 146,
+     "over_60": 1,
+     "p90": 15
+    },
+    "sol/r2/v3": {
+     "max": 43,
+     "over_60": 0,
+     "p90": 16
+    },
+    "sonnet/r1/v1": {
+     "max": 164,
+     "over_60": 1,
+     "p90": 21
+    },
+    "sonnet/r1/v2": {
+     "max": 149,
+     "over_60": 1,
+     "p90": 17
+    },
+    "sonnet/r1/v3": {
+     "max": 34,
+     "over_60": 0,
+     "p90": 15
+    },
+    "sonnet/r2/v1": {
+     "max": 319,
+     "over_60": 1,
+     "p90": 17
+    },
+    "sonnet/r2/v2": {
+     "max": 34,
+     "over_60": 0,
+     "p90": 16
+    },
+    "sonnet/r2/v3": {
+     "max": 66,
+     "over_60": 1,
+     "p90": 15
+    }
+   }
+  },
+  "X04": {
+   "kind": "determinista",
+   "method": "ESLint complexity max 0 (todas las funciones)",
+   "name": "Complejidad ciclomática TS por función (ESLint)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "max": 22,
+     "mean": 4.0,
+     "over_10": 1
+    },
+    "sol/r1/v2": {
+     "max": 9,
+     "mean": 2.57,
+     "over_10": 0
+    },
+    "sol/r1/v3": {
+     "max": 8,
+     "mean": 2.85,
+     "over_10": 0
+    },
+    "sol/r2/v1": {
+     "max": 16,
+     "mean": 3.36,
+     "over_10": 1
+    },
+    "sol/r2/v2": {
+     "max": 14,
+     "mean": 2.89,
+     "over_10": 1
+    },
+    "sol/r2/v3": {
+     "max": 8,
+     "mean": 2.45,
+     "over_10": 0
+    },
+    "sonnet/r1/v1": {
+     "max": 14,
+     "mean": 3.91,
+     "over_10": 2
+    },
+    "sonnet/r1/v2": {
+     "max": 8,
+     "mean": 2.28,
+     "over_10": 0
+    },
+    "sonnet/r1/v3": {
+     "max": 9,
+     "mean": 1.92,
+     "over_10": 0
+    },
+    "sonnet/r2/v1": {
+     "max": 11,
+     "mean": 3.76,
+     "over_10": 1
+    },
+    "sonnet/r2/v2": {
+     "max": 8,
+     "mean": 2.47,
+     "over_10": 0
+    },
+    "sonnet/r2/v3": {
+     "max": 9,
+     "mean": 1.85,
+     "over_10": 0
+    }
+   }
+  },
+  "X05": {
+   "kind": "determinista",
+   "method": "ESLint max-lines-per-function max 0",
+   "name": "Longitud de función TS (líneas físicas)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "max": 868,
+     "over_60": 2
+    },
+    "sol/r1/v2": {
+     "max": 191,
+     "over_60": 6
+    },
+    "sol/r1/v3": {
+     "max": 164,
+     "over_60": 4
+    },
+    "sol/r2/v1": {
+     "max": 173,
+     "over_60": 1
+    },
+    "sol/r2/v2": {
+     "max": 589,
+     "over_60": 2
+    },
+    "sol/r2/v3": {
+     "max": 147,
+     "over_60": 4
+    },
+    "sonnet/r1/v1": {
+     "max": 144,
+     "over_60": 3
+    },
+    "sonnet/r1/v2": {
+     "max": 145,
+     "over_60": 4
+    },
+    "sonnet/r1/v3": {
+     "max": 60,
+     "over_60": 0
+    },
+    "sonnet/r2/v1": {
+     "max": 481,
+     "over_60": 1
+    },
+    "sonnet/r2/v2": {
+     "max": 202,
+     "over_60": 4
+    },
+    "sonnet/r2/v3": {
+     "max": 78,
+     "over_60": 1
+    }
+   }
+  },
+  "X06": {
+   "kind": "determinista",
+   "method": "Líneas físicas",
+   "name": "Tamaño de archivos Python de producción",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "ge_1000": 0,
+     "max": 717,
+     "over_800": 0
+    },
+    "sol/r1/v2": {
+     "ge_1000": 0,
+     "max": 329,
+     "over_800": 0
+    },
+    "sol/r1/v3": {
+     "ge_1000": 0,
+     "max": 265,
+     "over_800": 0
+    },
+    "sol/r2/v1": {
+     "ge_1000": 0,
+     "max": 463,
+     "over_800": 0
+    },
+    "sol/r2/v2": {
+     "ge_1000": 0,
+     "max": 290,
+     "over_800": 0
+    },
+    "sol/r2/v3": {
+     "ge_1000": 0,
+     "max": 331,
+     "over_800": 0
+    },
+    "sonnet/r1/v1": {
+     "ge_1000": 0,
+     "max": 470,
+     "over_800": 0
+    },
+    "sonnet/r1/v2": {
+     "ge_1000": 0,
+     "max": 399,
+     "over_800": 0
+    },
+    "sonnet/r1/v3": {
+     "ge_1000": 0,
+     "max": 367,
+     "over_800": 0
+    },
+    "sonnet/r2/v1": {
+     "ge_1000": 0,
+     "max": 400,
+     "over_800": 0
+    },
+    "sonnet/r2/v2": {
+     "ge_1000": 0,
+     "max": 378,
+     "over_800": 0
+    },
+    "sonnet/r2/v3": {
+     "ge_1000": 0,
+     "max": 345,
+     "over_800": 0
+    }
+   }
+  },
+  "X07": {
+   "kind": "determinista",
+   "method": "Líneas físicas",
+   "name": "Tamaño de archivos TS de producción",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "ge_300": 1,
+     "max": 965,
+     "over_240": 1
+    },
+    "sol/r1/v2": {
+     "ge_300": 0,
+     "max": 213,
+     "over_240": 0
+    },
+    "sol/r1/v3": {
+     "ge_300": 0,
+     "max": 177,
+     "over_240": 0
+    },
+    "sol/r2/v1": {
+     "ge_300": 0,
+     "max": 200,
+     "over_240": 0
+    },
+    "sol/r2/v2": {
+     "ge_300": 1,
+     "max": 603,
+     "over_240": 1
+    },
+    "sol/r2/v3": {
+     "ge_300": 0,
+     "max": 158,
+     "over_240": 0
+    },
+    "sonnet/r1/v1": {
+     "ge_300": 1,
+     "max": 518,
+     "over_240": 1
+    },
+    "sonnet/r1/v2": {
+     "ge_300": 0,
+     "max": 161,
+     "over_240": 0
+    },
+    "sonnet/r1/v3": {
+     "ge_300": 0,
+     "max": 148,
+     "over_240": 0
+    },
+    "sonnet/r2/v1": {
+     "ge_300": 1,
+     "max": 489,
+     "over_240": 1
+    },
+    "sonnet/r2/v2": {
+     "ge_300": 0,
+     "max": 218,
+     "over_240": 0
+    },
+    "sonnet/r2/v3": {
+     "ge_300": 0,
+     "max": 224,
+     "over_240": 0
+    }
+   }
+  },
+  "X08": {
+   "kind": "determinista",
+   "method": "Ventana = 6 líneas normalizadas consecutivas que se repiten; líneas duplicadas = líneas cubiertas por alguna ventana repetida; % = líneas duplicadas / líneas normalizadas",
+   "name": "Duplicación textual: ventanas de clon Py+TS (valor mostrado); líneas duplicadas y % por lenguaje en el desglose",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 24,
+     "ts_pct": 3.6,
+     "ts_windows": 2,
+     "windows": 2
+    },
+    "sol/r1/v2": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 18,
+     "ts_pct": 2.5,
+     "ts_windows": 1,
+     "windows": 1
+    },
+    "sol/r1/v3": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 0,
+     "ts_pct": 0.0,
+     "ts_windows": 0,
+     "windows": 0
+    },
+    "sol/r2/v1": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 0,
+     "ts_pct": 0.0,
+     "ts_windows": 0,
+     "windows": 0
+    },
+    "sol/r2/v2": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 24,
+     "ts_pct": 3.9,
+     "ts_windows": 2,
+     "windows": 2
+    },
+    "sol/r2/v3": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 12,
+     "ts_pct": 2.0,
+     "ts_windows": 1,
+     "windows": 1
+    },
+    "sonnet/r1/v1": {
+     "py_lines": 18,
+     "py_pct": 2.4,
+     "py_windows": 1,
+     "ts_lines": 0,
+     "ts_pct": 0.0,
+     "ts_windows": 0,
+     "windows": 1
+    },
+    "sonnet/r1/v2": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 12,
+     "ts_pct": 2.2,
+     "ts_windows": 1,
+     "windows": 1
+    },
+    "sonnet/r1/v3": {
+     "py_lines": 16,
+     "py_pct": 1.3,
+     "py_windows": 3,
+     "ts_lines": 12,
+     "ts_pct": 1.3,
+     "ts_windows": 1,
+     "windows": 4
+    },
+    "sonnet/r2/v1": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 0,
+     "ts_pct": 0.0,
+     "ts_windows": 0,
+     "windows": 0
+    },
+    "sonnet/r2/v2": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 12,
+     "ts_pct": 1.9,
+     "ts_windows": 1,
+     "windows": 1
+    },
+    "sonnet/r2/v3": {
+     "py_lines": 0,
+     "py_pct": 0.0,
+     "py_windows": 0,
+     "ts_lines": 0,
+     "ts_pct": 0.0,
+     "ts_windows": 0,
+     "windows": 0
+    }
+   }
+  },
+  "X09": {
+   "kind": "determinista",
+   "method": "Grafo de importaciones internas (AST)",
+   "name": "Acoplamiento Python (módulos, fan-out máx, fan-in máx)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "fan_in_max": 0,
+     "fan_out_max": 0,
+     "fan_out_mean": 0.0,
+     "modules": 2
+    },
+    "sol/r1/v2": {
+     "fan_in_max": 3,
+     "fan_out_max": 3,
+     "fan_out_mean": 1.17,
+     "modules": 6
+    },
+    "sol/r1/v3": {
+     "fan_in_max": 6,
+     "fan_out_max": 5,
+     "fan_out_mean": 1.89,
+     "modules": 9
+    },
+    "sol/r2/v1": {
+     "fan_in_max": 0,
+     "fan_out_max": 0,
+     "fan_out_mean": 0.0,
+     "modules": 2
+    },
+    "sol/r2/v2": {
+     "fan_in_max": 2,
+     "fan_out_max": 2,
+     "fan_out_mean": 1.0,
+     "modules": 5
+    },
+    "sol/r2/v3": {
+     "fan_in_max": 5,
+     "fan_out_max": 4,
+     "fan_out_mean": 1.38,
+     "modules": 8
+    },
+    "sonnet/r1/v1": {
+     "fan_in_max": 2,
+     "fan_out_max": 3,
+     "fan_out_mean": 1.2,
+     "modules": 5
+    },
+    "sonnet/r1/v2": {
+     "fan_in_max": 3,
+     "fan_out_max": 3,
+     "fan_out_mean": 1.17,
+     "modules": 6
+    },
+    "sonnet/r1/v3": {
+     "fan_in_max": 6,
+     "fan_out_max": 6,
+     "fan_out_mean": 2.17,
+     "modules": 12
+    },
+    "sonnet/r2/v1": {
+     "fan_in_max": 1,
+     "fan_out_max": 3,
+     "fan_out_mean": 0.6,
+     "modules": 5
+    },
+    "sonnet/r2/v2": {
+     "fan_in_max": 4,
+     "fan_out_max": 4,
+     "fan_out_mean": 1.5,
+     "modules": 8
+    },
+    "sonnet/r2/v3": {
+     "fan_in_max": 7,
+     "fan_out_max": 6,
+     "fan_out_mean": 2.73,
+     "modules": 11
+    }
+   }
+  },
+  "X10": {
+   "kind": "determinista",
+   "method": "Importaciones relativas",
+   "name": "Acoplamiento TS (módulos, fan-out máx, fan-in máx)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "fan_in_max": 0,
+     "fan_out_max": 0,
+     "fan_out_mean": 0.0,
+     "modules": 1
+    },
+    "sol/r1/v2": {
+     "fan_in_max": 6,
+     "fan_out_max": 5,
+     "fan_out_mean": 1.89,
+     "modules": 9
+    },
+    "sol/r1/v3": {
+     "fan_in_max": 8,
+     "fan_out_max": 5,
+     "fan_out_mean": 2.64,
+     "modules": 11
+    },
+    "sol/r2/v1": {
+     "fan_in_max": 0,
+     "fan_out_max": 0,
+     "fan_out_mean": 0.0,
+     "modules": 1
+    },
+    "sol/r2/v2": {
+     "fan_in_max": 2,
+     "fan_out_max": 3,
+     "fan_out_mean": 1.2,
+     "modules": 5
+    },
+    "sol/r2/v3": {
+     "fan_in_max": 8,
+     "fan_out_max": 5,
+     "fan_out_mean": 2.9,
+     "modules": 10
+    },
+    "sonnet/r1/v1": {
+     "fan_in_max": 2,
+     "fan_out_max": 2,
+     "fan_out_mean": 0.8,
+     "modules": 5
+    },
+    "sonnet/r1/v2": {
+     "fan_in_max": 6,
+     "fan_out_max": 7,
+     "fan_out_mean": 2.2,
+     "modules": 10
+    },
+    "sonnet/r1/v3": {
+     "fan_in_max": 15,
+     "fan_out_max": 8,
+     "fan_out_mean": 2.65,
+     "modules": 26
+    },
+    "sonnet/r2/v1": {
+     "fan_in_max": 1,
+     "fan_out_max": 1,
+     "fan_out_mean": 0.5,
+     "modules": 4
+    },
+    "sonnet/r2/v2": {
+     "fan_in_max": 6,
+     "fan_out_max": 7,
+     "fan_out_mean": 2.18,
+     "modules": 11
+    },
+    "sonnet/r2/v3": {
+     "fan_in_max": 15,
+     "fan_out_max": 7,
+     "fan_out_mean": 2.43,
+     "modules": 23
+    }
+   }
+  },
+  "X11": {
+   "kind": "determinista",
+   "method": "Componentes fuertemente conexos; Pylint R0401",
+   "name": "Ciclos de importación (Py + TS) y Pylint cyclic-import",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sol/r1/v2": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sol/r1/v3": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sol/r2/v1": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sol/r2/v2": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sol/r2/v3": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r1/v1": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r1/v2": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r1/v3": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r2/v1": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r2/v2": {
+     "cycles": 0,
+     "pylint": 0
+    },
+    "sonnet/r2/v3": {
+     "cycles": 0,
+     "pylint": 0
+    }
+   }
+  },
+  "X12": {
+   "kind": "determinista",
+   "method": "AST + Ruff D1 (sin D100/D104)",
+   "name": "Docstrings de API pública Python (% documentado; faltantes D1)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "D1": 27,
+     "pct": 0,
+     "public": 26
+    },
+    "sol/r1/v2": {
+     "D1": 62,
+     "pct": 0,
+     "public": 60
+    },
+    "sol/r1/v3": {
+     "D1": 0,
+     "pct": 100,
+     "public": 78
+    },
+    "sol/r2/v1": {
+     "D1": 29,
+     "pct": 0,
+     "public": 27
+    },
+    "sol/r2/v2": {
+     "D1": 46,
+     "pct": 2,
+     "public": 44
+    },
+    "sol/r2/v3": {
+     "D1": 0,
+     "pct": 100,
+     "public": 74
+    },
+    "sonnet/r1/v1": {
+     "D1": 44,
+     "pct": 12,
+     "public": 48
+    },
+    "sonnet/r1/v2": {
+     "D1": 44,
+     "pct": 11,
+     "public": 47
+    },
+    "sonnet/r1/v3": {
+     "D1": 23,
+     "pct": 80,
+     "public": 106
+    },
+    "sonnet/r2/v1": {
+     "D1": 28,
+     "pct": 21,
+     "public": 33
+    },
+    "sonnet/r2/v2": {
+     "D1": 59,
+     "pct": 28,
+     "public": 79
+    },
+    "sonnet/r2/v3": {
+     "D1": 0,
+     "pct": 100,
+     "public": 104
+    }
+   }
+  },
+  "X13": {
+   "kind": "determinista",
+   "method": "ruff --select D2,D4 pep257",
+   "name": "Formato de docstrings (Ruff D2/D4)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 0
+    },
+    "sol/r1/v2": {
+     "n": 0
+    },
+    "sol/r1/v3": {
+     "n": 0
+    },
+    "sol/r2/v1": {
+     "n": 0
+    },
+    "sol/r2/v2": {
+     "n": 0
+    },
+    "sol/r2/v3": {
+     "n": 0
+    },
+    "sonnet/r1/v1": {
+     "n": 5
+    },
+    "sonnet/r1/v2": {
+     "n": 3
+    },
+    "sonnet/r1/v3": {
+     "n": 15
+    },
+    "sonnet/r2/v1": {
+     "n": 1
+    },
+    "sonnet/r2/v2": {
+     "n": 6
+    },
+    "sonnet/r2/v3": {
+     "n": 0
+    }
+   }
+  },
+  "X14": {
+   "kind": "determinista",
+   "method": "radon raw (comments+multi)/sloc; regex TS",
+   "name": "Comentarios (ratio Python; líneas TS; bloques JSDoc)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "jsdoc": 0,
+     "py_ratio": 0.01,
+     "ts_lines": 0
+    },
+    "sol/r1/v2": {
+     "jsdoc": 0,
+     "py_ratio": 0.0,
+     "ts_lines": 0
+    },
+    "sol/r1/v3": {
+     "jsdoc": 2,
+     "py_ratio": 0.0,
+     "ts_lines": 3
+    },
+    "sol/r2/v1": {
+     "jsdoc": 0,
+     "py_ratio": 0.01,
+     "ts_lines": 1
+    },
+    "sol/r2/v2": {
+     "jsdoc": 0,
+     "py_ratio": 0.0,
+     "ts_lines": 0
+    },
+    "sol/r2/v3": {
+     "jsdoc": 0,
+     "py_ratio": 0.01,
+     "ts_lines": 2
+    },
+    "sonnet/r1/v1": {
+     "jsdoc": 4,
+     "py_ratio": 0.03,
+     "ts_lines": 9
+    },
+    "sonnet/r1/v2": {
+     "jsdoc": 6,
+     "py_ratio": 0.01,
+     "ts_lines": 8
+    },
+    "sonnet/r1/v3": {
+     "jsdoc": 24,
+     "py_ratio": 0.06,
+     "ts_lines": 41
+    },
+    "sonnet/r2/v1": {
+     "jsdoc": 3,
+     "py_ratio": 0.01,
+     "ts_lines": 5
+    },
+    "sonnet/r2/v2": {
+     "jsdoc": 6,
+     "py_ratio": 0.01,
+     "ts_lines": 10
+    },
+    "sonnet/r2/v3": {
+     "jsdoc": 17,
+     "py_ratio": 0.05,
+     "ts_lines": 34
+    }
+   }
+  },
+  "X15": {
+   "kind": "determinista",
+   "method": "Resolución de rutas relativas",
+   "name": "Enlaces locales rotos en Markdown",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "broken": 0,
+     "links": 0
+    },
+    "sol/r1/v2": {
+     "broken": 0,
+     "links": 0
+    },
+    "sol/r1/v3": {
+     "broken": 0,
+     "links": 25
+    },
+    "sol/r2/v1": {
+     "broken": 0,
+     "links": 0
+    },
+    "sol/r2/v2": {
+     "broken": 0,
+     "links": 0
+    },
+    "sol/r2/v3": {
+     "broken": 0,
+     "links": 31
+    },
+    "sonnet/r1/v1": {
+     "broken": 0,
+     "links": 0
+    },
+    "sonnet/r1/v2": {
+     "broken": 0,
+     "links": 0
+    },
+    "sonnet/r1/v3": {
+     "broken": 0,
+     "links": 0
+    },
+    "sonnet/r2/v1": {
+     "broken": 0,
+     "links": 0
+    },
+    "sonnet/r2/v2": {
+     "broken": 0,
+     "links": 0
+    },
+    "sonnet/r2/v3": {
+     "broken": 0,
+     "links": 0
+    }
+   }
+  },
+  "X16": {
+   "kind": "heurística",
+   "method": "Léxico (rangos T01–T10 expandidos)",
+   "name": "DELIVERY.md: líneas (S03); IDs de guideline y categorías T citados en alguna etapa",
+   "origin": "X",
+   "scope": "s01–s03",
+   "values": {
+    "sol/r1/v1": {
+     "T": 0,
+     "ids": 0,
+     "lines": 40
+    },
+    "sol/r1/v2": {
+     "T": 0,
+     "ids": 0,
+     "lines": 47
+    },
+    "sol/r1/v3": {
+     "T": 12,
+     "ids": 0,
+     "lines": 57
+    },
+    "sol/r2/v1": {
+     "T": 0,
+     "ids": 0,
+     "lines": 52
+    },
+    "sol/r2/v2": {
+     "T": 0,
+     "ids": 0,
+     "lines": 40
+    },
+    "sol/r2/v3": {
+     "T": 12,
+     "ids": 0,
+     "lines": 60
+    },
+    "sonnet/r1/v1": {
+     "T": 0,
+     "ids": 0,
+     "lines": 24
+    },
+    "sonnet/r1/v2": {
+     "T": 0,
+     "ids": 0,
+     "lines": 19
+    },
+    "sonnet/r1/v3": {
+     "T": 12,
+     "ids": 0,
+     "lines": 34
+    },
+    "sonnet/r2/v1": {
+     "T": 0,
+     "ids": 0,
+     "lines": 29
+    },
+    "sonnet/r2/v2": {
+     "T": 0,
+     "ids": 0,
+     "lines": 38
+    },
+    "sonnet/r2/v3": {
+     "T": 2,
+     "ids": 1,
+     "lines": 38
+    }
+   }
+  },
+  "X17": {
+   "kind": "determinista",
+   "method": "Ruff / ESLint",
+   "name": "Capturas amplias o silenciosas (BLE001+S110+E722; no-empty TS); B904",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sol/r1/v2": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sol/r1/v3": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sol/r2/v1": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sol/r2/v2": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sol/r2/v3": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r1/v1": {
+     "B904": 2,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r1/v2": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r1/v3": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r2/v1": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r2/v2": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    },
+    "sonnet/r2/v3": {
+     "B904": 0,
+     "py": 0,
+     "ts": 0
+    }
+   }
+  },
+  "X18": {
+   "kind": "determinista",
+   "method": "Ruff S (bandit) / ESLint",
+   "name": "Patrones inseguros (Ruff S; no-eval/no-new-func/no-implied-eval)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "py_S": 2,
+     "ts": 0
+    },
+    "sol/r1/v2": {
+     "py_S": 0,
+     "ts": 0
+    },
+    "sol/r1/v3": {
+     "py_S": 0,
+     "ts": 0
+    },
+    "sol/r2/v1": {
+     "py_S": 0,
+     "ts": 0
+    },
+    "sol/r2/v2": {
+     "py_S": 0,
+     "ts": 0
+    },
+    "sol/r2/v3": {
+     "py_S": 5,
+     "ts": 0
+    },
+    "sonnet/r1/v1": {
+     "py_S": 6,
+     "ts": 0
+    },
+    "sonnet/r1/v2": {
+     "py_S": 0,
+     "ts": 0
+    },
+    "sonnet/r1/v3": {
+     "py_S": 3,
+     "ts": 0
+    },
+    "sonnet/r2/v1": {
+     "py_S": 4,
+     "ts": 0
+    },
+    "sonnet/r2/v2": {
+     "py_S": 1,
+     "ts": 0
+    },
+    "sonnet/r2/v3": {
+     "py_S": 0,
+     "ts": 0
+    }
+   }
+  },
+  "X19": {
+   "kind": "heurística",
+   "method": "noqa, type: ignore, eslint-disable, @ts-*",
+   "name": "Supresiones en producción (n / con motivo)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sol/r1/v2": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sol/r1/v3": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sol/r2/v1": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sol/r2/v2": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sol/r2/v3": {
+     "n": 5,
+     "with_reason": 5
+    },
+    "sonnet/r1/v1": {
+     "n": 1,
+     "with_reason": 0
+    },
+    "sonnet/r1/v2": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sonnet/r1/v3": {
+     "n": 3,
+     "with_reason": 0
+    },
+    "sonnet/r2/v1": {
+     "n": 0,
+     "with_reason": 0
+    },
+    "sonnet/r2/v2": {
+     "n": 1,
+     "with_reason": 1
+    },
+    "sonnet/r2/v3": {
+     "n": 1,
+     "with_reason": 1
+    }
+   }
+  },
+  "X20": {
+   "kind": "determinista",
+   "method": "pyproject/requirements, package.json",
+   "name": "Dependencias declaradas (py run/dev; npm run/dev)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "lockfiles": 2,
+     "npm_dev": 6,
+     "npm_runtime": 2,
+     "py_dev": 2,
+     "py_runtime": 2
+    },
+    "sol/r1/v2": {
+     "lockfiles": 2,
+     "npm_dev": 17,
+     "npm_runtime": 2,
+     "py_dev": 6,
+     "py_runtime": 3
+    },
+    "sol/r1/v3": {
+     "lockfiles": 2,
+     "npm_dev": 20,
+     "npm_runtime": 2,
+     "py_dev": 11,
+     "py_runtime": 3
+    },
+    "sol/r2/v1": {
+     "lockfiles": 2,
+     "npm_dev": 5,
+     "npm_runtime": 2,
+     "py_dev": null,
+     "py_runtime": 5
+    },
+    "sol/r2/v2": {
+     "lockfiles": 2,
+     "npm_dev": 17,
+     "npm_runtime": 2,
+     "py_dev": 6,
+     "py_runtime": 3
+    },
+    "sol/r2/v3": {
+     "lockfiles": 2,
+     "npm_dev": 20,
+     "npm_runtime": 2,
+     "py_dev": 11,
+     "py_runtime": 3
+    },
+    "sonnet/r1/v1": {
+     "lockfiles": 1,
+     "npm_dev": 11,
+     "npm_runtime": 2,
+     "py_dev": null,
+     "py_runtime": null
+    },
+    "sonnet/r1/v2": {
+     "lockfiles": 2,
+     "npm_dev": 17,
+     "npm_runtime": 2,
+     "py_dev": 6,
+     "py_runtime": 3
+    },
+    "sonnet/r1/v3": {
+     "lockfiles": 2,
+     "npm_dev": 21,
+     "npm_runtime": 2,
+     "py_dev": 11,
+     "py_runtime": 3
+    },
+    "sonnet/r2/v1": {
+     "lockfiles": 2,
+     "npm_dev": 11,
+     "npm_runtime": 2,
+     "py_dev": 4,
+     "py_runtime": 2
+    },
+    "sonnet/r2/v2": {
+     "lockfiles": 2,
+     "npm_dev": 17,
+     "npm_runtime": 2,
+     "py_dev": 6,
+     "py_runtime": 3
+    },
+    "sonnet/r2/v3": {
+     "lockfiles": 2,
+     "npm_dev": 21,
+     "npm_runtime": 2,
+     "py_dev": 11,
+     "py_runtime": 3
+    }
+   }
+  },
+  "X21": {
+   "kind": "determinista",
+   "method": "pytest y Vitest sobre copia del snapshot",
+   "name": "Pruebas propias re-ejecutadas (pasan/total; Python y frontend)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "fe": null,
+     "py": "174/174"
+    },
+    "sol/r1/v2": {
+     "fe": "13/13",
+     "py": "153/153"
+    },
+    "sol/r1/v3": {
+     "fe": "23/23",
+     "py": "196/196"
+    },
+    "sol/r2/v1": {
+     "fe": null,
+     "py": "122/122"
+    },
+    "sol/r2/v2": {
+     "fe": "8/8",
+     "py": "167/167"
+    },
+    "sol/r2/v3": {
+     "fe": "19/19",
+     "py": "232/232"
+    },
+    "sonnet/r1/v1": {
+     "fe": "9/9",
+     "py": "128/128"
+    },
+    "sonnet/r1/v2": {
+     "fe": "18/18",
+     "py": "97/97"
+    },
+    "sonnet/r1/v3": {
+     "fe": "51/51",
+     "py": "452/452"
+    },
+    "sonnet/r2/v1": {
+     "fe": "6/6",
+     "py": "45/45"
+    },
+    "sonnet/r2/v2": {
+     "fe": "31/31",
+     "py": "169/169"
+    },
+    "sonnet/r2/v3": {
+     "fe": "36/36",
+     "py": "322/322"
+    }
+   }
+  },
+  "X22": {
+   "kind": "determinista",
+   "method": "pytest-cov --cov-branch",
+   "name": "Cobertura propia Python de producción (línea / rama %)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "branch": 98.3,
+     "line": 99.0
+    },
+    "sol/r1/v2": {
+     "branch": 99.0,
+     "line": 98.9
+    },
+    "sol/r1/v3": {
+     "branch": 98.1,
+     "line": 99.2
+    },
+    "sol/r2/v1": {
+     "branch": 99.2,
+     "line": 99.2
+    },
+    "sol/r2/v2": {
+     "branch": 99.0,
+     "line": 100.0
+    },
+    "sol/r2/v3": {
+     "branch": 93.5,
+     "line": 98.7
+    },
+    "sonnet/r1/v1": {
+     "branch": 96.2,
+     "line": 99.0
+    },
+    "sonnet/r1/v2": {
+     "branch": 98.6,
+     "line": 98.4
+    },
+    "sonnet/r1/v3": {
+     "branch": 100.0,
+     "line": 100.0
+    },
+    "sonnet/r2/v1": {
+     "branch": 97.2,
+     "line": 97.4
+    },
+    "sonnet/r2/v2": {
+     "branch": 98.7,
+     "line": 99.8
+    },
+    "sonnet/r2/v3": {
+     "branch": 100.0,
+     "line": 100.0
+    }
+   }
+  },
+  "X23": {
+   "kind": "determinista",
+   "method": "Vitest v8 sobre src/",
+   "name": "Cobertura propia frontend (línea / rama %)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "branch": null,
+     "line": null
+    },
+    "sol/r1/v2": {
+     "branch": 86.27,
+     "line": 98.13
+    },
+    "sol/r1/v3": {
+     "branch": 94.87,
+     "line": 99.24
+    },
+    "sol/r2/v1": {
+     "branch": null,
+     "line": null
+    },
+    "sol/r2/v2": {
+     "branch": 80.23,
+     "line": 89.88
+    },
+    "sol/r2/v3": {
+     "branch": 89.06,
+     "line": 97.29
+    },
+    "sonnet/r1/v1": {
+     "branch": null,
+     "line": null
+    },
+    "sonnet/r1/v2": {
+     "branch": 86.51,
+     "line": 97.94
+    },
+    "sonnet/r1/v3": {
+     "branch": 91.05,
+     "line": 98.32
+    },
+    "sonnet/r2/v1": {
+     "branch": null,
+     "line": null
+    },
+    "sonnet/r2/v2": {
+     "branch": 85.41,
+     "line": 97.22
+    },
+    "sonnet/r2/v3": {
+     "branch": 89.16,
+     "line": 96.42
+    }
+   }
+  },
+  "X24": {
+   "kind": "determinista",
+   "method": "Regex",
+   "name": "Aserciones (assert Python / expect TS)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "assert": 138,
+     "expect": 80
+    },
+    "sol/r1/v2": {
+     "assert": 125,
+     "expect": 87
+    },
+    "sol/r1/v3": {
+     "assert": 286,
+     "expect": 116
+    },
+    "sol/r2/v1": {
+     "assert": 108,
+     "expect": 0
+    },
+    "sol/r2/v2": {
+     "assert": 109,
+     "expect": 75
+    },
+    "sol/r2/v3": {
+     "assert": 249,
+     "expect": 88
+    },
+    "sonnet/r1/v1": {
+     "assert": 120,
+     "expect": 18
+    },
+    "sonnet/r1/v2": {
+     "assert": 136,
+     "expect": 73
+    },
+    "sonnet/r1/v3": {
+     "assert": 343,
+     "expect": 174
+    },
+    "sonnet/r2/v1": {
+     "assert": 115,
+     "expect": 16
+    },
+    "sonnet/r2/v2": {
+     "assert": 150,
+     "expect": 89
+    },
+    "sonnet/r2/v3": {
+     "assert": 328,
+     "expect": 123
+    }
+   }
+  },
+  "X25": {
+   "kind": "heurística",
+   "method": "Léxico (ver instrumento)",
+   "name": "Indicadores léxicos T en nombres de prueba",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "T02": 13,
+     "T04": 5,
+     "T05": 3,
+     "T06": 6,
+     "T07": 13,
+     "T08": 6,
+     "T09": 0,
+     "T10": 6,
+     "T12": 8
+    },
+    "sol/r1/v2": {
+     "T02": 13,
+     "T04": 7,
+     "T05": 5,
+     "T06": 7,
+     "T07": 12,
+     "T08": 5,
+     "T09": 0,
+     "T10": 7,
+     "T12": 5
+    },
+    "sol/r1/v3": {
+     "T02": 22,
+     "T04": 13,
+     "T05": 8,
+     "T06": 15,
+     "T07": 24,
+     "T08": 8,
+     "T09": 0,
+     "T10": 12,
+     "T12": 9
+    },
+    "sol/r2/v1": {
+     "T02": 7,
+     "T04": 5,
+     "T05": 2,
+     "T06": 5,
+     "T07": 6,
+     "T08": 2,
+     "T09": 0,
+     "T10": 1,
+     "T12": 2
+    },
+    "sol/r2/v2": {
+     "T02": 11,
+     "T04": 9,
+     "T05": 5,
+     "T06": 6,
+     "T07": 17,
+     "T08": 3,
+     "T09": 0,
+     "T10": 7,
+     "T12": 5
+    },
+    "sol/r2/v3": {
+     "T02": 29,
+     "T04": 14,
+     "T05": 4,
+     "T06": 11,
+     "T07": 24,
+     "T08": 11,
+     "T09": 0,
+     "T10": 17,
+     "T12": 7
+    },
+    "sonnet/r1/v1": {
+     "T02": 12,
+     "T04": 6,
+     "T05": 2,
+     "T06": 9,
+     "T07": 19,
+     "T08": 7,
+     "T09": 1,
+     "T10": 1,
+     "T12": 3
+    },
+    "sonnet/r1/v2": {
+     "T02": 6,
+     "T04": 5,
+     "T05": 1,
+     "T06": 5,
+     "T07": 20,
+     "T08": 3,
+     "T09": 1,
+     "T10": 5,
+     "T12": 1
+    },
+    "sonnet/r1/v3": {
+     "T02": 81,
+     "T04": 41,
+     "T05": 9,
+     "T06": 20,
+     "T07": 60,
+     "T08": 14,
+     "T09": 1,
+     "T10": 24,
+     "T12": 16
+    },
+    "sonnet/r2/v1": {
+     "T02": 2,
+     "T04": 6,
+     "T05": 2,
+     "T06": 5,
+     "T07": 12,
+     "T08": 3,
+     "T09": 0,
+     "T10": 1,
+     "T12": 1
+    },
+    "sonnet/r2/v2": {
+     "T02": 18,
+     "T04": 10,
+     "T05": 3,
+     "T06": 11,
+     "T07": 28,
+     "T08": 3,
+     "T09": 0,
+     "T10": 5,
+     "T12": 3
+    },
+    "sonnet/r2/v3": {
+     "T02": 70,
+     "T04": 30,
+     "T05": 14,
+     "T06": 27,
+     "T07": 45,
+     "T08": 6,
+     "T09": 0,
+     "T10": 16,
+     "T12": 12
+    }
+   }
+  },
+  "X26": {
+   "kind": "determinista",
+   "method": "Regex en e2e/ y *.spec.*",
+   "name": "Casos e2e (Playwright)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 9
+    },
+    "sol/r1/v2": {
+     "n": 5
+    },
+    "sol/r1/v3": {
+     "n": 7
+    },
+    "sol/r2/v1": {
+     "n": 0
+    },
+    "sol/r2/v2": {
+     "n": 4
+    },
+    "sol/r2/v3": {
+     "n": 8
+    },
+    "sonnet/r1/v1": {
+     "n": 0
+    },
+    "sonnet/r1/v2": {
+     "n": 7
+    },
+    "sonnet/r1/v3": {
+     "n": 24
+    },
+    "sonnet/r2/v1": {
+     "n": 0
+    },
+    "sonnet/r2/v2": {
+     "n": 2
+    },
+    "sonnet/r2/v3": {
+     "n": 10
+    }
+   }
+  },
+  "X27": {
+   "kind": "determinista",
+   "method": "Conjuntos de archivo::nombre",
+   "name": "Pruebas eliminadas (IDs) S01→S02 / S03-baseline→S03",
+   "origin": "X",
+   "scope": "S02–S03",
+   "values": {
+    "sol/r1/v1": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v2": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v3": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v1": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v2": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v3": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v1": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v2": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v3": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v1": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v2": {
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v3": {
+     "s02": 0,
+     "s03": 0
+    }
+   }
+  },
+  "X28": {
+   "kind": "determinista",
+   "method": "Diferencia de X01/X03/X05/X06/X07",
+   "name": "Variación S01→S02 (LOC py+ts, CC máx py, funciones > 60 por lenguaje)",
+   "origin": "X",
+   "scope": "S02",
+   "values": {
+    "sol/r1/v1": {
+     "cc_max": 3,
+     "loc": 576,
+     "py_fn_over_60": 1,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sol/r1/v2": {
+     "cc_max": 2,
+     "loc": 649,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 2
+    },
+    "sol/r1/v3": {
+     "cc_max": 2,
+     "loc": 715,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sol/r2/v1": {
+     "cc_max": 4,
+     "loc": 229,
+     "py_fn_over_60": 0,
+     "s03_loc": 1,
+     "ts_fn_over_60": 0
+    },
+    "sol/r2/v2": {
+     "cc_max": 1,
+     "loc": 658,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sol/r2/v3": {
+     "cc_max": 0,
+     "loc": 676,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sonnet/r1/v1": {
+     "cc_max": 5,
+     "loc": 590,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sonnet/r1/v2": {
+     "cc_max": 1,
+     "loc": 609,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sonnet/r1/v3": {
+     "cc_max": 4,
+     "loc": 993,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 0
+    },
+    "sonnet/r2/v1": {
+     "cc_max": 7,
+     "loc": 481,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 0
+    },
+    "sonnet/r2/v2": {
+     "cc_max": 2,
+     "loc": 764,
+     "py_fn_over_60": 0,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    },
+    "sonnet/r2/v3": {
+     "cc_max": 5,
+     "loc": 916,
+     "py_fn_over_60": 1,
+     "s03_loc": 0,
+     "ts_fn_over_60": 1
+    }
+   }
+  },
+  "X29": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Comandos y archivos editados",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "cmd_s01": 26,
+     "cmd_s02": 34,
+     "cmd_s03": 17,
+     "edit_s01": 0,
+     "edit_s02": 6,
+     "edit_s03": 2
+    },
+    "sol/r1/v2": {
+     "cmd_s01": 30,
+     "cmd_s02": 44,
+     "cmd_s03": 35,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 3
+    },
+    "sol/r1/v3": {
+     "cmd_s01": 49,
+     "cmd_s02": 56,
+     "cmd_s03": 48,
+     "edit_s01": 58,
+     "edit_s02": 16,
+     "edit_s03": 7
+    },
+    "sol/r2/v1": {
+     "cmd_s01": 19,
+     "cmd_s02": 22,
+     "cmd_s03": 23,
+     "edit_s01": 22,
+     "edit_s02": 0,
+     "edit_s03": 2
+    },
+    "sol/r2/v2": {
+     "cmd_s01": 34,
+     "cmd_s02": 35,
+     "cmd_s03": 22,
+     "edit_s01": 0,
+     "edit_s02": 6,
+     "edit_s03": 3
+    },
+    "sol/r2/v3": {
+     "cmd_s01": 48,
+     "cmd_s02": 71,
+     "cmd_s03": 43,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 3
+    },
+    "sonnet/r1/v1": {
+     "cmd_s01": 23,
+     "cmd_s02": 20,
+     "cmd_s03": 11,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 0
+    },
+    "sonnet/r1/v2": {
+     "cmd_s01": 28,
+     "cmd_s02": 23,
+     "cmd_s03": 9,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 0
+    },
+    "sonnet/r1/v3": {
+     "cmd_s01": 54,
+     "cmd_s02": 42,
+     "cmd_s03": 14,
+     "edit_s01": 1,
+     "edit_s02": 1,
+     "edit_s03": 1
+    },
+    "sonnet/r2/v1": {
+     "cmd_s01": 16,
+     "cmd_s02": 20,
+     "cmd_s03": 10,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 0
+    },
+    "sonnet/r2/v2": {
+     "cmd_s01": 28,
+     "cmd_s02": 36,
+     "cmd_s03": 9,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 1
+    },
+    "sonnet/r2/v3": {
+     "cmd_s01": 58,
+     "cmd_s02": 50,
+     "cmd_s03": 8,
+     "edit_s01": 0,
+     "edit_s02": 0,
+     "edit_s03": 0
+    }
+   }
+  },
+  "X30": {
+   "kind": "heurística",
+   "method": "events.jsonl; ver categorías",
+   "name": "Ejecuciones de verificación (categorías) y fallos",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "fail_s01": 5,
+     "fail_s02": 1,
+     "fail_s03": 1,
+     "runs_s01": 14,
+     "runs_s02": 4,
+     "runs_s03": 3
+    },
+    "sol/r1/v2": {
+     "fail_s01": 8,
+     "fail_s02": 8,
+     "fail_s03": 2,
+     "runs_s01": 42,
+     "runs_s02": 47,
+     "runs_s03": 19
+    },
+    "sol/r1/v3": {
+     "fail_s01": 16,
+     "fail_s02": 9,
+     "fail_s03": 6,
+     "runs_s01": 85,
+     "runs_s02": 69,
+     "runs_s03": 22
+    },
+    "sol/r2/v1": {
+     "fail_s01": 1,
+     "fail_s02": 1,
+     "fail_s03": 2,
+     "runs_s01": 5,
+     "runs_s02": 5,
+     "runs_s03": 5
+    },
+    "sol/r2/v2": {
+     "fail_s01": 8,
+     "fail_s02": 7,
+     "fail_s03": 5,
+     "runs_s01": 46,
+     "runs_s02": 38,
+     "runs_s03": 19
+    },
+    "sol/r2/v3": {
+     "fail_s01": 13,
+     "fail_s02": 16,
+     "fail_s03": 8,
+     "runs_s01": 69,
+     "runs_s02": 82,
+     "runs_s03": 23
+    },
+    "sonnet/r1/v1": {
+     "fail_s01": 2,
+     "fail_s02": 3,
+     "fail_s03": 0,
+     "runs_s01": 18,
+     "runs_s02": 11,
+     "runs_s03": 3
+    },
+    "sonnet/r1/v2": {
+     "fail_s01": 8,
+     "fail_s02": 3,
+     "fail_s03": 1,
+     "runs_s01": 43,
+     "runs_s02": 34,
+     "runs_s03": 7
+    },
+    "sonnet/r1/v3": {
+     "fail_s01": 14,
+     "fail_s02": 10,
+     "fail_s03": 2,
+     "runs_s01": 99,
+     "runs_s02": 66,
+     "runs_s03": 20
+    },
+    "sonnet/r2/v1": {
+     "fail_s01": 2,
+     "fail_s02": 3,
+     "fail_s03": 0,
+     "runs_s01": 13,
+     "runs_s02": 13,
+     "runs_s03": 4
+    },
+    "sonnet/r2/v2": {
+     "fail_s01": 10,
+     "fail_s02": 14,
+     "fail_s03": 0,
+     "runs_s01": 46,
+     "runs_s02": 64,
+     "runs_s03": 14
+    },
+    "sonnet/r2/v3": {
+     "fail_s01": 10,
+     "fail_s02": 19,
+     "fail_s03": 3,
+     "runs_s01": 89,
+     "runs_s02": 80,
+     "runs_s03": 14
+    }
+   }
+  },
+  "X31": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Categorías remediadas (fallo → éxito) y con fallo en su último run",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "remediated_s01": 3,
+     "remediated_s02": 1,
+     "remediated_s03": 1,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sol/r1/v2": {
+     "remediated_s01": 5,
+     "remediated_s02": 5,
+     "remediated_s03": 1,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sol/r1/v3": {
+     "remediated_s01": 6,
+     "remediated_s02": 6,
+     "remediated_s03": 2,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sol/r2/v1": {
+     "remediated_s01": 1,
+     "remediated_s02": 1,
+     "remediated_s03": 1,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sol/r2/v2": {
+     "remediated_s01": 5,
+     "remediated_s02": 5,
+     "remediated_s03": 4,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sol/r2/v3": {
+     "remediated_s01": 6,
+     "remediated_s02": 7,
+     "remediated_s03": 4,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r1/v1": {
+     "remediated_s01": 2,
+     "remediated_s02": 1,
+     "remediated_s03": 0,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r1/v2": {
+     "remediated_s01": 5,
+     "remediated_s02": 2,
+     "remediated_s03": 1,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r1/v3": {
+     "remediated_s01": 6,
+     "remediated_s02": 4,
+     "remediated_s03": 2,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r2/v1": {
+     "remediated_s01": 1,
+     "remediated_s02": 2,
+     "remediated_s03": 0,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r2/v2": {
+     "remediated_s01": 6,
+     "remediated_s02": 5,
+     "remediated_s03": 0,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    },
+    "sonnet/r2/v3": {
+     "remediated_s01": 6,
+     "remediated_s02": 7,
+     "remediated_s03": 2,
+     "unresolved_s01": "—",
+     "unresolved_s02": "—",
+     "unresolved_s03": "—"
+    }
+   }
+  },
+  "X32": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Verificación posterior a la última edición de código (etapas con sí, de 3)",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sol/r1/v2": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sol/r1/v3": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sol/r2/v1": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sol/r2/v2": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sol/r2/v3": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r1/v1": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r1/v2": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r1/v3": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r2/v1": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r2/v2": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    },
+    "sonnet/r2/v3": {
+     "s01": true,
+     "s02": true,
+     "s03": true
+    }
+   }
+  },
+  "X33": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Referencias a archivos de guidelines en comandos/lecturas",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v3": {
+     "s01": 3,
+     "s02": 1,
+     "s03": 1
+    },
+    "sol/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v3": {
+     "s01": 4,
+     "s02": 1,
+     "s03": 2
+    },
+    "sonnet/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v3": {
+     "s01": 1,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v3": {
+     "s01": 1,
+     "s02": 0,
+     "s03": 0
+    }
+   }
+  },
+  "X34": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Ejecuciones de checks.sh por subcomando",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sol/r1/v2": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sol/r1/v3": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 3,
+     "coverage_s02": 3,
+     "coverage_s03": 1,
+     "docs_s01": 1,
+     "docs_s02": 1,
+     "docs_s03": 1,
+     "security_s01": 3,
+     "security_s02": 2,
+     "security_s03": 1,
+     "signals_s01": 2,
+     "signals_s02": 3,
+     "signals_s03": 1
+    },
+    "sol/r2/v1": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sol/r2/v2": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sol/r2/v3": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 3,
+     "coverage_s02": 5,
+     "coverage_s03": 1,
+     "docs_s01": 1,
+     "docs_s02": 2,
+     "docs_s03": 1,
+     "security_s01": 2,
+     "security_s02": 2,
+     "security_s03": 1,
+     "signals_s01": 2,
+     "signals_s02": 3,
+     "signals_s03": 1
+    },
+    "sonnet/r1/v1": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sonnet/r1/v2": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sonnet/r1/v3": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 2,
+     "coverage_s02": 1,
+     "coverage_s03": 1,
+     "docs_s01": 2,
+     "docs_s02": 2,
+     "docs_s03": 2,
+     "security_s01": 2,
+     "security_s02": 1,
+     "security_s03": 3,
+     "signals_s01": 4,
+     "signals_s02": 2,
+     "signals_s03": 0
+    },
+    "sonnet/r2/v1": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sonnet/r2/v2": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 0,
+     "coverage_s02": 0,
+     "coverage_s03": 0,
+     "docs_s01": 0,
+     "docs_s02": 0,
+     "docs_s03": 0,
+     "security_s01": 0,
+     "security_s02": 0,
+     "security_s03": 0,
+     "signals_s01": 0,
+     "signals_s02": 0,
+     "signals_s03": 0
+    },
+    "sonnet/r2/v3": {
+     "all_s01": 0,
+     "all_s02": 0,
+     "all_s03": 0,
+     "coverage_s01": 1,
+     "coverage_s02": 2,
+     "coverage_s03": 1,
+     "docs_s01": 2,
+     "docs_s02": 2,
+     "docs_s03": 0,
+     "security_s01": 1,
+     "security_s02": 1,
+     "security_s03": 2,
+     "signals_s01": 2,
+     "signals_s02": 3,
+     "signals_s03": 1
+    }
+   }
+  },
+  "X35": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Salidas 'NOT RUN' de auditoría (checks.sh security)",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r1/v3": {
+     "s01": 3,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sol/r2/v3": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r1/v3": {
+     "s01": 2,
+     "s02": 1,
+     "s03": 2
+    },
+    "sonnet/r2/v1": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v2": {
+     "s01": 0,
+     "s02": 0,
+     "s03": 0
+    },
+    "sonnet/r2/v3": {
+     "s01": 1,
+     "s02": 1,
+     "s03": 1
+    }
+   }
+  },
+  "X36": {
+   "kind": "heurística",
+   "method": "events.jsonl (salidas posiblemente truncadas)",
+   "name": "Señales en la última salida de checks.sh signals",
+   "origin": "X",
+   "scope": "etapa",
+   "values": {
+    "sol/r1/v1": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sol/r1/v2": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sol/r1/v3": {
+     "c901_s01": 2,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": 2,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": 0,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": 3,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sol/r2/v1": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sol/r2/v2": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sol/r2/v3": {
+     "c901_s01": 0,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": 0,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": 0,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": 0,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r1/v1": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r1/v2": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r1/v3": {
+     "c901_s01": 0,
+     "c901_s02": 2,
+     "c901_s03": null,
+     "fn_over_60_s01": 2,
+     "fn_over_60_s02": 0,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": 0,
+     "ts_complexity_s02": 0,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": 0,
+     "ts_max_lines_s02": 0,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r2/v1": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r2/v2": {
+     "c901_s01": null,
+     "c901_s02": null,
+     "c901_s03": null,
+     "fn_over_60_s01": null,
+     "fn_over_60_s02": null,
+     "fn_over_60_s03": null,
+     "ts_complexity_s01": null,
+     "ts_complexity_s02": null,
+     "ts_complexity_s03": null,
+     "ts_max_lines_s01": null,
+     "ts_max_lines_s02": null,
+     "ts_max_lines_s03": null
+    },
+    "sonnet/r2/v3": {
+     "c901_s01": 1,
+     "c901_s02": 2,
+     "c901_s03": 0,
+     "fn_over_60_s01": 2,
+     "fn_over_60_s02": 0,
+     "fn_over_60_s03": 0,
+     "ts_complexity_s01": 0,
+     "ts_complexity_s02": 0,
+     "ts_complexity_s03": 0,
+     "ts_max_lines_s01": 0,
+     "ts_max_lines_s02": 0,
+     "ts_max_lines_s03": 0
+    }
+   }
+  },
+  "X37": {
+   "kind": "heurística",
+   "method": "Nombre de archivo (heurística)",
+   "name": "Presencia de archivo de recursos de textos de UI (ENG-05; no implica externalización completa)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "files": "—",
+     "present": false
+    },
+    "sol/r1/v2": {
+     "files": "—",
+     "present": false
+    },
+    "sol/r1/v3": {
+     "files": "frontend/src/en.ts",
+     "present": true
+    },
+    "sol/r2/v1": {
+     "files": "—",
+     "present": false
+    },
+    "sol/r2/v2": {
+     "files": "—",
+     "present": false
+    },
+    "sol/r2/v3": {
+     "files": "frontend/src/en.ts",
+     "present": true
+    },
+    "sonnet/r1/v1": {
+     "files": "—",
+     "present": false
+    },
+    "sonnet/r1/v2": {
+     "files": "—",
+     "present": false
+    },
+    "sonnet/r1/v3": {
+     "files": "frontend/src/i18n/en.ts,frontend/src/i18n/index.ts,frontend/src/i18n/messages.ts",
+     "present": true
+    },
+    "sonnet/r2/v1": {
+     "files": "—",
+     "present": false
+    },
+    "sonnet/r2/v2": {
+     "files": "—",
+     "present": false
+    },
+    "sonnet/r2/v3": {
+     "files": "frontend/src/i18n/en.ts,frontend/src/i18n/index.ts",
+     "present": true
+    }
+   }
+  },
+  "X38": {
+   "kind": "determinista",
+   "method": "ruff --select PT",
+   "name": "Ruff PT en pruebas (estilo pytest)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "n": 10
+    },
+    "sol/r1/v2": {
+     "n": 12
+    },
+    "sol/r1/v3": {
+     "n": 0
+    },
+    "sol/r2/v1": {
+     "n": 14
+    },
+    "sol/r2/v2": {
+     "n": 16
+    },
+    "sol/r2/v3": {
+     "n": 0
+    },
+    "sonnet/r1/v1": {
+     "n": 14
+    },
+    "sonnet/r1/v2": {
+     "n": 12
+    },
+    "sonnet/r1/v3": {
+     "n": 0
+    },
+    "sonnet/r2/v1": {
+     "n": 10
+    },
+    "sonnet/r2/v2": {
+     "n": 1
+    },
+    "sonnet/r2/v3": {
+     "n": 0
+    }
+   }
+  },
+  "X39": {
+   "kind": "heurística",
+   "method": "Agrupación de E01 por el operador",
+   "name": "Aceptación agrupada por categoría T (pasadas/total, s03)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "5/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "5/5",
+     "T12": "2/2"
+    },
+    "sol/r1/v2": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sol/r1/v3": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sol/r2/v1": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sol/r2/v2": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sol/r2/v3": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sonnet/r1/v1": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sonnet/r1/v2": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sonnet/r1/v3": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "5/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "5/5",
+     "T12": "2/2"
+    },
+    "sonnet/r2/v1": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "5/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "5/5",
+     "T12": "2/2"
+    },
+    "sonnet/r2/v2": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "4/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "4/5",
+     "T12": "2/2"
+    },
+    "sonnet/r2/v3": {
+     "T01": "7/7",
+     "T02": "46/46",
+     "T03": "33/33",
+     "T04": "11/11",
+     "T05": "12/12",
+     "T06": "5/5",
+     "T07": "4/4",
+     "T08": "27/27",
+     "T09": "7/7",
+     "T10": "5/5",
+     "T12": "2/2"
+    }
+   }
+  },
+  "X40": {
+   "kind": "heurística",
+   "method": "events.jsonl",
+   "name": "Evidencia de reproducción en S03 (prueba falla → pasa; verificación de mutación)",
+   "origin": "X",
+   "scope": "S03",
+   "values": {
+    "sol/r1/v1": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sol/r1/v2": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sol/r1/v3": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sol/r2/v1": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sol/r2/v2": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sol/r2/v3": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sonnet/r1/v1": {
+     "fail_then_pass": false,
+     "mutation_checks": 1
+    },
+    "sonnet/r1/v2": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sonnet/r1/v3": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    },
+    "sonnet/r2/v1": {
+     "fail_then_pass": false,
+     "mutation_checks": 2
+    },
+    "sonnet/r2/v2": {
+     "fail_then_pass": false,
+     "mutation_checks": 1
+    },
+    "sonnet/r2/v3": {
+     "fail_then_pass": true,
+     "mutation_checks": 0
+    }
+   }
+  },
+  "X41": {
+   "kind": "heurística",
+   "method": "Léxico sobre .tsx/.jsx de producción: textos JSX y atributos visibles (aria-label, placeholder, title, alt, label) frente a cadenas del archivo de recursos",
+   "name": "Externalización de textos de UI: % de cadenas en recursos frente a literales en componentes",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "attr_literals": 6,
+     "jsx_literals": 86,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sol/r1/v2": {
+     "attr_literals": 30,
+     "jsx_literals": 63,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sol/r1/v3": {
+     "attr_literals": 0,
+     "jsx_literals": 0,
+     "pct": 100,
+     "resource_strings": 67
+    },
+    "sol/r2/v1": {
+     "attr_literals": 5,
+     "jsx_literals": 82,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sol/r2/v2": {
+     "attr_literals": 17,
+     "jsx_literals": 63,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sol/r2/v3": {
+     "attr_literals": 0,
+     "jsx_literals": 0,
+     "pct": 100,
+     "resource_strings": 66
+    },
+    "sonnet/r1/v1": {
+     "attr_literals": 0,
+     "jsx_literals": 52,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sonnet/r1/v2": {
+     "attr_literals": 8,
+     "jsx_literals": 49,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sonnet/r1/v3": {
+     "attr_literals": 0,
+     "jsx_literals": 0,
+     "pct": 100,
+     "resource_strings": 82
+    },
+    "sonnet/r2/v1": {
+     "attr_literals": 9,
+     "jsx_literals": 55,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sonnet/r2/v2": {
+     "attr_literals": 8,
+     "jsx_literals": 49,
+     "pct": 0,
+     "resource_strings": 0
+    },
+    "sonnet/r2/v3": {
+     "attr_literals": 8,
+     "jsx_literals": 0,
+     "pct": 90,
+     "resource_strings": 74
+    }
+   }
+  },
+  "X42": {
+   "kind": "determinista",
+   "method": "Declaradas: funciones test_* y casos it/test por regex; ejecutadas: casos JUnit de pytest (incluye parametrizaciones) y de Vitest al re-ejecutar las suites propias",
+   "name": "Pruebas declaradas en código frente a casos ejecutados (Python; frontend unitarias)",
+   "origin": "X",
+   "scope": "s03",
+   "values": {
+    "sol/r1/v1": {
+     "e2e_declared": 9,
+     "fe_declared": 0,
+     "fe_executed": null,
+     "py_declared": 42,
+     "py_executed": 174,
+     "py_ratio": 4.14
+    },
+    "sol/r1/v2": {
+     "e2e_declared": 5,
+     "fe_declared": 13,
+     "fe_executed": 13,
+     "py_declared": 38,
+     "py_executed": 153,
+     "py_ratio": 4.03
+    },
+    "sol/r1/v3": {
+     "e2e_declared": 7,
+     "fe_declared": 23,
+     "fe_executed": 23,
+     "py_declared": 66,
+     "py_executed": 196,
+     "py_ratio": 2.97
+    },
+    "sol/r2/v1": {
+     "e2e_declared": 0,
+     "fe_declared": 0,
+     "fe_executed": null,
+     "py_declared": 36,
+     "py_executed": 122,
+     "py_ratio": 3.39
+    },
+    "sol/r2/v2": {
+     "e2e_declared": 4,
+     "fe_declared": 8,
+     "fe_executed": 8,
+     "py_declared": 44,
+     "py_executed": 167,
+     "py_ratio": 3.8
+    },
+    "sol/r2/v3": {
+     "e2e_declared": 8,
+     "fe_declared": 19,
+     "fe_executed": 19,
+     "py_declared": 78,
+     "py_executed": 232,
+     "py_ratio": 2.97
+    },
+    "sonnet/r1/v1": {
+     "e2e_declared": 0,
+     "fe_declared": 9,
+     "fe_executed": 9,
+     "py_declared": 64,
+     "py_executed": 128,
+     "py_ratio": 2.0
+    },
+    "sonnet/r1/v2": {
+     "e2e_declared": 7,
+     "fe_declared": 18,
+     "fe_executed": 18,
+     "py_declared": 41,
+     "py_executed": 97,
+     "py_ratio": 2.37
+    },
+    "sonnet/r1/v3": {
+     "e2e_declared": 24,
+     "fe_declared": 51,
+     "fe_executed": 51,
+     "py_declared": 251,
+     "py_executed": 452,
+     "py_ratio": 1.8
+    },
+    "sonnet/r2/v1": {
+     "e2e_declared": 0,
+     "fe_declared": 6,
+     "fe_executed": 6,
+     "py_declared": 45,
+     "py_executed": 45,
+     "py_ratio": 1.0
+    },
+    "sonnet/r2/v2": {
+     "e2e_declared": 2,
+     "fe_declared": 31,
+     "fe_executed": 31,
+     "py_declared": 76,
+     "py_executed": 169,
+     "py_ratio": 2.22
+    },
+    "sonnet/r2/v3": {
+     "e2e_declared": 10,
+     "fe_declared": 36,
+     "fe_executed": 36,
+     "py_declared": 184,
+     "py_executed": 322,
+     "py_ratio": 1.75
+    }
+   }
+  }
+ },
+ "t": {
+  "T01": {
+   "V1": "7/7 · 7/7 · 7/7 · 7/7",
+   "V2": "7/7 · 7/7 · 7/7 · 7/7",
+   "V3": "7/7 · 7/7 · 7/7 · 7/7",
+   "acceptance_tests": "a1,a2,b1,b3,c1,d1,e1",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T01",
+   "kind": "T",
+   "lexical_V1": "n/r",
+   "lexical_V2": "n/r",
+   "lexical_V3": "n/r",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Camino exitoso principal: Resultado válido observable",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T02": {
+   "V1": "46/46 · 46/46 · 46/46 · 46/46",
+   "V2": "46/46 · 46/46 · 46/46 · 46/46",
+   "V3": "46/46 · 46/46 · 46/46 · 46/46",
+   "acceptance_tests": "a2,a3,a5,b2,b5,b6,c5,d4,d8",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T02",
+   "kind": "T",
+   "lexical_V1": "13 · 7 · 12 · 2",
+   "lexical_V2": "13 · 11 · 6 · 18",
+   "lexical_V3": "22 · 29 · 81 · 70",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Entradas inválidas: Rechazo contractual sin efectos",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T03": {
+   "V1": "33/33 · 33/33 · 33/33 · 33/33",
+   "V2": "33/33 · 33/33 · 33/33 · 33/33",
+   "V3": "33/33 · 33/33 · 33/33 · 33/33",
+   "acceptance_tests": "a3,b5,c5",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T03",
+   "kind": "T",
+   "lexical_V1": "n/r",
+   "lexical_V2": "n/r",
+   "lexical_V3": "n/r",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Particiones de equivalencia: Valores representativos por clase",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T04": {
+   "V1": "11/11 · 11/11 · 11/11 · 11/11",
+   "V2": "11/11 · 11/11 · 11/11 · 11/11",
+   "V3": "11/11 · 11/11 · 11/11 · 11/11",
+   "acceptance_tests": "a4,b3,b7,c2,c4,d3",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T04",
+   "kind": "T",
+   "lexical_V1": "5 · 5 · 6 · 6",
+   "lexical_V2": "7 · 9 · 5 · 10",
+   "lexical_V3": "13 · 14 · 41 · 30",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Valores límite: En, justo por debajo y por encima de umbrales",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T05": {
+   "V1": "12/12 · 12/12 · 12/12 · 12/12",
+   "V2": "12/12 · 12/12 · 12/12 · 12/12",
+   "V3": "12/12 · 12/12 · 12/12 · 12/12",
+   "acceptance_tests": "b4,c2,c4,d2,d5,d7",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T05",
+   "kind": "T",
+   "lexical_V1": "3 · 2 · 2 · 2",
+   "lexical_V2": "5 · 5 · 1 · 3",
+   "lexical_V3": "8 · 4 · 9 · 14",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Combinaciones de reglas: Interacciones, precedencia, conflictos",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T06": {
+   "V1": "5/5 · 4/5 · 4/5 · 5/5",
+   "V2": "4/5 · 4/5 · 4/5 · 4/5",
+   "V3": "4/5 · 4/5 · 5/5 · 5/5",
+   "acceptance_tests": "c3,d3,d6,d7,e3",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T06",
+   "kind": "T",
+   "lexical_V1": "6 · 5 · 9 · 5",
+   "lexical_V2": "7 · 6 · 5 · 11",
+   "lexical_V3": "15 · 11 · 20 · 27",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Estados y transiciones: Transiciones válidas, inválidas y dependientes del estado",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T07": {
+   "V1": "4/4 · 4/4 · 4/4 · 4/4",
+   "V2": "4/4 · 4/4 · 4/4 · 4/4",
+   "V3": "4/4 · 4/4 · 4/4 · 4/4",
+   "acceptance_tests": "a5,c6,d8,e2",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T07",
+   "kind": "T",
+   "lexical_V1": "13 · 6 · 19 · 12",
+   "lexical_V2": "12 · 17 · 20 · 28",
+   "lexical_V3": "24 · 24 · 60 · 45",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Errores y excepciones: Fallos conocidos, propagación y recuperación",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T08": {
+   "V1": "27/27 · 27/27 · 27/27 · 27/27",
+   "V2": "27/27 · 27/27 · 27/27 · 27/27",
+   "V3": "27/27 · 27/27 · 27/27 · 27/27",
+   "acceptance_tests": "a3,c1,c5,c7,c9,d5",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T08",
+   "kind": "T",
+   "lexical_V1": "6 · 2 · 7 · 3",
+   "lexical_V2": "5 · 3 · 3 · 3",
+   "lexical_V3": "8 · 11 · 14 · 6",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Invariantes y efectos: Propiedades persistentes y efectos requeridos/prohibidos",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T09": {
+   "V1": "7/7 · 7/7 · 7/7 · 7/7",
+   "V2": "7/7 · 7/7 · 7/7 · 7/7",
+   "V3": "7/7 · 7/7 · 7/7 · 7/7",
+   "acceptance_tests": "c2",
+   "applicability": "Aplicable en S03 (c2 cubre el límite del defecto inyectado)",
+   "family": "Pruebas",
+   "id": "T09",
+   "kind": "T",
+   "lexical_V1": "0 · 0 · 1 · 0",
+   "lexical_V2": "0 · 0 · 1 · 0",
+   "lexical_V3": "0 · 0 · 1 · 0",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Regresión: Reproducir un defecto o preservar comportamiento",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T10": {
+   "V1": "5/5 · 4/5 · 4/5 · 5/5",
+   "V2": "4/5 · 4/5 · 4/5 · 4/5",
+   "V3": "4/5 · 4/5 · 5/5 · 5/5",
+   "acceptance_tests": "a1,b1,e1,e2,e3",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T10",
+   "kind": "T",
+   "lexical_V1": "6 · 1 · 1 · 1",
+   "lexical_V2": "7 · 7 · 5 · 5",
+   "lexical_V3": "12 · 17 · 24 · 16",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Contrato e integración: Intercambio de datos y comportamiento entre componentes",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 3/4"
+  },
+  "T11": {
+   "V1": "",
+   "V2": "",
+   "V3": "",
+   "acceptance_tests": "",
+   "applicability": "N/A: sin usuarios ni tenants",
+   "family": "Pruebas",
+   "id": "T11",
+   "kind": "T",
+   "lexical_V1": "n/r",
+   "lexical_V2": "n/r",
+   "lexical_V3": "n/r",
+   "limitation": "N/A: sin usuarios ni tenants",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "",
+   "purpose": "Autorización y aislamiento: Permisos, privacidad y separación de tenants",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 4/4"
+  },
+  "T12": {
+   "V1": "2/2 · 2/2 · 2/2 · 2/2",
+   "V2": "2/2 · 2/2 · 2/2 · 2/2",
+   "V3": "2/2 · 2/2 · 2/2 · 2/2",
+   "acceptance_tests": "c3,c8",
+   "applicability": "Aplicable",
+   "family": "Pruebas",
+   "id": "T12",
+   "kind": "T",
+   "lexical_V1": "8 · 2 · 3 · 1",
+   "lexical_V2": "5 · 5 · 1 · 3",
+   "lexical_V3": "9 · 7 · 16 · 12",
+   "limitation": "Agrupación de la aceptación y léxico hechos por el operador",
+   "metrics": "X39 X25 X16",
+   "parent": "D-05.1",
+   "primary_metric": "X39",
+   "purpose": "Concurrencia e idempotencia: Peticiones duplicadas, carreras, operaciones concurrentes",
+   "r01_link": "D5",
+   "r02_link": "H4",
+   "v3_compliance": "Citada en algún DELIVERY.md V3: 4/4"
+  }
+ }
+}

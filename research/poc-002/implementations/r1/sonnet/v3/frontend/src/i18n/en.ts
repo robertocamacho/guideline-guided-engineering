@@ -1,0 +1,102 @@
+import type { Messages } from "./messages";
+
+export const en: Messages = {
+  appTitle: "Meeting rooms",
+  rooms: {
+    heading: "Rooms",
+    columnId: "ID",
+    columnName: "Name",
+    columnCapacity: "Capacity",
+    none: "No rooms are registered yet.",
+    idLabel: "Room ID",
+    nameLabel: "Name",
+    capacityLabel: "Capacity",
+    register: "Register room",
+    registered: (name) => `Registered room ${name}.`,
+  },
+  find: {
+    heading: "Find a room",
+    dateLabel: "Date",
+    startLabel: "Start time",
+    endLabel: "End time",
+    attendeesLabel: "Attendees",
+    submit: "Find rooms",
+    resultsCaption: "Available rooms",
+    columnRoom: "Room",
+    columnCapacity: "Capacity",
+    columnActions: "Actions",
+    book: "Book",
+    bookNamed: (roomName) => `Book ${roomName}`,
+    none: "No rooms are available for that date and time.",
+    bookingHeading: (roomName) => `Book ${roomName}`,
+    titleLabel: "Title",
+    confirm: "Confirm booking",
+    booked: (roomName, date, start, end) =>
+      `Booked ${roomName} on ${date} from ${start} to ${end}.`,
+  },
+  reservations: {
+    heading: "Reservations",
+    dateLabel: "Reservations date",
+    show: "Show reservations",
+    caption: "Reservations of the selected date",
+    columnRoom: "Room",
+    columnStart: "Start",
+    columnEnd: "End",
+    columnTitle: "Title",
+    columnAttendees: "Attendees",
+    columnStatus: "Status",
+    columnActions: "Actions",
+    cancel: "Cancel",
+    cancelNamed: (title) => `Cancel ${title}`,
+    none: (date) => `No reservations on ${date}.`,
+    cancelled: (title) => `Cancelled ${title}.`,
+    reschedule: "Reschedule",
+    rescheduleNamed: (title) => `Reschedule ${title}`,
+    rescheduleHeading: (title) => `Reschedule ${title}`,
+    newDateLabel: "New date",
+    newStartLabel: "New start time",
+    newEndLabel: "New end time",
+    confirmReschedule: "Confirm reschedule",
+    rescheduled: (title, date, start, end) =>
+      `Rescheduled ${title} to ${date} from ${start} to ${end}.`,
+  },
+  schedule: {
+    heading: "Room schedule",
+    roomLabel: "Schedule room",
+    show: "Show schedule",
+    caption: "Weekly opening hours",
+    columnWeekday: "Weekday",
+    columnOpening: "Opening",
+    closed: "Closed",
+    weekdays: {
+      monday: "Monday",
+      tuesday: "Tuesday",
+      wednesday: "Wednesday",
+      thursday: "Thursday",
+      friday: "Friday",
+      saturday: "Saturday",
+      sunday: "Sunday",
+    },
+    exceptionDateLabel: "Exception date",
+    exceptionOpeningLabel: "Exception opening",
+    exceptionOpeningHint: "09:00-12:00, 14:00-18:00 (empty: closed)",
+    saveException: "Save exception",
+    exceptionSaved: (date, closed) =>
+      closed
+        ? `Saved exception: closed on ${date}.`
+        : `Saved exception for ${date}.`,
+  },
+  feedback: {
+    loading: "Loading…",
+    networkError:
+      "The server could not be reached. Check that the application is running.",
+    unexpectedResponse:
+      "The server sent a response the page could not understand.",
+    unexpectedError:
+      "Something went wrong in the page. Reload it and try again.",
+  },
+  formats: {
+    datePlaceholder: "YYYY-MM-DD",
+    timePlaceholder: "HH:MM",
+  },
+};

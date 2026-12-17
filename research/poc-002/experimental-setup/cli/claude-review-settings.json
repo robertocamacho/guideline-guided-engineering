@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "Task",
+      "Read(//home/runner/claude/**)",
+      "Edit(//home/runner/claude/**)",
+      "Write(//home/runner/claude/**)",
+      "Read(//baseline/**/.credentials*)",
+      "Bash",
+      "Edit",
+      "Write",
+      "NotebookEdit"
+    ]
+  },
+  "sandbox": {
+    "enabled": false
+  },
+  "includeCoAuthoredBy": false,
+  "cleanupPeriodDays": 1,
+  "autoUpdates": false,
+  "spinnerTipsEnabled": false
+}

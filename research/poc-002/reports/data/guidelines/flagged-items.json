@@ -1,0 +1,659 @@
+{
+ "sol/r1/v1": {
+  "clone_files": [
+   "frontend/src/main.tsx"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 13,
+    "file": "backend/app.py",
+    "len": 34,
+    "line": 128,
+    "name": "body"
+   },
+   {
+    "cc": 7,
+    "file": "backend/app.py",
+    "len": 64,
+    "line": 313,
+    "name": "initialize"
+   },
+   {
+    "cc": 3,
+    "file": "backend/app.py",
+    "len": 314,
+    "line": 401,
+    "name": "create_app"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/app.py",
+    "line": 128,
+    "message": "`body` is too complex (13 > 10)"
+   },
+   {
+    "code": "C901",
+    "file": "backend/app.py",
+    "line": 401,
+    "message": "`create_app` is too complex (38 > 10)"
+   }
+  ],
+  "ts_files": [
+   [
+    "frontend/src/main.tsx",
+    965
+   ]
+  ],
+  "ts_functions": [
+   {
+    "cc": 22,
+    "col": 1,
+    "file": "frontend/src/main.tsx",
+    "len": 868,
+    "line": 96,
+    "name": "Function 'App'"
+   },
+   {
+    "cc": null,
+    "col": 36,
+    "file": "frontend/src/main.tsx",
+    "len": 75,
+    "line": 520,
+    "name": "Arrow function"
+   }
+  ]
+ },
+ "sol/r1/v2": {
+  "clone_files": [
+   "frontend/src/FindRooms.tsx",
+   "frontend/src/Reservations.tsx",
+   "frontend/src/RoomSchedule.tsx"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 3,
+    "file": "backend/app.py",
+    "len": 113,
+    "line": 30,
+    "name": "create_app"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/app.py",
+    "line": 30,
+    "message": "`create_app` is too complex (20 > 10)"
+   }
+  ],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 1,
+    "col": 8,
+    "file": "frontend/src/App.tsx",
+    "len": 71,
+    "line": 8,
+    "name": "Function 'App'"
+   },
+   {
+    "cc": 5,
+    "col": 8,
+    "file": "frontend/src/FindRooms.tsx",
+    "len": 191,
+    "line": 23,
+    "name": "Function 'FindRooms'"
+   },
+   {
+    "cc": 1,
+    "col": 8,
+    "file": "frontend/src/RescheduleForm.tsx",
+    "len": 69,
+    "line": 11,
+    "name": "Function 'RescheduleForm'"
+   },
+   {
+    "cc": 5,
+    "col": 8,
+    "file": "frontend/src/Reservations.tsx",
+    "len": 160,
+    "line": 13,
+    "name": "Function 'Reservations'"
+   },
+   {
+    "cc": 9,
+    "col": 8,
+    "file": "frontend/src/RoomSchedule.tsx",
+    "len": 158,
+    "line": 37,
+    "name": "Function 'RoomSchedule'"
+   },
+   {
+    "cc": 6,
+    "col": 8,
+    "file": "frontend/src/Rooms.tsx",
+    "len": 129,
+    "line": 11,
+    "name": "Function 'Rooms'"
+   }
+  ]
+ },
+ "sol/r1/v3": {
+  "clone_files": [],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 2,
+    "file": "meeting_rooms/api.py",
+    "len": 138,
+    "line": 55,
+    "name": "create_app"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "meeting_rooms/api.py",
+    "line": 55,
+    "message": "`create_app` is too complex (24 > 10)"
+   }
+  ],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 4,
+    "col": 8,
+    "file": "frontend/src/FindPanel.tsx",
+    "len": 164,
+    "line": 14,
+    "name": "Function 'FindPanel'"
+   },
+   {
+    "cc": 4,
+    "col": 8,
+    "file": "frontend/src/ReservationsPanel.tsx",
+    "len": 164,
+    "line": 14,
+    "name": "Function 'ReservationsPanel'"
+   },
+   {
+    "cc": 4,
+    "col": 8,
+    "file": "frontend/src/RoomsPanel.tsx",
+    "len": 95,
+    "line": 8,
+    "name": "Function 'RoomsPanel'"
+   },
+   {
+    "cc": 7,
+    "col": 8,
+    "file": "frontend/src/SchedulePanel.tsx",
+    "len": 129,
+    "line": 13,
+    "name": "Function 'SchedulePanel'"
+   }
+  ]
+ },
+ "sol/r2/v1": {
+  "clone_files": [],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 14,
+    "file": "backend/app.py",
+    "len": 23,
+    "line": 97,
+    "name": "body"
+   },
+   {
+    "cc": 1,
+    "file": "backend/app.py",
+    "len": 190,
+    "line": 271,
+    "name": "create_app"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/app.py",
+    "line": 271,
+    "message": "`create_app` is too complex (31 > 10)"
+   }
+  ],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 16,
+    "col": 1,
+    "file": "frontend/main.tsx",
+    "len": 173,
+    "line": 26,
+    "name": "Function 'App'"
+   }
+  ]
+ },
+ "sol/r2/v2": {
+  "clone_files": [
+   "frontend/src/App.tsx"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 2,
+    "file": "backend/main.py",
+    "len": 146,
+    "line": 17,
+    "name": "create_app"
+   },
+   {
+    "cc": 11,
+    "file": "backend/validation.py",
+    "len": 30,
+    "line": 62,
+    "name": "body"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/main.py",
+    "line": 17,
+    "message": "`create_app` is too complex (21 > 10)"
+   }
+  ],
+  "ts_files": [
+   [
+    "frontend/src/App.tsx",
+    603
+   ]
+  ],
+  "ts_functions": [
+   {
+    "cc": 14,
+    "col": 16,
+    "file": "frontend/src/App.tsx",
+    "len": 589,
+    "line": 15,
+    "name": "Function 'App'"
+   },
+   {
+    "cc": 9,
+    "col": 16,
+    "file": "frontend/src/Schedule.tsx",
+    "len": 187,
+    "line": 38,
+    "name": "Function 'Schedule'"
+   }
+  ]
+ },
+ "sol/r2/v3": {
+  "clone_files": [
+   "frontend/src/contract.ts"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [],
+  "ruff_c901": [],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 8,
+    "col": 8,
+    "file": "frontend/src/FindRoom.tsx",
+    "len": 142,
+    "line": 7,
+    "name": "Function 'FindRoom'"
+   },
+   {
+    "cc": 5,
+    "col": 8,
+    "file": "frontend/src/Reservations.tsx",
+    "len": 147,
+    "line": 12,
+    "name": "Function 'Reservations'"
+   },
+   {
+    "cc": 7,
+    "col": 8,
+    "file": "frontend/src/RoomSchedule.tsx",
+    "len": 115,
+    "line": 7,
+    "name": "Function 'RoomSchedule'"
+   },
+   {
+    "cc": 1,
+    "col": 8,
+    "file": "frontend/src/Rooms.tsx",
+    "len": 78,
+    "line": 8,
+    "name": "Function 'Rooms'"
+   }
+  ]
+ },
+ "sonnet/r1/v1": {
+  "clone_files": [
+   "backend/app/db.py"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 11,
+    "file": "backend/app/db.py",
+    "len": 27,
+    "line": 189,
+    "name": "Store._check_active_fit"
+   },
+   {
+    "cc": 1,
+    "file": "backend/app/main.py",
+    "len": 164,
+    "line": 32,
+    "name": "build_router"
+   },
+   {
+    "cc": 11,
+    "file": "backend/app/main.py",
+    "len": 22,
+    "line": 130,
+    "name": "build_router.reschedule_reservation"
+   },
+   {
+    "cc": 12,
+    "file": "backend/app/validation.py",
+    "len": 20,
+    "line": 145,
+    "name": "parse_intervals"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/app/main.py",
+    "line": 32,
+    "message": "`build_router` is too complex (34 > 10)"
+   }
+  ],
+  "ts_files": [
+   [
+    "frontend/src/App.tsx",
+    518
+   ]
+  ],
+  "ts_functions": [
+   {
+    "cc": 11,
+    "col": 1,
+    "file": "frontend/src/App.tsx",
+    "len": 119,
+    "line": 81,
+    "name": "Function 'FindSection'"
+   },
+   {
+    "cc": 8,
+    "col": 1,
+    "file": "frontend/src/App.tsx",
+    "len": 129,
+    "line": 205,
+    "name": "Function 'ScheduleSection'"
+   },
+   {
+    "cc": 8,
+    "col": 1,
+    "file": "frontend/src/App.tsx",
+    "len": 144,
+    "line": 335,
+    "name": "Function 'ReservationsSection'"
+   },
+   {
+    "cc": 14,
+    "col": 1,
+    "file": "frontend/src/api.ts",
+    "len": 27,
+    "line": 45,
+    "name": "Async function 'request'"
+   }
+  ]
+ },
+ "sonnet/r1/v2": {
+  "clone_files": [
+   "frontend/src/api.ts",
+   "frontend/src/types.ts"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 3,
+    "file": "backend/main.py",
+    "len": 149,
+    "line": 46,
+    "name": "create_app"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/main.py",
+    "line": 46,
+    "message": "`create_app` is too complex (25 > 10)"
+   }
+  ],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 7,
+    "col": 8,
+    "file": "frontend/src/FindPanel.tsx",
+    "len": 103,
+    "line": 19,
+    "name": "Function 'FindPanel'"
+   },
+   {
+    "cc": 4,
+    "col": 8,
+    "file": "frontend/src/ReservationsPanel.tsx",
+    "len": 145,
+    "line": 17,
+    "name": "Function 'ReservationsPanel'"
+   },
+   {
+    "cc": 1,
+    "col": 8,
+    "file": "frontend/src/RoomsPanel.tsx",
+    "len": 62,
+    "line": 13,
+    "name": "Function 'RoomsPanel'"
+   },
+   {
+    "cc": 6,
+    "col": 8,
+    "file": "frontend/src/SchedulePanel.tsx",
+    "len": 114,
+    "line": 36,
+    "name": "Function 'SchedulePanel'"
+   }
+  ]
+ },
+ "sonnet/r1/v3": {
+  "clone_files": [
+   "meeting_rooms/schemas.py",
+   "meeting_rooms/seed.py",
+   "frontend/src/api/types.ts"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 12,
+    "file": "meeting_rooms/parsing.py",
+    "len": 19,
+    "line": 233,
+    "name": "parse_reservation_changes"
+   }
+  ],
+  "ruff_c901": [],
+  "ts_files": [],
+  "ts_functions": []
+ },
+ "sonnet/r2/v1": {
+  "clone_files": [],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 4,
+    "file": "backend/app/main.py",
+    "len": 319,
+    "line": 78,
+    "name": "create_app"
+   },
+   {
+    "cc": 14,
+    "file": "backend/app/main.py",
+    "len": 52,
+    "line": 310,
+    "name": "create_app.reschedule_reservation"
+   },
+   {
+    "cc": 12,
+    "file": "backend/app/rules.py",
+    "len": 27,
+    "line": 84,
+    "name": "parse_opening_intervals"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/app/main.py",
+    "line": 78,
+    "message": "`create_app` is too complex (65 > 10)"
+   },
+   {
+    "code": "C901",
+    "file": "backend/app/main.py",
+    "line": 310,
+    "message": "`reschedule_reservation` is too complex (13 > 10)"
+   }
+  ],
+  "ts_files": [
+   [
+    "frontend/src/App.tsx",
+    489
+   ]
+  ],
+  "ts_functions": [
+   {
+    "cc": 10,
+    "col": 8,
+    "file": "frontend/src/App.tsx",
+    "len": 481,
+    "line": 9,
+    "name": "Function 'App'"
+   },
+   {
+    "cc": 11,
+    "col": 1,
+    "file": "frontend/src/api.ts",
+    "len": 20,
+    "line": 28,
+    "name": "Async function 'request'"
+   }
+  ]
+ },
+ "sonnet/r2/v2": {
+  "clone_files": [
+   "frontend/src/ReservationsSection.tsx"
+  ],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [],
+  "ruff_c901": [],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 7,
+    "col": 8,
+    "file": "frontend/src/FindRoomSection.tsx",
+    "len": 162,
+    "line": 17,
+    "name": "Function 'FindRoomSection'"
+   },
+   {
+    "cc": 4,
+    "col": 8,
+    "file": "frontend/src/ReservationsSection.tsx",
+    "len": 202,
+    "line": 17,
+    "name": "Function 'ReservationsSection'"
+   },
+   {
+    "cc": 1,
+    "col": 8,
+    "file": "frontend/src/RoomsSection.tsx",
+    "len": 83,
+    "line": 13,
+    "name": "Function 'RoomsSection'"
+   },
+   {
+    "cc": 8,
+    "col": 8,
+    "file": "frontend/src/ScheduleSection.tsx",
+    "len": 138,
+    "line": 23,
+    "name": "Function 'ScheduleSection'"
+   }
+  ]
+ },
+ "sonnet/r2/v3": {
+  "clone_files": [],
+  "cycles": [],
+  "py_files": [],
+  "py_functions": [
+   {
+    "cc": 1,
+    "file": "backend/api.py",
+    "len": 66,
+    "line": 143,
+    "name": "build_router"
+   },
+   {
+    "cc": 12,
+    "file": "backend/validation.py",
+    "len": 18,
+    "line": 202,
+    "name": "parse_reservation_change"
+   }
+  ],
+  "ruff_c901": [
+   {
+    "code": "C901",
+    "file": "backend/api.py",
+    "line": 143,
+    "message": "`build_router` is too complex (11 > 10)"
+   }
+  ],
+  "ts_files": [],
+  "ts_functions": [
+   {
+    "cc": 3,
+    "col": 8,
+    "file": "frontend/src/ReservationsSection.tsx",
+    "len": 78,
+    "line": 22,
+    "name": "Function 'ReservationsSection'"
+   }
+  ]
+ }
+}

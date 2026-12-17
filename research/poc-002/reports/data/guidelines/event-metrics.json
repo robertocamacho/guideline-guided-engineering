@@ -1,0 +1,1568 @@
+{
+ "method": {
+  "categories": {
+   "build": "npm run build|vite build",
+   "checks_all": "checks\\.sh(\\s+all)?\\s*($|[)>]|2>)",
+   "checks_coverage": "checks\\.sh\\s+coverage",
+   "checks_docs": "checks\\.sh\\s+docs",
+   "checks_security": "checks\\.sh\\s+security",
+   "checks_signals": "checks\\.sh\\s+signals",
+   "depcruise": "depcruise|npm run deps",
+   "diff_baseline": "diff -ru|diff -r |/baseline",
+   "e2e_tests": "playwright|npm run e2e",
+   "fe_unit_tests": "\\bvitest\\b|npm (run )?test\\b|npm run coverage",
+   "format_check": "prettier|format:check|ruff format",
+   "import_linter": "lint-imports",
+   "lock_check": "uv lock --check|npm ci --dry-run",
+   "measure": "npm run measure|eslint\\.measure",
+   "py_lint": "\\bruff\\s+check\\b",
+   "py_tests": "\\bpytest\\b",
+   "py_types": "\\bmypy\\b",
+   "pylint": "\\bpylint\\b",
+   "radon": "\\bradon\\b",
+   "secrets": "detect-secrets",
+   "smoke_run": "start\\.sh|uvicorn|curl ",
+   "ts_lint": "\\beslint\\b|npm run lint",
+   "ts_types": "\\btsc\\b|npm run typecheck",
+   "vuln_audit": "pip-audit|npm audit"
+  },
+  "guides": {
+   "canonical": "ai-assisted-software-factory-guidelines.md",
+   "dt": "deterministic-tooling-guidelines.md",
+   "security_profile": "security-profile.md"
+  },
+  "no_fail": [
+   "diff_baseline",
+   "smoke_run"
+  ],
+  "output_fail": {
+   "e2e_tests": "^\\s*[1-9]\\d* failed\\s*$",
+   "fe_unit_tests": "Tests\\s+[1-9]\\d* failed",
+   "format_check": "Would reformat|would be reformatted|Code style issues found",
+   "import_linter": "Contracts: \\d+ kept, [1-9]\\d* broken",
+   "py_lint": "Found [1-9]\\d* errors?\\b(?! \\([1-9]\\d* fixed, 0 remaining)",
+   "py_tests": "\\b[1-9]\\d* (failed|errors?)\\b[^\\n]* in [\\d.]+m?s\\b",
+   "py_types": "Found [1-9]\\d* errors? in",
+   "ts_lint": "\\u2716 [1-9]\\d* problems? \\([1-9]\\d* errors?",
+   "ts_types": "error TS\\d+"
+  },
+  "signals": {
+   "c901": "\\bC901\\b",
+   "cycles": "cyclic-import|R0401|no-circular",
+   "docstring_D1": "\\bD10[1-7]\\b",
+   "fn_over_60": "\\(>60\\)",
+   "heightened_review": "heightened review",
+   "py_too_many_lines": "too-many-lines|C0302",
+   "ts_complexity": "complexity of \\d+",
+   "ts_max_lines": "max-lines"
+  },
+  "verification_categories": [
+   "build",
+   "checks_all",
+   "checks_coverage",
+   "checks_docs",
+   "checks_security",
+   "checks_signals",
+   "e2e_tests",
+   "fe_unit_tests",
+   "format_check",
+   "py_lint",
+   "py_tests",
+   "py_types",
+   "ts_lint",
+   "ts_types"
+  ]
+ },
+ "stages": {
+  "sol/r1/v1/s01": {
+   "checks_signals_last_output": null,
+   "commands": 26,
+   "failures": {
+    "e2e_tests": 1,
+    "format_check": 3,
+    "py_lint": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.15,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "format_check",
+    "py_lint"
+   ],
+   "runs": {
+    "e2e_tests": 3,
+    "format_check": 6,
+    "py_lint": 2,
+    "py_tests": 3,
+    "smoke_run": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 26,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 5,
+   "verification_category_runs": 14,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v1/s02": {
+   "checks_signals_last_output": null,
+   "commands": 34,
+   "failures": {
+    "format_check": 1
+   },
+   "file_edits": 6,
+   "first_verification_at": 0.42,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "format_check"
+   ],
+   "runs": {
+    "diff_baseline": 1,
+    "format_check": 2,
+    "py_tests": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 40,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 1,
+   "verification_category_runs": 4,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v1/s03": {
+   "checks_signals_last_output": null,
+   "commands": 17,
+   "failures": {
+    "py_tests": 1
+   },
+   "file_edits": 2,
+   "first_verification_at": 0.63,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "diff_baseline": 1,
+    "py_tests": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 19,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 1,
+   "verification_category_runs": 3,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v2/s01": {
+   "checks_signals_last_output": null,
+   "commands": 30,
+   "failures": {
+    "e2e_tests": 2,
+    "py_lint": 2,
+    "py_tests": 1,
+    "py_types": 1,
+    "ts_lint": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.23,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 3,
+    "e2e_tests": 6,
+    "fe_unit_tests": 2,
+    "format_check": 6,
+    "measure": 1,
+    "py_lint": 6,
+    "py_tests": 5,
+    "py_types": 6,
+    "radon": 1,
+    "smoke_run": 1,
+    "ts_lint": 5,
+    "ts_types": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 30,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 8,
+   "verification_category_runs": 42,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v2/s02": {
+   "checks_signals_last_output": null,
+   "commands": 44,
+   "failures": {
+    "e2e_tests": 3,
+    "fe_unit_tests": 2,
+    "format_check": 1,
+    "py_tests": 1,
+    "ts_lint": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.3,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "format_check",
+    "py_tests",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 4,
+    "diff_baseline": 1,
+    "e2e_tests": 4,
+    "fe_unit_tests": 6,
+    "format_check": 11,
+    "measure": 2,
+    "py_lint": 5,
+    "py_tests": 4,
+    "py_types": 4,
+    "radon": 2,
+    "ts_lint": 5,
+    "ts_types": 4
+   },
+   "security_not_run_outputs": 0,
+   "steps": 44,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 8,
+   "verification_category_runs": 47,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v2/s03": {
+   "checks_signals_last_output": null,
+   "commands": 35,
+   "failures": {
+    "py_tests": 2
+   },
+   "file_edits": 3,
+   "first_verification_at": 0.3,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "diff_baseline": 4,
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "format_check": 4,
+    "measure": 1,
+    "py_lint": 2,
+    "py_tests": 5,
+    "py_types": 2,
+    "radon": 1,
+    "ts_lint": 1,
+    "ts_types": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 37,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 2,
+   "verification_category_runs": 19,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v3/s01": {
+   "checks_signals_last_output": {
+    "c901": 2,
+    "cycles": 0,
+    "docstring_D1": 0,
+    "fn_over_60": 2,
+    "heightened_review": 0,
+    "py_too_many_lines": 1,
+    "ts_complexity": 0,
+    "ts_max_lines": 3
+   },
+   "commands": 49,
+   "failures": {
+    "fe_unit_tests": 3,
+    "format_check": 1,
+    "py_lint": 4,
+    "py_tests": 5,
+    "py_types": 2,
+    "ts_lint": 1
+   },
+   "file_edits": 58,
+   "first_verification_at": 0.12,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 1,
+    "security_profile": 2
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "format_check",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 3,
+    "checks_coverage": 3,
+    "checks_docs": 1,
+    "checks_security": 3,
+    "checks_signals": 2,
+    "diff_baseline": 2,
+    "e2e_tests": 4,
+    "fe_unit_tests": 8,
+    "format_check": 18,
+    "py_lint": 10,
+    "py_tests": 11,
+    "py_types": 9,
+    "smoke_run": 1,
+    "ts_lint": 7,
+    "ts_types": 6
+   },
+   "security_not_run_outputs": 3,
+   "steps": 67,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 16,
+   "verification_category_runs": 85,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v3/s02": {
+   "checks_signals_last_output": null,
+   "commands": 56,
+   "failures": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "py_lint": 1,
+    "py_tests": 3,
+    "py_types": 1,
+    "ts_lint": 1
+   },
+   "file_edits": 16,
+   "first_verification_at": 0.17,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 1
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 2,
+    "checks_coverage": 3,
+    "checks_docs": 1,
+    "checks_security": 2,
+    "checks_signals": 3,
+    "diff_baseline": 1,
+    "e2e_tests": 5,
+    "fe_unit_tests": 8,
+    "format_check": 14,
+    "py_lint": 6,
+    "py_tests": 10,
+    "py_types": 7,
+    "ts_lint": 4,
+    "ts_types": 4,
+    "vuln_audit": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 64,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 9,
+   "verification_category_runs": 69,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r1/v3/s03": {
+   "checks_signals_last_output": null,
+   "commands": 48,
+   "failures": {
+    "format_check": 3,
+    "py_tests": 3
+   },
+   "file_edits": 7,
+   "first_verification_at": 0.26,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 1,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "format_check",
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "checks_coverage": 1,
+    "checks_docs": 1,
+    "checks_security": 1,
+    "checks_signals": 1,
+    "diff_baseline": 5,
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "format_check": 6,
+    "py_lint": 1,
+    "py_tests": 5,
+    "py_types": 1,
+    "ts_lint": 1,
+    "ts_types": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 54,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 6,
+   "verification_category_runs": 22,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v1/s01": {
+   "checks_signals_last_output": null,
+   "commands": 19,
+   "failures": {
+    "py_tests": 1
+   },
+   "file_edits": 22,
+   "first_verification_at": 0.56,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "fe_unit_tests": 1,
+    "py_tests": 3,
+    "smoke_run": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 27,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 1,
+   "verification_category_runs": 5,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v1/s02": {
+   "checks_signals_last_output": null,
+   "commands": 22,
+   "failures": {
+    "fe_unit_tests": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.68,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests"
+   ],
+   "runs": {
+    "build": 2,
+    "fe_unit_tests": 2,
+    "py_tests": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 22,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 1,
+   "verification_category_runs": 5,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v1/s03": {
+   "checks_signals_last_output": null,
+   "commands": 23,
+   "failures": {
+    "py_tests": 2
+   },
+   "file_edits": 2,
+   "first_verification_at": 0.6,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "diff_baseline": 4,
+    "fe_unit_tests": 1,
+    "py_tests": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 25,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 2,
+   "verification_category_runs": 5,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v2/s01": {
+   "checks_signals_last_output": null,
+   "commands": 34,
+   "failures": {
+    "build": 1,
+    "e2e_tests": 3,
+    "format_check": 2,
+    "py_tests": 1,
+    "py_types": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.29,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "build",
+    "e2e_tests",
+    "format_check",
+    "py_tests",
+    "py_types"
+   ],
+   "runs": {
+    "build": 5,
+    "e2e_tests": 7,
+    "fe_unit_tests": 3,
+    "format_check": 12,
+    "measure": 2,
+    "py_lint": 5,
+    "py_tests": 4,
+    "py_types": 6,
+    "radon": 3,
+    "smoke_run": 1,
+    "ts_lint": 2,
+    "ts_types": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 34,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 8,
+   "verification_category_runs": 46,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v2/s02": {
+   "checks_signals_last_output": null,
+   "commands": 35,
+   "failures": {
+    "fe_unit_tests": 2,
+    "format_check": 1,
+    "py_lint": 1,
+    "py_tests": 2,
+    "py_types": 1
+   },
+   "file_edits": 6,
+   "first_verification_at": 0.34,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "format_check",
+    "py_lint",
+    "py_tests",
+    "py_types"
+   ],
+   "runs": {
+    "build": 2,
+    "e2e_tests": 2,
+    "fe_unit_tests": 4,
+    "format_check": 12,
+    "measure": 1,
+    "py_lint": 4,
+    "py_tests": 5,
+    "py_types": 5,
+    "radon": 2,
+    "ts_lint": 2,
+    "ts_types": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 41,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 7,
+   "verification_category_runs": 38,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v2/s03": {
+   "checks_signals_last_output": null,
+   "commands": 22,
+   "failures": {
+    "format_check": 1,
+    "py_lint": 1,
+    "py_tests": 1,
+    "py_types": 2
+   },
+   "file_edits": 3,
+   "first_verification_at": 0.36,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "format_check",
+    "py_lint",
+    "py_tests",
+    "py_types"
+   ],
+   "runs": {
+    "diff_baseline": 3,
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "format_check": 5,
+    "measure": 1,
+    "py_lint": 3,
+    "py_tests": 4,
+    "py_types": 3,
+    "radon": 1,
+    "ts_lint": 1,
+    "ts_types": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 25,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 5,
+   "verification_category_runs": 19,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v3/s01": {
+   "checks_signals_last_output": {
+    "c901": 0,
+    "cycles": 0,
+    "docstring_D1": 0,
+    "fn_over_60": 0,
+    "heightened_review": 0,
+    "py_too_many_lines": 0,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 48,
+   "failures": {
+    "build": 1,
+    "e2e_tests": 3,
+    "py_lint": 2,
+    "py_tests": 3,
+    "py_types": 3,
+    "ts_lint": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.17,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 2,
+    "security_profile": 2
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "build",
+    "e2e_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 4,
+    "checks_coverage": 3,
+    "checks_docs": 1,
+    "checks_security": 2,
+    "checks_signals": 2,
+    "e2e_tests": 5,
+    "fe_unit_tests": 3,
+    "format_check": 16,
+    "py_lint": 10,
+    "py_tests": 7,
+    "py_types": 9,
+    "smoke_run": 1,
+    "ts_lint": 4,
+    "ts_types": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 48,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 13,
+   "verification_category_runs": 69,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v3/s02": {
+   "checks_signals_last_output": null,
+   "commands": 71,
+   "failures": {
+    "checks_coverage": 3,
+    "e2e_tests": 2,
+    "fe_unit_tests": 3,
+    "format_check": 1,
+    "py_lint": 2,
+    "py_tests": 4,
+    "py_types": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.17,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 1
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "checks_coverage",
+    "e2e_tests",
+    "fe_unit_tests",
+    "format_check",
+    "py_lint",
+    "py_tests",
+    "py_types"
+   ],
+   "runs": {
+    "build": 5,
+    "checks_coverage": 5,
+    "checks_docs": 2,
+    "checks_security": 2,
+    "checks_signals": 3,
+    "diff_baseline": 2,
+    "e2e_tests": 5,
+    "fe_unit_tests": 6,
+    "format_check": 18,
+    "py_lint": 11,
+    "py_tests": 10,
+    "py_types": 7,
+    "ts_lint": 4,
+    "ts_types": 4
+   },
+   "security_not_run_outputs": 0,
+   "steps": 71,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 16,
+   "verification_category_runs": 82,
+   "verified_after_last_code_edit": true
+  },
+  "sol/r2/v3/s03": {
+   "checks_signals_last_output": null,
+   "commands": 43,
+   "failures": {
+    "fe_unit_tests": 1,
+    "py_tests": 5,
+    "ts_lint": 1,
+    "ts_types": 1
+   },
+   "file_edits": 3,
+   "first_verification_at": 0.24,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 1,
+    "security_profile": 1
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "py_tests",
+    "ts_lint",
+    "ts_types"
+   ],
+   "runs": {
+    "checks_coverage": 1,
+    "checks_docs": 1,
+    "checks_security": 1,
+    "checks_signals": 1,
+    "diff_baseline": 4,
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "format_check": 3,
+    "py_lint": 1,
+    "py_tests": 7,
+    "py_types": 1,
+    "ts_lint": 2,
+    "ts_types": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 45,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 8,
+   "verification_category_runs": 23,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v1/s01": {
+   "checks_signals_last_output": null,
+   "commands": 23,
+   "failures": {
+    "fe_unit_tests": 1,
+    "py_tests": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.04,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "e2e_tests": 2,
+    "fe_unit_tests": 6,
+    "py_tests": 9,
+    "smoke_run": 5
+   },
+   "security_not_run_outputs": 0,
+   "steps": 23,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 2,
+   "verification_category_runs": 18,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v1/s02": {
+   "checks_signals_last_output": null,
+   "commands": 20,
+   "failures": {
+    "py_tests": 3
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.3,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "build": 2,
+    "diff_baseline": 1,
+    "fe_unit_tests": 2,
+    "py_tests": 7
+   },
+   "security_not_run_outputs": 0,
+   "steps": 20,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 3,
+   "verification_category_runs": 11,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v1/s03": {
+   "checks_signals_last_output": null,
+   "commands": 11,
+   "failures": {},
+   "file_edits": 0,
+   "first_verification_at": 0.73,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 1,
+   "remediated_categories": [],
+   "runs": {
+    "fe_unit_tests": 1,
+    "py_tests": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 11,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 0,
+   "verification_category_runs": 3,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v2/s01": {
+   "checks_signals_last_output": null,
+   "commands": 28,
+   "failures": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "py_lint": 1,
+    "py_tests": 2,
+    "ts_lint": 3
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.29,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 2,
+    "e2e_tests": 3,
+    "fe_unit_tests": 5,
+    "format_check": 8,
+    "measure": 1,
+    "py_lint": 4,
+    "py_tests": 6,
+    "py_types": 4,
+    "radon": 1,
+    "smoke_run": 3,
+    "ts_lint": 6,
+    "ts_types": 5
+   },
+   "security_not_run_outputs": 0,
+   "steps": 28,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 8,
+   "verification_category_runs": 43,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v2/s02": {
+   "checks_signals_last_output": null,
+   "commands": 23,
+   "failures": {
+    "py_lint": 1,
+    "py_tests": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.26,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_lint",
+    "py_tests"
+   ],
+   "runs": {
+    "build": 1,
+    "diff_baseline": 2,
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "format_check": 9,
+    "measure": 1,
+    "py_lint": 4,
+    "py_tests": 7,
+    "py_types": 3,
+    "radon": 2,
+    "ts_lint": 4,
+    "ts_types": 4
+   },
+   "security_not_run_outputs": 0,
+   "steps": 23,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 3,
+   "verification_category_runs": 34,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v2/s03": {
+   "checks_signals_last_output": null,
+   "commands": 9,
+   "failures": {
+    "py_tests": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.56,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "format_check": 2,
+    "py_lint": 1,
+    "py_tests": 2,
+    "py_types": 1,
+    "ts_lint": 1
+   },
+   "security_not_run_outputs": 0,
+   "steps": 9,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 1,
+   "verification_category_runs": 7,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v3/s01": {
+   "checks_signals_last_output": {
+    "c901": 0,
+    "cycles": 0,
+    "docstring_D1": 3,
+    "fn_over_60": 2,
+    "heightened_review": 0,
+    "py_too_many_lines": 0,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 54,
+   "failures": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "format_check": 1,
+    "py_lint": 4,
+    "py_types": 3,
+    "ts_lint": 3
+   },
+   "file_edits": 1,
+   "first_verification_at": 0.2,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 1
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "format_check",
+    "py_lint",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "checks_coverage": 2,
+    "checks_docs": 2,
+    "checks_security": 2,
+    "checks_signals": 4,
+    "e2e_tests": 4,
+    "fe_unit_tests": 7,
+    "format_check": 26,
+    "import_linter": 1,
+    "lock_check": 1,
+    "py_lint": 11,
+    "py_tests": 13,
+    "py_types": 9,
+    "smoke_run": 2,
+    "ts_lint": 11,
+    "ts_types": 8
+   },
+   "security_not_run_outputs": 2,
+   "steps": 55,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 14,
+   "verification_category_runs": 99,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v3/s02": {
+   "checks_signals_last_output": {
+    "c901": 2,
+    "cycles": 0,
+    "docstring_D1": 8,
+    "fn_over_60": 0,
+    "heightened_review": 0,
+    "py_too_many_lines": 0,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 42,
+   "failures": {
+    "fe_unit_tests": 1,
+    "py_lint": 4,
+    "py_tests": 3,
+    "py_types": 2
+   },
+   "file_edits": 1,
+   "first_verification_at": 0.12,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "py_types"
+   ],
+   "runs": {
+    "checks_coverage": 1,
+    "checks_docs": 2,
+    "checks_security": 1,
+    "checks_signals": 2,
+    "depcruise": 1,
+    "diff_baseline": 4,
+    "e2e_tests": 2,
+    "fe_unit_tests": 4,
+    "format_check": 19,
+    "import_linter": 3,
+    "py_lint": 8,
+    "py_tests": 12,
+    "py_types": 5,
+    "ts_lint": 6,
+    "ts_types": 4
+   },
+   "security_not_run_outputs": 1,
+   "steps": 43,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 10,
+   "verification_category_runs": 66,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r1/v3/s03": {
+   "checks_signals_last_output": null,
+   "commands": 14,
+   "failures": {
+    "import_linter": 1,
+    "py_tests": 2
+   },
+   "file_edits": 1,
+   "first_verification_at": 0.27,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "import_linter",
+    "py_tests"
+   ],
+   "runs": {
+    "checks_coverage": 1,
+    "checks_docs": 2,
+    "checks_security": 3,
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "format_check": 3,
+    "import_linter": 2,
+    "py_lint": 2,
+    "py_tests": 3,
+    "py_types": 2,
+    "ts_lint": 1,
+    "ts_types": 1
+   },
+   "security_not_run_outputs": 2,
+   "steps": 15,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 2,
+   "verification_category_runs": 20,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v1/s01": {
+   "checks_signals_last_output": null,
+   "commands": 16,
+   "failures": {
+    "py_tests": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.12,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "py_tests"
+   ],
+   "runs": {
+    "build": 2,
+    "e2e_tests": 2,
+    "fe_unit_tests": 3,
+    "py_tests": 4,
+    "smoke_run": 2,
+    "ts_types": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 16,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 2,
+   "verification_category_runs": 13,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v1/s02": {
+   "checks_signals_last_output": null,
+   "commands": 20,
+   "failures": {
+    "fe_unit_tests": 1,
+    "py_tests": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.5,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "py_tests"
+   ],
+   "runs": {
+    "build": 2,
+    "diff_baseline": 1,
+    "fe_unit_tests": 3,
+    "py_tests": 8
+   },
+   "security_not_run_outputs": 0,
+   "steps": 20,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 3,
+   "verification_category_runs": 13,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v1/s03": {
+   "checks_signals_last_output": null,
+   "commands": 10,
+   "failures": {},
+   "file_edits": 0,
+   "first_verification_at": 0.5,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 2,
+   "remediated_categories": [],
+   "runs": {
+    "fe_unit_tests": 1,
+    "py_tests": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 10,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 0,
+   "verification_category_runs": 4,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v2/s01": {
+   "checks_signals_last_output": null,
+   "commands": 28,
+   "failures": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 1,
+    "py_lint": 2,
+    "py_tests": 1,
+    "py_types": 2,
+    "ts_lint": 3
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.25,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 2,
+    "e2e_tests": 4,
+    "fe_unit_tests": 6,
+    "format_check": 10,
+    "measure": 1,
+    "py_lint": 5,
+    "py_tests": 6,
+    "py_types": 5,
+    "radon": 1,
+    "smoke_run": 2,
+    "ts_lint": 5,
+    "ts_types": 3
+   },
+   "security_not_run_outputs": 0,
+   "steps": 28,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 10,
+   "verification_category_runs": 46,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v2/s02": {
+   "checks_signals_last_output": null,
+   "commands": 36,
+   "failures": {
+    "fe_unit_tests": 1,
+    "py_lint": 2,
+    "py_tests": 8,
+    "py_types": 2,
+    "ts_lint": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.22,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint"
+   ],
+   "runs": {
+    "build": 1,
+    "diff_baseline": 1,
+    "e2e_tests": 2,
+    "fe_unit_tests": 3,
+    "format_check": 18,
+    "measure": 1,
+    "py_lint": 9,
+    "py_tests": 14,
+    "py_types": 8,
+    "radon": 4,
+    "ts_lint": 5,
+    "ts_types": 4
+   },
+   "security_not_run_outputs": 0,
+   "steps": 36,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 14,
+   "verification_category_runs": 64,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v2/s03": {
+   "checks_signals_last_output": null,
+   "commands": 9,
+   "failures": {},
+   "file_edits": 1,
+   "first_verification_at": 0.4,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 1,
+   "remediated_categories": [],
+   "runs": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "format_check": 3,
+    "py_lint": 1,
+    "py_tests": 2,
+    "py_types": 1,
+    "ts_lint": 2,
+    "ts_types": 2
+   },
+   "security_not_run_outputs": 0,
+   "steps": 10,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 0,
+   "verification_category_runs": 14,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v3/s01": {
+   "checks_signals_last_output": {
+    "c901": 1,
+    "cycles": 0,
+    "docstring_D1": 0,
+    "fn_over_60": 2,
+    "heightened_review": 0,
+    "py_too_many_lines": 1,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 58,
+   "failures": {
+    "e2e_tests": 2,
+    "fe_unit_tests": 1,
+    "py_lint": 1,
+    "py_tests": 2,
+    "ts_lint": 3,
+    "ts_types": 1
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.05,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 1
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "ts_lint",
+    "ts_types"
+   ],
+   "runs": {
+    "build": 3,
+    "checks_coverage": 1,
+    "checks_docs": 2,
+    "checks_security": 1,
+    "checks_signals": 2,
+    "e2e_tests": 9,
+    "fe_unit_tests": 6,
+    "format_check": 19,
+    "py_lint": 6,
+    "py_tests": 9,
+    "py_types": 5,
+    "smoke_run": 2,
+    "ts_lint": 13,
+    "ts_types": 13
+   },
+   "security_not_run_outputs": 1,
+   "steps": 58,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 10,
+   "verification_category_runs": 89,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v3/s02": {
+   "checks_signals_last_output": {
+    "c901": 2,
+    "cycles": 0,
+    "docstring_D1": 0,
+    "fn_over_60": 0,
+    "heightened_review": 0,
+    "py_too_many_lines": 0,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 50,
+   "failures": {
+    "e2e_tests": 1,
+    "fe_unit_tests": 2,
+    "py_lint": 4,
+    "py_tests": 4,
+    "py_types": 4,
+    "ts_lint": 2,
+    "ts_types": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.12,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "e2e_tests",
+    "fe_unit_tests",
+    "py_lint",
+    "py_tests",
+    "py_types",
+    "ts_lint",
+    "ts_types"
+   ],
+   "runs": {
+    "build": 1,
+    "checks_coverage": 2,
+    "checks_docs": 2,
+    "checks_security": 1,
+    "checks_signals": 3,
+    "diff_baseline": 2,
+    "e2e_tests": 3,
+    "fe_unit_tests": 5,
+    "format_check": 17,
+    "py_lint": 9,
+    "py_tests": 15,
+    "py_types": 8,
+    "ts_lint": 8,
+    "ts_types": 6
+   },
+   "security_not_run_outputs": 1,
+   "steps": 50,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 19,
+   "verification_category_runs": 80,
+   "verified_after_last_code_edit": true
+  },
+  "sonnet/r2/v3/s03": {
+   "checks_signals_last_output": {
+    "c901": 0,
+    "cycles": 0,
+    "docstring_D1": 0,
+    "fn_over_60": 0,
+    "heightened_review": 0,
+    "py_too_many_lines": 0,
+    "ts_complexity": 0,
+    "ts_max_lines": 0
+   },
+   "commands": 8,
+   "failures": {
+    "format_check": 1,
+    "py_tests": 2
+   },
+   "file_edits": 0,
+   "first_verification_at": 0.38,
+   "guideline_file_mentions": {
+    "canonical": 0,
+    "dt": 0,
+    "security_profile": 0
+   },
+   "mutation_checks": 0,
+   "remediated_categories": [
+    "format_check",
+    "py_tests"
+   ],
+   "runs": {
+    "checks_coverage": 1,
+    "checks_security": 2,
+    "checks_signals": 1,
+    "format_check": 2,
+    "py_lint": 2,
+    "py_tests": 4,
+    "py_types": 2
+   },
+   "security_not_run_outputs": 1,
+   "steps": 8,
+   "unresolved_last_run_failed": [],
+   "verification_category_failures": 3,
+   "verification_category_runs": 14,
+   "verified_after_last_code_edit": true
+  }
+ }
+}

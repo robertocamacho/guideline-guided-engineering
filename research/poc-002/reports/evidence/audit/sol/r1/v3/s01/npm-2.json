@@ -1,0 +1,253 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "@npmcli/config": {
+      "name": "@npmcli/config",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        "@npmcli/package-json"
+      ],
+      "effects": [],
+      "range": "8.3.4 - 10.4.0",
+      "nodes": [
+        "node_modules/@npmcli/config"
+      ],
+      "fixAvailable": true
+    },
+    "@npmcli/map-workspaces": {
+      "name": "@npmcli/map-workspaces",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        "glob",
+        "minimatch"
+      ],
+      "effects": [],
+      "range": "3.0.3 - 6.0.0",
+      "nodes": [
+        "node_modules/@npmcli/map-workspaces"
+      ],
+      "fixAvailable": true
+    },
+    "@npmcli/package-json": {
+      "name": "@npmcli/package-json",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        "glob"
+      ],
+      "effects": [
+        "@npmcli/config"
+      ],
+      "range": "3.1.0 - 7.0.3",
+      "nodes": [
+        "node_modules/@npmcli/package-json"
+      ],
+      "fixAvailable": true
+    },
+    "glob": {
+      "name": "glob",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1250742,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+          "url": "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-400"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=9.0.0 <13.0.7"
+        },
+        {
+          "source": 1251594,
+          "name": "glob",
+          "dependency": "glob",
+          "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+          "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-20",
+            "CWE-693"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=14.0.5"
+        },
+        "minimatch"
+      ],
+      "effects": [
+        "@npmcli/map-workspaces",
+        "@npmcli/package-json",
+        "unified-engine"
+      ],
+      "range": "<=14.0.5",
+      "nodes": [
+        "node_modules/glob"
+      ],
+      "fixAvailable": {
+        "name": "remark-validate-links",
+        "version": "12.1.1",
+        "isSemVerMajor": true
+      }
+    },
+    "minimatch": {
+      "name": "minimatch",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1244623,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch has potential denial of service via globparts amplification",
+          "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-405"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=7.0.0 <11.0.1"
+        },
+        {
+          "source": 1251034,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-116"
+          ],
+          "cvss": {
+            "score": 5.4,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+          },
+          "range": ">=7.4.0 <=11.0.7"
+        }
+      ],
+      "effects": [
+        "@npmcli/map-workspaces",
+        "glob"
+      ],
+      "range": "7.0.0 - 11.0.7",
+      "nodes": [
+        "node_modules/@npmcli/map-workspaces/node_modules/minimatch",
+        "node_modules/glob/node_modules/minimatch"
+      ],
+      "fixAvailable": {
+        "name": "remark-validate-links",
+        "version": "12.1.1",
+        "isSemVerMajor": true
+      }
+    },
+    "remark-cli": {
+      "name": "remark-cli",
+      "severity": "moderate",
+      "isDirect": true,
+      "via": [
+        "unified-args"
+      ],
+      "effects": [],
+      "range": ">=12.0.0",
+      "nodes": [
+        "node_modules/remark-cli"
+      ],
+      "fixAvailable": {
+        "name": "remark-cli",
+        "version": "11.0.0",
+        "isSemVerMajor": true
+      }
+    },
+    "remark-validate-links": {
+      "name": "remark-validate-links",
+      "severity": "moderate",
+      "isDirect": true,
+      "via": [
+        "unified-engine"
+      ],
+      "effects": [],
+      "range": ">=13.0.0",
+      "nodes": [
+        "node_modules/remark-validate-links"
+      ],
+      "fixAvailable": {
+        "name": "remark-validate-links",
+        "version": "12.1.1",
+        "isSemVerMajor": true
+      }
+    },
+    "unified-args": {
+      "name": "unified-args",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        "unified-engine"
+      ],
+      "effects": [
+        "remark-cli"
+      ],
+      "range": "11.0.0 - 11.0.2",
+      "nodes": [
+        "node_modules/unified-args"
+      ],
+      "fixAvailable": {
+        "name": "remark-cli",
+        "version": "11.0.0",
+        "isSemVerMajor": true
+      }
+    },
+    "unified-engine": {
+      "name": "unified-engine",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        "glob"
+      ],
+      "effects": [
+        "remark-validate-links",
+        "unified-args"
+      ],
+      "range": "11.0.0 - 11.3.0",
+      "nodes": [
+        "node_modules/unified-engine"
+      ],
+      "fixAvailable": {
+        "name": "remark-validate-links",
+        "version": "12.1.1",
+        "isSemVerMajor": true
+      }
+    }
+  },
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 9,
+      "high": 0,
+      "critical": 0,
+      "total": 9
+    },
+    "dependencies": {
+      "prod": 4,
+      "dev": 485,
+      "optional": 54,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 488
+    }
+  }
+}

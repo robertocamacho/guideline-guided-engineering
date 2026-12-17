@@ -1,0 +1,198 @@
+{
+ "analysis_commit": "e9164e4afa7acefde3120688c9756c429bd76ff1",
+ "path_base": "raw/snyk/",
+ "files": {
+  "snyk-sol-v1/requirements-snyk-sol-v1.txt": {
+   "original_sha256": "ab1c8d5c74720165471fd997c0aa7b5a500b6c691f1d7c619d977f0e80d20ed9",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "ab1c8d5c74720165471fd997c0aa7b5a500b6c691f1d7c619d977f0e80d20ed9"
+  },
+  "snyk-sol-v1/snyk-code-sol-v1.json": {
+   "original_sha256": "8793678fc1d78e225f6b875f6fb06f77aec47f7545453219a2bc09e7a38227a7",
+   "kind": "snyk_code_sarif",
+   "distribution": "withheld",
+   "archive_copy_sha256": "8793678fc1d78e225f6b875f6fb06f77aec47f7545453219a2bc09e7a38227a7",
+   "archive_copy_redacted": false,
+   "reason": "Scanner-produced SARIF with rule content and analysis metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v1/snyk-oss-sol-v1-npm.json": {
+   "original_sha256": "5108793432303f06db2b53cf81af317c9e8a7d00cc04a6bac114b116ac96aeeb",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "ec29c2de9aaaec6a483043bd065bc884e809ce5d69aa303f10723224fd6db2da",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v1/snyk-oss-sol-v1-python.json": {
+   "original_sha256": "1033092d9fa40d6e1b99b1ca8e79e79c24ac36c7b4db416208f176d0e7b21ce9",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "f5ec904e2cc7a8e6fe0cf515815e8725a75afa9ea7dde49aa04d8ed052e54571",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v1/snyk-sol-v1-status.txt": {
+   "original_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537"
+  },
+  "snyk-sol-v2/requirements-snyk-sol-v2.txt": {
+   "original_sha256": "07f32bba936de7d2fe64729059c47b5a3a37d9df3b7488962b8f36a628226b79",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "07f32bba936de7d2fe64729059c47b5a3a37d9df3b7488962b8f36a628226b79"
+  },
+  "snyk-sol-v2/snyk-oss-sol-v2-npm.json": {
+   "original_sha256": "7dab7c290349831df2e0f1f44e6ccada143603b6366329340045ac4d7116f07b",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "bb0ef2d7f1a392cd6a8abf8c98f826a61b23f7bbf47ab1771750237d26c68da7",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v2/snyk-oss-sol-v2-python.json": {
+   "original_sha256": "ae8e5e7fb7da1c5c3d0b2e11a2e476ee053af36ee41a09747ca19bc0a2a019a7",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "8cb5e3818360419f1cbd5f7ddd6a1d274c3058fb77551c11921ab126245a5165",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v2/snyk-sol-v2-status.txt": {
+   "original_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f"
+  },
+  "snyk-sol-v3/requirements-snyk-sol-v3.txt": {
+   "original_sha256": "0da9919b6ccf638fc38169848782cbd7b8aa8934043ca0df5411ac869d9d5957",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "0da9919b6ccf638fc38169848782cbd7b8aa8934043ca0df5411ac869d9d5957"
+  },
+  "snyk-sol-v3/snyk-oss-sol-v3-npm.json": {
+   "original_sha256": "ac15916948efbe8cae4dc85116de26bc48a10ee5c596c19220168f5e06a6fa0c",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "a8e09a23db7dbfdddfbf76fbb1060c2fce09f012d0be9b542a6d4c084b4abc83",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v3/snyk-oss-sol-v3-python.json": {
+   "original_sha256": "bf41cdc42adc0fb62fced329a317fe7d9af7044712b2a3638ab927a442eb8af7",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "e0129d4c95be6eeabb65ab4b9e6fb5bfcabb64f54d5350baba0a1036b407c3f0",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sol-v3/snyk-sol-v3-status.txt": {
+   "original_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f"
+  },
+  "snyk-sonnet-v1/requirements-snyk-sonnet-v1.txt": {
+   "original_sha256": "a0922d826dd8ed97f9b5a8baa057e00660a1206cb1ff28f7663fef1a0817ba4b",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "a0922d826dd8ed97f9b5a8baa057e00660a1206cb1ff28f7663fef1a0817ba4b"
+  },
+  "snyk-sonnet-v1/snyk-code-sonnet-v1.json": {
+   "original_sha256": "e715a41aca939950a0f0b0aded00d2df2c596e15f25bda0e6886ac0b875cd729",
+   "kind": "snyk_code_sarif",
+   "distribution": "withheld",
+   "archive_copy_sha256": "e715a41aca939950a0f0b0aded00d2df2c596e15f25bda0e6886ac0b875cd729",
+   "archive_copy_redacted": false,
+   "reason": "Scanner-produced SARIF with rule content and analysis metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v1/snyk-oss-sonnet-v1-npm.json": {
+   "original_sha256": "99a594e0c97818084d0d8bd0d78bf467d09d5a09bc68beee66c26d7811332a79",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "5ee93550a26b9886b5bc7b0012d1370a79c535bf86de39e734a4b1833784ce1d",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v1/snyk-oss-sonnet-v1-python.json": {
+   "original_sha256": "4b42668513a1450c136f210ff01681fc0767257c9368750d7223cbae7140534f",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "5b2f4f5af1b7b93017a874c3cacb18150ef4430415ffd1e2c8cdd487a377bba4",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v1/snyk-sonnet-v1-status.txt": {
+   "original_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537"
+  },
+  "snyk-sonnet-v2/requirements-snyk-sonnet-v2.txt": {
+   "original_sha256": "07f32bba936de7d2fe64729059c47b5a3a37d9df3b7488962b8f36a628226b79",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "07f32bba936de7d2fe64729059c47b5a3a37d9df3b7488962b8f36a628226b79"
+  },
+  "snyk-sonnet-v2/snyk-code-sonnet-v2.json": {
+   "original_sha256": "5644f9bd6daf0cc9b380f0f167d5236ba398993128949054cd751fe7d2bb234e",
+   "kind": "snyk_code_sarif",
+   "distribution": "withheld",
+   "archive_copy_sha256": "5644f9bd6daf0cc9b380f0f167d5236ba398993128949054cd751fe7d2bb234e",
+   "archive_copy_redacted": false,
+   "reason": "Scanner-produced SARIF with rule content and analysis metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v2/snyk-oss-sonnet-v2-npm.json": {
+   "original_sha256": "d470f3ae6073889c25f742eaab879e8e06a43aa236ac45cfc1bb442fdf8a4ff5",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "01fdeac13997ca9b0165f19cca22cec3ec5f46f7ab03a5c06b68b3e2d65f62de",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v2/snyk-oss-sonnet-v2-python.json": {
+   "original_sha256": "e6039d7e24b7e0b2208b85e795c4176a9a517afa3c60baa47cbc0f2f20a45360",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "3fd784852a9a926794441c6e2640fa9b8885a0c5c04aa77609f4e90576c985b1",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v2/snyk-sonnet-v2-status.txt": {
+   "original_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "a1fa8a3d8e14c2bdd1c26046415d6010790dc123e7f0e212f542fc165f23a537"
+  },
+  "snyk-sonnet-v3/requirements-snyk-sonnet-v3.txt": {
+   "original_sha256": "0da9919b6ccf638fc38169848782cbd7b8aa8934043ca0df5411ac869d9d5957",
+   "kind": "python_dependency_input",
+   "distribution": "included",
+   "distributed_sha256": "0da9919b6ccf638fc38169848782cbd7b8aa8934043ca0df5411ac869d9d5957"
+  },
+  "snyk-sonnet-v3/snyk-oss-sonnet-v3-npm.json": {
+   "original_sha256": "5497b9fdfa765a95741907e257a70e9a127802a2fe63b48ab35568125e3e58e5",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "15248b31c5076149aa9945b82db662982a4d832e24d74eedbdf0aecd2eb38545",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v3/snyk-oss-sonnet-v3-python.json": {
+   "original_sha256": "c820abc143699b9f7a462e76a4f3d3de8bcfb129ee6dd7ddea9f59b8ce929af2",
+   "kind": "snyk_open_source_json",
+   "distribution": "withheld",
+   "archive_copy_sha256": "e2b77259d8681632f521296334faf8496116e1a50200932865cc021405bb110f",
+   "archive_copy_redacted": true,
+   "reason": "Scanner output contains service advisory data or workspace metadata. Redistribution rights have not been established."
+  },
+  "snyk-sonnet-v3/snyk-sonnet-v3-status.txt": {
+   "original_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f",
+   "kind": "wrapper_exit_codes",
+   "distribution": "included",
+   "distributed_sha256": "d4cdff352a3c4e3b0f570e256db9c49f3914db94fde49b2c48c450d844d9d84f"
+  }
+ }
+}

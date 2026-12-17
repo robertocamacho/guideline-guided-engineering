@@ -1,0 +1,560 @@
+{
+ "method": "No guideline, requirement or rubric of PoC-002 addresses visual design; this measures what the generators produced\nanyway. For each frozen snapshot (S01, S02, S03 of the 12 cells), over the hand-written stylesheets (.css files and\n<style> blocks in .html; dependency, build, test and e2e folders excluded):\n- css_rules: number of \"{\" after removing comments (rule and at-rule blocks; the primary volume measure);\n- css_lines: non-empty lines after removing comments (unreliable when a stylesheet is written on one line);\n- colors: distinct literal colors (#hex, rgb[a](), hsl[a](), oklch());\n- custom_properties: distinct CSS custom properties declared (--name:);\n- box_shadows, transitions (transition: and @keyframes), media_queries, font_families (distinct values), hover_focus\n  (:hover and :focus-visible selectors);\n- nav_element: production .ts/.tsx/.jsx/.html files containing a <nav> element (top navigation menu).\nAll cells keep their styles in plain .css files: no inline style objects, CSS-in-JS or styling library in package.json,\nso the counts are comparable. These are volume and structure counts, not a measure of visual quality.\nrank_correlation: Spearman rho (average ranks for ties) between treatment level (V1=1, V2=2, V3=3) and the S03 value,\nper generator (n = 6: 2 rounds x 3 treatments). Descriptive only: no test, no threshold.",
+ "rank_correlation_s03": {
+  "sol": {
+   "colors": -0.96,
+   "css_rules": -0.96,
+   "nav_element": -0.82
+  },
+  "sonnet": {
+   "colors": -0.73,
+   "css_rules": -0.55,
+   "nav_element": null
+  }
+ },
+ "snapshots": {
+  "sol/r1/v1/s01": {
+   "box_shadows": 1,
+   "colors": 62,
+   "css_lines": 803,
+   "css_rules": 161,
+   "custom_properties": 3,
+   "font_families": 2,
+   "hover_focus": 7,
+   "media_queries": 4,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 2
+  },
+  "sol/r1/v1/s02": {
+   "box_shadows": 1,
+   "colors": 62,
+   "css_lines": 864,
+   "css_rules": 174,
+   "custom_properties": 3,
+   "font_families": 2,
+   "hover_focus": 8,
+   "media_queries": 5,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 2
+  },
+  "sol/r1/v1/s03": {
+   "box_shadows": 1,
+   "colors": 62,
+   "css_lines": 864,
+   "css_rules": 174,
+   "custom_properties": 3,
+   "font_families": 2,
+   "hover_focus": 8,
+   "media_queries": 5,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 2
+  },
+  "sol/r1/v2/s01": {
+   "box_shadows": 0,
+   "colors": 58,
+   "css_lines": 615,
+   "css_rules": 121,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 5,
+   "media_queries": 3,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r1/v2/s02": {
+   "box_shadows": 0,
+   "colors": 58,
+   "css_lines": 651,
+   "css_rules": 128,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 5,
+   "media_queries": 4,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r1/v2/s03": {
+   "box_shadows": 0,
+   "colors": 58,
+   "css_lines": 651,
+   "css_rules": 128,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 5,
+   "media_queries": 4,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r1/v3/s01": {
+   "box_shadows": 1,
+   "colors": 36,
+   "css_lines": 344,
+   "css_rules": 66,
+   "custom_properties": 0,
+   "font_families": 2,
+   "hover_focus": 3,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r1/v3/s02": {
+   "box_shadows": 1,
+   "colors": 39,
+   "css_lines": 367,
+   "css_rules": 70,
+   "custom_properties": 0,
+   "font_families": 2,
+   "hover_focus": 4,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r1/v3/s03": {
+   "box_shadows": 1,
+   "colors": 39,
+   "css_lines": 367,
+   "css_rules": 70,
+   "custom_properties": 0,
+   "font_families": 2,
+   "hover_focus": 4,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v1/s01": {
+   "box_shadows": 1,
+   "colors": 60,
+   "css_lines": 1,
+   "css_rules": 124,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 7,
+   "media_queries": 3,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/styles.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r2/v1/s02": {
+   "box_shadows": 1,
+   "colors": 60,
+   "css_lines": 3,
+   "css_rules": 136,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 8,
+   "media_queries": 5,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/styles.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r2/v1/s03": {
+   "box_shadows": 1,
+   "colors": 60,
+   "css_lines": 3,
+   "css_rules": 136,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 8,
+   "media_queries": 5,
+   "nav_element": 1,
+   "stylesheets": [
+    "frontend/styles.css"
+   ],
+   "transitions": 1
+  },
+  "sol/r2/v2/s01": {
+   "box_shadows": 1,
+   "colors": 52,
+   "css_lines": 453,
+   "css_rules": 85,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 4,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v2/s02": {
+   "box_shadows": 1,
+   "colors": 52,
+   "css_lines": 472,
+   "css_rules": 90,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 4,
+   "media_queries": 3,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v2/s03": {
+   "box_shadows": 1,
+   "colors": 52,
+   "css_lines": 472,
+   "css_rules": 90,
+   "custom_properties": 0,
+   "font_families": 3,
+   "hover_focus": 4,
+   "media_queries": 3,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v3/s01": {
+   "box_shadows": 0,
+   "colors": 21,
+   "css_lines": 322,
+   "css_rules": 59,
+   "custom_properties": 5,
+   "font_families": 2,
+   "hover_focus": 5,
+   "media_queries": 1,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css",
+    "frontend/src/tokens.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v3/s02": {
+   "box_shadows": 0,
+   "colors": 21,
+   "css_lines": 343,
+   "css_rules": 65,
+   "custom_properties": 5,
+   "font_families": 2,
+   "hover_focus": 6,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css",
+    "frontend/src/tokens.css"
+   ],
+   "transitions": 0
+  },
+  "sol/r2/v3/s03": {
+   "box_shadows": 0,
+   "colors": 21,
+   "css_lines": 343,
+   "css_rules": 65,
+   "custom_properties": 5,
+   "font_families": 2,
+   "hover_focus": 6,
+   "media_queries": 2,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/style.css",
+    "frontend/src/tokens.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v1/s01": {
+   "box_shadows": 0,
+   "colors": 15,
+   "css_lines": 25,
+   "css_rules": 25,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 2,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v1/s02": {
+   "box_shadows": 0,
+   "colors": 15,
+   "css_lines": 25,
+   "css_rules": 25,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 2,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v1/s03": {
+   "box_shadows": 0,
+   "colors": 15,
+   "css_lines": 25,
+   "css_rules": 25,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 2,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v2/s01": {
+   "box_shadows": 0,
+   "colors": 6,
+   "css_lines": 59,
+   "css_rules": 11,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v2/s02": {
+   "box_shadows": 0,
+   "colors": 6,
+   "css_lines": 59,
+   "css_rules": 11,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v2/s03": {
+   "box_shadows": 0,
+   "colors": 6,
+   "css_lines": 59,
+   "css_rules": 11,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v3/s01": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 80,
+   "css_rules": 15,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v3/s02": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 80,
+   "css_rules": 15,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r1/v3/s03": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 80,
+   "css_rules": 15,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v1/s01": {
+   "box_shadows": 0,
+   "colors": 13,
+   "css_lines": 20,
+   "css_rules": 20,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v1/s02": {
+   "box_shadows": 0,
+   "colors": 13,
+   "css_lines": 20,
+   "css_rules": 20,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v1/s03": {
+   "box_shadows": 0,
+   "colors": 13,
+   "css_lines": 20,
+   "css_rules": 20,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v2/s01": {
+   "box_shadows": 0,
+   "colors": 11,
+   "css_lines": 73,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v2/s02": {
+   "box_shadows": 0,
+   "colors": 11,
+   "css_lines": 73,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v2/s03": {
+   "box_shadows": 0,
+   "colors": 11,
+   "css_lines": 73,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v3/s01": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 71,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v3/s02": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 71,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  },
+  "sonnet/r2/v3/s03": {
+   "box_shadows": 0,
+   "colors": 8,
+   "css_lines": 71,
+   "css_rules": 13,
+   "custom_properties": 0,
+   "font_families": 1,
+   "hover_focus": 1,
+   "media_queries": 0,
+   "nav_element": 0,
+   "stylesheets": [
+    "frontend/src/styles.css"
+   ],
+   "transitions": 0
+  }
+ }
+}

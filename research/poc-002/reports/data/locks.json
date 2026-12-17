@@ -1,0 +1,26 @@
+[
+ {
+  "evaluation": "r01",
+  "file": "records/r01-record.md",
+  "sha256": "94159ad3d8da9e6dab101bd5dc8e2f9fa51d59899f1ad079b5f0c8b4ac9c6c72",
+  "locked_utc": "2026-12-08T05:15:14Z",
+  "published_sha256": "14fc7144a2c14296b08e01b9469bf42ded664cb123b6d878af44217780b8c075",
+  "redacted": true
+ },
+ {
+  "evaluation": "r02a",
+  "file": "records/r02a-record.md",
+  "sha256": "08baafcb51ec0e2b2e8346481bd6a7d075d60d3010e633c78f9341180fde4637",
+  "locked_utc": "2026-12-10T23:01:07Z",
+  "published_sha256": "08baafcb51ec0e2b2e8346481bd6a7d075d60d3010e633c78f9341180fde4637",
+  "redacted": false
+ },
+ {
+  "evaluation": "r02b",
+  "file": "records/r02b-record.md",
+  "sha256": "be267bdb02289a3ae4c149643c07836cf4475fe4ba28d0c2ec0a177a24448963",
+  "locked_utc": "2026-12-11T03:33:28Z",
+  "published_sha256": "be267bdb02289a3ae4c149643c07836cf4475fe4ba28d0c2ec0a177a24448963",
+  "redacted": false
+ }
+]

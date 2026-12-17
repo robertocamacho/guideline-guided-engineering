@@ -1,0 +1,7 @@
+{
+ "mode": "acceptance",
+ "setup": "pass",
+ "stage": "s01",
+ "start": "fail",
+ "started_utc": "2026-12-06T21:32:05Z"
+}

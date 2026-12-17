@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" class="viz" role="img" aria-label="Ganancia V3 frente a V2 y ratio de tokens">
+<style>
+.viz{--s:#fff;--t1:#191919;--t2:#666;--g:#e6e6e6;--v1:#257de0;--v2:#f47230;--v3:#00b894;--band:#f3f3f3}
+@media (prefers-color-scheme: dark){.viz{--s:#191919;--t1:#efefef;--t2:#9c9c9c;--g:#333;--v1:#338ced;--v2:#e76624;--v3:#00a888;--band:#242424}}
+text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--t1)} .s{fill:var(--t2);font-size:11px} .l{font-size:12px} .h{font-size:14px;font-weight:600}
+</style>
+<rect width="720" height="380" style="fill:var(--s)"/>
+<text x="56" y="24" class="h">V3 frente a V2: ganancia de calidad R01 y consumo relativo</text>
+<text x="56" y="42" class="s">Eje x: ratio de tokens procesados V3/V2 (D6). Bandas: umbrales del protocolo. Línea: ganancia material (≥ 5 pts /90).</text>
+<text x="139.02380952380952" y="78" text-anchor="middle" class="s">≤1.10 adopción provisional</text>
+<rect x="222.04761904761907" y="64" width="60.38095238095238" height="256" style="fill:var(--band)"/>
+<text x="252.23809523809524" y="78" text-anchor="middle" class="s">justificar</text>
+<text x="395.6428571428571" y="78" text-anchor="middle" class="s">1.50–3.00 revisión dirigida</text>
+<rect x="508.85714285714283" y="64" width="181.14285714285717" height="256" style="fill:var(--band)"/>
+<text x="599.4285714285714" y="78" text-anchor="middle" class="s">≥3.00 no apto general</text>
+<line x1="56" x2="690" y1="320.0" y2="320.0" style="stroke:var(--g)"/><text x="50" y="324.0" text-anchor="end" class="s">+0</text>
+<line x1="56" x2="690" y1="268.8" y2="268.8" style="stroke:var(--g)"/><text x="50" y="272.8" text-anchor="end" class="s">+5</text>
+<line x1="56" x2="690" y1="217.6" y2="217.6" style="stroke:var(--g)"/><text x="50" y="221.6" text-anchor="end" class="s">+10</text>
+<line x1="56" x2="690" y1="166.4" y2="166.4" style="stroke:var(--g)"/><text x="50" y="170.4" text-anchor="end" class="s">+15</text>
+<line x1="56" x2="690" y1="115.19999999999999" y2="115.19999999999999" style="stroke:var(--g)"/><text x="50" y="119.19999999999999" text-anchor="end" class="s">+20</text>
+<line x1="56" x2="690" y1="64.0" y2="64.0" style="stroke:var(--g)"/><text x="50" y="68.0" text-anchor="end" class="s">+25</text>
+<text x="56.0" y="336" text-anchor="middle" class="s">0</text>
+<text x="131.47619047619048" y="336" text-anchor="middle" class="s">0.5</text>
+<text x="222.04761904761907" y="336" text-anchor="middle" class="s">1.1</text>
+<text x="282.42857142857144" y="336" text-anchor="middle" class="s">1.5</text>
+<text x="357.90476190476187" y="336" text-anchor="middle" class="s">2</text>
+<text x="508.85714285714283" y="336" text-anchor="middle" class="s">3</text>
+<text x="659.8095238095237" y="336" text-anchor="middle" class="s">4</text>
+<line x1="56" x2="690" y1="268.8" y2="268.8" style="stroke:var(--t2);stroke-dasharray:4 3"/>
+<line x1="56" x2="690" y1="320" y2="320" style="stroke:var(--t2)"/>
+<circle cx="279.4541588321026" cy="256.0" r="6" style="fill:var(--v3);stroke:var(--s);stroke-width:2"><title>Sol · R1: ΔR01 +6.25 /90; ratio 1.48</title></circle>
+<text x="269.4541588321026" y="244.0" text-anchor="end" class="l">Sol · R1 (+6.25; r=1.48)</text>
+<circle cx="348.8904978856315" cy="256.0" r="6" style="fill:var(--v3);stroke:var(--s);stroke-width:2"><title>Sol · R2: ΔR01 +6.25 /90; ratio 1.94</title></circle>
+<text x="358.8904978856315" y="244.0" text-anchor="start" class="l">Sol · R2 (+6.25; r=1.94)</text>
+<circle cx="621.2743457581316" cy="89.6" r="6" style="fill:var(--v3);stroke:var(--s);stroke-width:2"><title>Sonnet · R1: ΔR01 +22.5 /90; ratio 3.74</title></circle>
+<text x="611.2743457581316" y="93.6" text-anchor="end" class="l">Sonnet · R1 (+22.5; r=3.74)</text>
+<circle cx="471.45476151978295" cy="204.8" r="6" style="fill:var(--v3);stroke:var(--s);stroke-width:2"><title>Sonnet · R2: ΔR01 +11.25 /90; ratio 2.75</title></circle>
+<text x="481.45476151978295" y="208.8" text-anchor="start" class="l">Sonnet · R2 (+11.25; r=2.75)</text>
+<text x="373.0" y="368" text-anchor="middle" class="s">ratio de tokens V3/V2 · Sonnet: regla revisada de herramienta rechazada (con la original, D6 = NE)</text></svg>

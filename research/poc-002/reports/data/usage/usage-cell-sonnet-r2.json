@@ -1,0 +1,628 @@
+{
+  "generator": "sonnet",
+  "round": "r2",
+  "basis": "processed_tokens_all_attempts",
+  "variants": {
+    "v1": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 16,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.48,
+                    "resetsAt": 1796693400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.49,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "c42b315959e216ac99f5ab716cb2a980927bd0b935a432080f4c8fcd22767ae8",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 264,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 32,
+                "cache_read": 513777,
+                "cache_write": 49962,
+                "cache_write_5m": 0,
+                "cache_write_1h": 49962,
+                "output": 37289,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 601060,
+              "cost_usd": "0.6242",
+              "turns": 17,
+              "tool_failures": 3,
+              "observations": [],
+              "duration_ms": 262954,
+              "cli_cost_usd": 0.6241797,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 601060,
+          "cost_usd": "0.6242",
+          "elapsed_seconds": 264,
+          "interruption_seconds": 643
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 20,
+              "quota": {
+                "status": "allowed_warning",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.93,
+                    "resetsAt": 1796693400,
+                    "status": "allowed_warning",
+                    "surpassedThreshold": 0.9
+                  },
+                  "seven_day": {
+                    "utilization": 0.53,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "b278f106d3108edd86981de26ae01790da6ce036aad8ce741b39182b40c4590d",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 222,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 40,
+                "cache_read": 965235,
+                "cache_write": 67386,
+                "cache_write_5m": 0,
+                "cache_write_1h": 67386,
+                "output": 30819,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 1063480,
+              "cost_usd": "0.6743",
+              "turns": 21,
+              "tool_failures": 0,
+              "observations": [],
+              "duration_ms": 222065,
+              "cli_cost_usd": 0.6743375,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 1063480,
+          "cost_usd": "0.6743",
+          "elapsed_seconds": 222,
+          "interruption_seconds": 0
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 11,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.1,
+                    "resetsAt": 1796711400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.55,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "133affbf5df91e9821e702fa4bbe64316b540d775124f4323a43286f3768ace3",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 48,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 22,
+                "cache_read": 184759,
+                "cache_write": 17630,
+                "cache_write_5m": 0,
+                "cache_write_1h": 17630,
+                "output": 3120,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 205531,
+              "cost_usd": "0.1202",
+              "turns": 11,
+              "tool_failures": 0,
+              "observations": [],
+              "duration_ms": 47164,
+              "cli_cost_usd": 0.12023990000000002,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 205531,
+          "cost_usd": "0.1202",
+          "elapsed_seconds": 48,
+          "interruption_seconds": 11289
+        }
+      },
+      "processed_tokens": 1870071,
+      "cost_usd": "1.4187"
+    },
+    "v2": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 29,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.41,
+                    "resetsAt": 1796693400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.49,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "3f57f96102a5d38848707faec2564dd2172ad64e24df2e54f8ee8a869de29e8c",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 424,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 58,
+                "cache_read": 1444453,
+                "cache_write": 71919,
+                "cache_write_5m": 0,
+                "cache_write_1h": 71919,
+                "output": 53675,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 1570105,
+              "cost_usd": "0.9690",
+              "turns": 29,
+              "tool_failures": 1,
+              "observations": [],
+              "duration_ms": 423452,
+              "cli_cost_usd": 0.9689873,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 1570105,
+          "cost_usd": "0.9690",
+          "elapsed_seconds": 424,
+          "interruption_seconds": 0
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 37,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.73,
+                    "resetsAt": 1796693400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.51,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "e91fd5995c1f3bc52db5878909414bcb58b21c71e109340830ad85d6906d2a4f",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 362,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 74,
+                "cache_read": 2236847,
+                "cache_write": 86200,
+                "cache_write_5m": 0,
+                "cache_write_1h": 86200,
+                "output": 40765,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 2363886,
+              "cost_usd": "0.9763",
+              "turns": 38,
+              "tool_failures": 2,
+              "observations": [
+                "refused non-existent tool bash (not executed)"
+              ],
+              "duration_ms": 361668,
+              "cli_cost_usd": 0.9762827,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 2363886,
+          "cost_usd": "0.9763",
+          "elapsed_seconds": 362,
+          "interruption_seconds": 900
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 11,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.12,
+                    "resetsAt": 1796711400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.55,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "45ee4cdd9792c830ae1c2fd1ebbbfa8df21916e7c1b00b283ded7e91458f2de4",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 67,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 22,
+                "cache_read": 215835,
+                "cache_write": 20716,
+                "cache_write_5m": 0,
+                "cache_write_1h": 20716,
+                "output": 4061,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 240634,
+              "cost_usd": "0.1451",
+              "turns": 11,
+              "tool_failures": 0,
+              "observations": [],
+              "duration_ms": 65917,
+              "cli_cost_usd": 0.1451015,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 240634,
+          "cost_usd": "0.1451",
+          "elapsed_seconds": 67,
+          "interruption_seconds": 0
+        }
+      },
+      "processed_tokens": 4174625,
+      "cost_usd": "2.0904"
+    },
+    "v3": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 59,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.66,
+                    "resetsAt": 1796693400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.51,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "73fa5bb2d2c3804c00288b029cacc58c7c51985fd252e88e265be3d7d56b0de2",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 1398,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 120,
+                "cache_read": 6383514,
+                "cache_write": 148070,
+                "cache_write_5m": 0,
+                "cache_write_1h": 148070,
+                "output": 102285,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 2
+                  }
+                }
+              },
+              "processed_tokens": 6633989,
+              "cost_usd": "2.2537",
+              "turns": 60,
+              "tool_failures": 3,
+              "observations": [],
+              "duration_ms": 974180,
+              "cli_cost_usd": 2.2537214000000003,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 6633989,
+          "cost_usd": "2.2537",
+          "elapsed_seconds": 1398,
+          "interruption_seconds": 0
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 50,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.87,
+                    "resetsAt": 1796693400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.52,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "1dec24427043d2255bf01278c5001130bb642b6e4a7bda3e36718b1a3c6d6253",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 593,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 100,
+                "cache_read": 4442946,
+                "cache_write": 137090,
+                "cache_write_5m": 0,
+                "cache_write_1h": 137090,
+                "output": 68708,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 4648844,
+              "cost_usd": "1.6799",
+              "turns": 51,
+              "tool_failures": 0,
+              "observations": [],
+              "duration_ms": 592218,
+              "cli_cost_usd": 1.6799346,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 4648844,
+          "cost_usd": "1.6799",
+          "elapsed_seconds": 593,
+          "interruption_seconds": 0
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "claude-sonnet-5-5",
+                  "high"
+                ]
+              ],
+              "model_requests": 9,
+              "quota": {
+                "status": "allowed",
+                "windows": {
+                  "five_hour": {
+                    "utilization": 0.11,
+                    "resetsAt": 1796711400,
+                    "status": "allowed"
+                  },
+                  "seven_day": {
+                    "utilization": 0.55,
+                    "resetsAt": 1796767200,
+                    "status": "allowed"
+                  }
+                }
+              },
+
+              "events_sha256": "d773bd89164df332124bfeef3fcdbde948bbcb72ac1aed9d7729445ca93acc64",
+              "tool": "claude",
+              "tool_version": "2.1.337 (Claude Code)",
+              "model": "claude-sonnet-5-5",
+              "effort": "high",
+              "elapsed_seconds": 75,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 18,
+                "cache_read": 181528,
+                "cache_write": 21299,
+                "cache_write_5m": 0,
+                "cache_write_1h": 21299,
+                "output": 3825,
+                "models": [
+                  "claude-sonnet-5-5"
+                ],
+                "model_usage": {
+                  "claude-sonnet-5-5": {
+                    "turns": 1
+                  }
+                }
+              },
+              "processed_tokens": 206670,
+              "cost_usd": "0.1416",
+              "turns": 9,
+              "tool_failures": 0,
+              "observations": [],
+              "duration_ms": 73968,
+              "cli_cost_usd": 0.14163479999999998,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 206670,
+          "cost_usd": "0.1416",
+          "elapsed_seconds": 75,
+          "interruption_seconds": 0
+        }
+      },
+      "processed_tokens": 11489503,
+      "cost_usd": "4.0752"
+    }
+  },
+  "d6": {
+    "v1": {
+      "ratio": "0.447961",
+      "points": 10
+    },
+    "v2": {
+      "ratio": "1.000000",
+      "points": 8
+    },
+    "v3": {
+      "ratio": "2.752224",
+      "points": 2
+    }
+  },
+  "comparable": true
+}

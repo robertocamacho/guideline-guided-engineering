@@ -1,0 +1,17 @@
+phase,item,processed_tokens,usd,effective_s,calendar_s,human_effort,status,source
+Preparación y S00,"Sesión de operador (Opus 5.5), incluida la operación de preflight",83992718,36.72,7614,22834,no medido,completo; la parte de S00 no es separable,operator-usage.json
+Preflight,Llamadas de modelo de smoke y sondas dentro de los CLI,,1.04,,,no medido,USD completo; tokens no registrados en el total procesado,05-execution-closure §3.5
+Implementaciones,36 intentos de los generadores,61173173,24.74,17143,82020,no medido,completo,data/usage (usage.py cell); calendario: 05-execution-closure §3.4
+Implementaciones,Revalidación del toolchain (D-002),,0.06,,,no medido,USD completo; tokens no registrados,05-execution-closure §3.5
+Orquestación,"Operador Codex, Sol R1",27200000,4.24,,,no medido,completo (tiempo no reconstruible aquí),05-execution-closure §3.5
+Orquestación,"Operador Codex, Sol R2",18200000,2.47,,,no medido,completo (tiempo no reconstruible aquí),05-execution-closure §3.5
+Orquestación,"Operador Claude, Sonnet R1 y R2",30404100,13.04,4918,38154,no medido,completo,operator-usage.json
+Cierre de la ejecución,Operador Claude (registro de cierre),7169218,4.24,684,684,no medido,completo,operator-usage.json
+R01,Orquestación y verificación de las revisiones,7382325,2.52,889,1591,no medido,completo,operator-usage.json
+R01,12 revisiones Opus 5.5 y smoke V10,8828875,10.65,1272,1405,no aplica,completo,operator-usage.json
+Preparación y soporte de R02,Paquete R02A y soporte durante la Fase A,5707046,6.3,666,67404,Fase A: 297 min netos de diagnóstico,completo en tokens; esfuerzo humano sólo de la Fase A,operator-usage.json; r02b-record
+Preparación y soporte de R02,"Verificación R02A, paquete R02B y bloqueos",4774747,3.43,913,19238,Fase B: no cronometrada,completo en tokens; esfuerzo humano no medido,operator-usage.json
+Desciegue y análisis,Desciegue y análisis,15452799,6.45,796,796,revisión humana no medida,completo,operator-usage.json
+Preparación de informes,Preparación de informes,8449871,2.54,257,257,revisión humana no medida,completo,operator-usage.json
+Mediciones complementarias,Mediciones complementarias por guideline,23088859,14.25,2544,2544,revisión humana no medida,completo,operator-usage.json
+Cierre documental,Cierre técnico y documental,21107909,9.07,1078,1078,revisión humana no medida,cota inferior: la sesión sigue abierta en el punto de control,operator-usage.json

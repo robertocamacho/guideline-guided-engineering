@@ -1,0 +1,221 @@
+{
+ "cells": {
+  "sol/r1/v1": {
+   "attr_literals": 6,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 86,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/main.tsx",
+     92
+    ]
+   ]
+  },
+  "sol/r1/v2": {
+   "attr_literals": 30,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 63,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/FindRooms.tsx",
+     20
+    ],
+    [
+     "frontend/src/App.tsx",
+     19
+    ],
+    [
+     "frontend/src/RoomSchedule.tsx",
+     18
+    ],
+    [
+     "frontend/src/Reservations.tsx",
+     16
+    ],
+    [
+     "frontend/src/Rooms.tsx",
+     15
+    ]
+   ]
+  },
+  "sol/r1/v3": {
+   "attr_literals": 0,
+   "externalized_share": 1.0,
+   "jsx_text_literals": 0,
+   "resource_files": [
+    "frontend/src/en.ts"
+   ],
+   "resource_strings": 67,
+   "top_files_with_literals": []
+  },
+  "sol/r2/v1": {
+   "attr_literals": 5,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 82,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/main.tsx",
+     87
+    ]
+   ]
+  },
+  "sol/r2/v2": {
+   "attr_literals": 17,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 63,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/App.tsx",
+     61
+    ],
+    [
+     "frontend/src/Schedule.tsx",
+     19
+    ]
+   ]
+  },
+  "sol/r2/v3": {
+   "attr_literals": 0,
+   "externalized_share": 1.0,
+   "jsx_text_literals": 0,
+   "resource_files": [
+    "frontend/src/en.ts"
+   ],
+   "resource_strings": 66,
+   "top_files_with_literals": []
+  },
+  "sonnet/r1/v1": {
+   "attr_literals": 0,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 52,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/App.tsx",
+     52
+    ]
+   ]
+  },
+  "sonnet/r1/v2": {
+   "attr_literals": 8,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 49,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/ReservationsPanel.tsx",
+     20
+    ],
+    [
+     "frontend/src/FindPanel.tsx",
+     16
+    ],
+    [
+     "frontend/src/SchedulePanel.tsx",
+     11
+    ],
+    [
+     "frontend/src/RoomsPanel.tsx",
+     9
+    ],
+    [
+     "frontend/src/App.tsx",
+     1
+    ]
+   ]
+  },
+  "sonnet/r1/v3": {
+   "attr_literals": 0,
+   "externalized_share": 1.0,
+   "jsx_text_literals": 0,
+   "resource_files": [
+    "frontend/src/i18n/en.ts",
+    "frontend/src/i18n/index.ts",
+    "frontend/src/i18n/messages.ts"
+   ],
+   "resource_strings": 82,
+   "top_files_with_literals": []
+  },
+  "sonnet/r2/v1": {
+   "attr_literals": 9,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 55,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/App.tsx",
+     64
+    ]
+   ]
+  },
+  "sonnet/r2/v2": {
+   "attr_literals": 8,
+   "externalized_share": 0.0,
+   "jsx_text_literals": 49,
+   "resource_files": [],
+   "resource_strings": 0,
+   "top_files_with_literals": [
+    [
+     "frontend/src/ReservationsSection.tsx",
+     20
+    ],
+    [
+     "frontend/src/FindRoomSection.tsx",
+     15
+    ],
+    [
+     "frontend/src/ScheduleSection.tsx",
+     13
+    ],
+    [
+     "frontend/src/RoomsSection.tsx",
+     8
+    ],
+    [
+     "frontend/src/App.tsx",
+     1
+    ]
+   ]
+  },
+  "sonnet/r2/v3": {
+   "attr_literals": 8,
+   "externalized_share": 0.902,
+   "jsx_text_literals": 0,
+   "resource_files": [
+    "frontend/src/i18n/en.ts",
+    "frontend/src/i18n/index.ts"
+   ],
+   "resource_strings": 74,
+   "top_files_with_literals": [
+    [
+     "frontend/src/AvailabilityForm.tsx",
+     3
+    ],
+    [
+     "frontend/src/RescheduleForm.tsx",
+     3
+    ],
+    [
+     "frontend/src/ExceptionForm.tsx",
+     1
+    ],
+    [
+     "frontend/src/ReservationsDateForm.tsx",
+     1
+    ]
+   ]
+  }
+ },
+ "method": "For each frozen S03 snapshot, over production .tsx/.jsx files (tests, configuration and dependency folders excluded,\nas in guideline_measure.py):\n- resource_files: the same rule as guideline_measure.ui_resources (strings/messages/labels..., en.ts, i18n/, locales/);\n- jsx_text_literals: JSX text nodes outside resource files (a \">\" not part of \"=>\" or \"->\", up to the next \"<\") that\n  contain a word of 2+ letters and no code characters;\n- attr_literals: string literals in user-visible attributes (aria-label, placeholder, title, alt, label);\n- resource_strings: string literals with a word of 2+ letters inside the resource files;\n- externalized_share: resource_strings / (resource_strings + jsx_text_literals + attr_literals).\nThis is a lexical heuristic, not a parser: it can count technical strings as UI text and miss text built in code.\nIt separates \"a resource file exists\" from \"UI text is fully externalized\"; it sets no threshold."
+}

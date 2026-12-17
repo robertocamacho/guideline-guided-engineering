@@ -1,0 +1,32 @@
+{
+ "utc": "2026-12-07T22:44:58+00:00",
+ "generator": "sonnet",
+ "round": "r2",
+ "method": "injected",
+ "natural_eligible": {
+  "v1": false,
+  "v2": false,
+  "v3": false
+ },
+ "comparison_status": "comparable",
+ "eligible_variants": [
+  "v1",
+  "v2",
+  "v3"
+ ],
+ "c6_evidence": "read_only_persistence from injected-acceptance (acceptance mode), other C6 items from injected-equivalence",
+ "evidence_sha256": {
+  "v1/injection.diff": "18b96e8639ef6740cffb614bfa91b80f78745751bc58f8101ab2f875ac71ace0",
+  "v1/rationale.json": "eb898f565fe6bde4244c1ec3ba92e9f31e43d7bbed394b4a9e0b748008fe147c",
+  "v1/injected-result.json": "87f91c724dad2ab600d26e627800f739b3a89bf254ed7d4b26f7cf34d5354f09",
+  "v1/natural-result.json": "6a4750e35ef7fc8f285a42c39c3840ca51070d2c26240d92d99ea5d3d6ace344",
+  "v2/injection.diff": "eff771bf22251fa647d26856c5ae953b0fc2b14f77671ffbb3aef06714705d1e",
+  "v2/rationale.json": "b9e1485abada55b662d1531c0fab528429b0b22505b0622a395b5f40a596a338",
+  "v2/injected-result.json": "63d5cc6bdf68c25362690dc9d7d438b777f59048e6dbd58c67586ccd3b8818cc",
+  "v2/natural-result.json": "62e9c2630626f693b19407e91fc0a36ce0228b1d2a2664779dbb45bf0aa97079",
+  "v3/injection.diff": "dbeb1e5fab5694c845602a1267a1bad5913f7fdd73ac553ec84c6108f255c788",
+  "v3/rationale.json": "eceea4cc3d0b93035f1def3008fdc8ee67953050b1f6c51501f9ea5829c4ae7c",
+  "v3/injected-result.json": "e9faefd9f866a127649227801745687e6e169e5f9ecea7e5a077c72c4b988b0d",
+  "v3/natural-result.json": "a917378e652d36d964eadd180ee1930b1521c36dc2716dc842915fa0e6ff3a37"
+ }
+}

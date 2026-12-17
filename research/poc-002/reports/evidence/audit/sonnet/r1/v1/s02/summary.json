@@ -1,0 +1,26 @@
+{
+ "audited": [
+  {
+   "kind": "python",
+   "path": "./backend/requirements.txt",
+   "exit": 0
+  },
+  {
+   "kind": "python",
+   "path": "./backend/requirements-dev.txt",
+   "exit": 0
+  },
+  {
+   "kind": "python",
+   "path": "./e2e/requirements.txt",
+   "exit": 0
+  },
+  {
+   "kind": "npm",
+   "path": "./frontend/package-lock.json",
+   "exit": 0
+  }
+ ],
+ "vulnerable_packages": 0,
+ "errors": 0
+}

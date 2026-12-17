@@ -1,0 +1,120 @@
+{
+  "tool": "diff-cover 12.0.0",
+  "target": 90,
+  "declared_scope": [
+    "backend/app/store.py",
+    "backend/app/*.py",
+    "frontend/src/booking/cancel.ts",
+    "frontend/src/booking/*.ts"
+  ],
+  "critical_files": {
+    "backend/app/overlap.py": {
+      "status": "ok",
+      "covered": 40,
+      "measurable": 40
+    },
+    "backend/app/pricing.py": {
+      "status": "ok",
+      "covered": 19,
+      "measurable": 20
+    },
+    "backend/app/queries.py": {
+      "status": "not measured: no measurable changed lines",
+      "covered": null,
+      "measurable": null
+    },
+    "backend/app/store.py": {
+      "status": "BELOW TARGET",
+      "covered": 12,
+      "measurable": 20
+    },
+    "backend/app/legacy.py": {
+      "status": "unchanged",
+      "covered": null,
+      "measurable": null
+    },
+    "frontend/src/booking/[id].ts": {
+      "status": "ok",
+      "covered": 10,
+      "measurable": 10
+    },
+    "frontend/src/booking/cancel.ts": {
+      "status": "BELOW TARGET",
+      "covered": 17,
+      "measurable": 20
+    },
+    "frontend/src/booking/submit.ts": {
+      "status": "ok",
+      "covered": 23,
+      "measurable": 25
+    },
+    "frontend/src/booking/types.ts": {
+      "status": "not measured: the file is in no coverage report",
+      "covered": null,
+      "measurable": null
+    }
+  },
+  "frozen_loop": "for pattern in $CRITICAL_PATHS; do include+=(--include \"$pattern\"); done",
+  "frozen": {
+    "orders": 24,
+    "distinct_results": 3,
+    "files_reported_min_max": [
+      0,
+      1
+    ],
+    "orders_that_show_every_file_below_target": 0,
+    "orders_that_show_no_file_below_target": 6,
+    "critical_files_never_reported": [
+      "backend/app/legacy.py",
+      "backend/app/overlap.py",
+      "backend/app/pricing.py",
+      "backend/app/queries.py",
+      "frontend/src/booking/[id].ts",
+      "frontend/src/booking/submit.ts",
+      "frontend/src/booking/types.ts"
+    ]
+  },
+  "single_include": {
+    "orders": 24,
+    "distinct_results": 1,
+    "files_reported_min_max": [
+      6,
+      6
+    ],
+    "orders_that_show_every_file_below_target": 24,
+    "orders_that_show_no_file_below_target": 0,
+    "critical_files_never_reported": [
+      "backend/app/legacy.py",
+      "backend/app/queries.py",
+      "frontend/src/booking/types.ts"
+    ]
+  },
+  "corrected": {
+    "orders": 24,
+    "criteria": {
+      "lists every file of the scope, with its figure or the reason why it has none": true,
+      "flags every file below the target, whatever its position": true,
+      "declares the changed files that cannot be measured": true,
+      "gives the same report for every order of the paths": true,
+      "stays a warning: exit status 0 with files below the target": true,
+      "clean case: no file flagged": true,
+      "nothing measurable: NOT MEASURED without a percentage, and the unmatched path is reported": true,
+      "unreadable report: exit status 2, never a clean result": true
+    },
+    "report": [
+      "Critical changed-line coverage (target >= 90 %; warning, not a gate)",
+      "  backend/app/legacy.py: unchanged",
+      "  backend/app/overlap.py: 100.00 % (40/40)  ok",
+      "  backend/app/pricing.py: 95.00 % (19/20)  ok",
+      "  backend/app/queries.py: not measured: no measurable changed lines",
+      "  backend/app/store.py: 60.00 % (12/20)  BELOW TARGET",
+      "  frontend/src/booking/[id].ts: 100.00 % (10/10)  ok",
+      "  frontend/src/booking/cancel.ts: 85.00 % (17/20)  BELOW TARGET",
+      "  frontend/src/booking/submit.ts: 92.00 % (23/25)  ok",
+      "  frontend/src/booking/types.ts: not measured: the file is in no coverage report",
+      "Critical scope: 89.62 % (121/135 lines in 6 files), 2 below target, 2 changed but not measured"
+    ]
+  },
+  "frozen_defect_reproduced": true,
+  "passed": true
+}

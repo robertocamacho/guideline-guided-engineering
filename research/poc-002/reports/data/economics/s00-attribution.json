@@ -1,0 +1,48 @@
+{
+ "method": "- Calls are the same as in operator_usage.py: every model response once (deduplicated by message id), sub-agents and\n  compaction calls included, priced with the frozen tariffs.\n- A call is labelled by the tool calls it issued (file paths of Read/Write/Edit, the text of Bash commands, prompts of\n  sub-agents): S00 when it touches the V3 setup or the guideline sources (S00_PATTERNS), shared when it touches the\n  case, the V2 stack, the harness, orchestration, evaluation or the preflight (SHARED_PATTERNS), mixed when both.\n- Calls with no such evidence (reasoning, replies, tools without a path) cannot be labelled from their content.\n  Two rules bound them:\n  * carry-forward: they take the label of the nearest preceding labelled call in the same file (work continues on the\n    same activity until the evidence changes);\n  * proportional: they are split in the proportion of the labelled S00 and shared calls.\n  Mixed calls count half and half in both rules.\n- Outer bounds: lower = only calls with S00 evidence; upper = S00 plus mixed plus unlabelled calls.\n- The result is an estimate by activity evidence, not a measurement: the session did not tag its turns by activity.",
+
+ "model_calls": 362,
+ "session_processed_tokens": 83992718,
+ "session_usd": 36.7209,
+ "unpriced_calls": 3,
+ "by_evidence": {
+  "s00": {
+   "calls": 52,
+   "processed_tokens": 12368849
+  },
+  "shared": {
+   "calls": 199,
+   "processed_tokens": 47995663
+  },
+  "mixed": {
+   "calls": 41,
+   "processed_tokens": 9638101
+  },
+  "unlabelled": {
+   "calls": 70,
+   "processed_tokens": 13990105
+  }
+ },
+ "s00_estimate": {
+  "carry_forward": {
+   "processed_tokens": 19753761,
+   "usd": 8.3644,
+   "share_of_session_tokens": 0.235
+  },
+  "proportional": {
+   "processed_tokens": 20054509,
+   "usd": 8.5835,
+   "share_of_session_tokens": 0.239
+  },
+  "lower_bound": {
+   "processed_tokens": 12368849,
+   "usd": 4.9167,
+   "share_of_session_tokens": 0.147
+  },
+  "upper_bound": {
+   "processed_tokens": 35997055,
+   "usd": 15.9883,
+   "share_of_session_tokens": 0.429
+  }
+ }
+}

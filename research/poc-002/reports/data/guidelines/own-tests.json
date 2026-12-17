@@ -1,0 +1,414 @@
+{
+ "sol/r1/v1": {
+  "env_source_mismatches": 0,
+  "fe_results": "not run (no Vitest in the environment)",
+  "py_cov_injected": true,
+  "py_coverage": {
+   "branch_pct": 98.3,
+   "branches": 120,
+   "covered": 382,
+   "covered_branches": 118,
+   "line_pct": 99.0,
+   "min_file_pct": 98.8,
+   "statements": 386
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 174,
+   "skipped": 0,
+   "tests": 174
+  },
+  "py_tail": [
+   "174 passed, 1 warning in 7.10s"
+  ]
+ },
+ "sol/r1/v2": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 86.27,
+   "line_pct": 98.13,
+   "statements": 173
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 13,
+   "skipped": 0,
+   "tests": 13
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 99.0,
+   "branches": 98,
+   "covered": 456,
+   "covered_branches": 97,
+   "line_pct": 98.9,
+   "min_file_pct": 0.0,
+   "statements": 461
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 153,
+   "skipped": 0,
+   "tests": 153
+  },
+  "py_tail": [
+   "153 passed in 6.57s"
+  ]
+ },
+ "sol/r1/v3": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 94.87,
+   "line_pct": 99.24,
+   "statements": 146
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 23,
+   "skipped": 0,
+   "tests": 23
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 98.1,
+   "branches": 108,
+   "covered": 522,
+   "covered_branches": 106,
+   "line_pct": 99.2,
+   "min_file_pct": 90.0,
+   "statements": 526
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 196,
+   "skipped": 0,
+   "tests": 196
+  },
+  "py_tail": [
+   "196 passed in 8.07s"
+  ]
+ },
+ "sol/r2/v1": {
+  "env_source_mismatches": 0,
+  "fe_results": "not run (no Vitest in the environment)",
+  "py_cov_injected": true,
+  "py_coverage": {
+   "branch_pct": 99.2,
+   "branches": 118,
+   "covered": 364,
+   "covered_branches": 117,
+   "line_pct": 99.2,
+   "min_file_pct": 99.2,
+   "statements": 367
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 122,
+   "skipped": 0,
+   "tests": 122
+  },
+  "py_tail": [
+   "122 passed, 1 warning in 11.32s"
+  ]
+ },
+ "sol/r2/v2": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 80.23,
+   "line_pct": 89.88,
+   "statements": 178
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 8,
+   "skipped": 0,
+   "tests": 8
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 99.0,
+   "branches": 104,
+   "covered": 426,
+   "covered_branches": 103,
+   "line_pct": 100.0,
+   "min_file_pct": 99.1,
+   "statements": 426
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 167,
+   "skipped": 0,
+   "tests": 167
+  },
+  "py_tail": [
+   "167 passed in 8.23s"
+  ]
+ },
+ "sol/r2/v3": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 89.06,
+   "line_pct": 97.29,
+   "statements": 118
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 19,
+   "skipped": 0,
+   "tests": 19
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 93.5,
+   "branches": 108,
+   "covered": 551,
+   "covered_branches": 101,
+   "line_pct": 98.7,
+   "min_file_pct": 86.4,
+   "statements": 558
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 232,
+   "skipped": 0,
+   "tests": 232
+  },
+  "py_tail": [
+   "232 passed in 9.96s"
+  ]
+ },
+ "sonnet/r1/v1": {
+  "env_source_mismatches": 0,
+  "fe_coverage": "not available (no @vitest/coverage-v8 in the environment)",
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 9,
+   "skipped": 0,
+   "tests": 9
+  },
+  "py_cov_injected": true,
+  "py_coverage": {
+   "branch_pct": 96.2,
+   "branches": 182,
+   "covered": 619,
+   "covered_branches": 175,
+   "line_pct": 99.0,
+   "min_file_pct": 97.6,
+   "statements": 625
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 128,
+   "skipped": 0,
+   "tests": 128
+  },
+  "py_tail": [
+   "128 passed, 2 warnings in 17.30s"
+  ]
+ },
+ "sonnet/r1/v2": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 86.51,
+   "line_pct": 97.94,
+   "statements": 226
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 18,
+   "skipped": 0,
+   "tests": 18
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 98.6,
+   "branches": 142,
+   "covered": 545,
+   "covered_branches": 140,
+   "line_pct": 98.4,
+   "min_file_pct": 0.0,
+   "statements": 554
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 97,
+   "skipped": 0,
+   "tests": 97
+  },
+  "py_tail": [
+   "97 passed in 5.99s"
+  ]
+ },
+ "sonnet/r1/v3": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 91.05,
+   "line_pct": 98.32,
+   "statements": 280
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 51,
+   "skipped": 0,
+   "tests": 51
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 100.0,
+   "branches": 162,
+   "covered": 865,
+   "covered_branches": 162,
+   "line_pct": 100.0,
+   "min_file_pct": 100.0,
+   "statements": 865
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 452,
+   "skipped": 0,
+   "tests": 452
+  },
+  "py_tail": [
+   "452 passed in 33.85s"
+  ]
+ },
+ "sonnet/r2/v1": {
+  "env_source_mismatches": 0,
+  "fe_coverage": "not available (no @vitest/coverage-v8 in the environment)",
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 6,
+   "skipped": 0,
+   "tests": 6
+  },
+  "py_cov_injected": true,
+  "py_coverage": {
+   "branch_pct": 97.2,
+   "branches": 178,
+   "covered": 496,
+   "covered_branches": 173,
+   "line_pct": 97.4,
+   "min_file_pct": 96.1,
+   "statements": 509
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 45,
+   "skipped": 0,
+   "tests": 45
+  },
+  "py_tail": [
+   "45 passed, 1 warning in 8.46s"
+  ]
+ },
+ "sonnet/r2/v2": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 85.41,
+   "line_pct": 97.22,
+   "statements": 269
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 31,
+   "skipped": 0,
+   "tests": 31
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 98.7,
+   "branches": 156,
+   "covered": 628,
+   "covered_branches": 154,
+   "line_pct": 99.8,
+   "min_file_pct": 98.6,
+   "statements": 629
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 169,
+   "skipped": 0,
+   "tests": 169
+  },
+  "py_tail": [
+   "169 passed in 12.16s"
+  ]
+ },
+ "sonnet/r2/v3": {
+  "env_source_mismatches": 0,
+  "fe_coverage": {
+   "branch_pct": 89.16,
+   "line_pct": 96.42,
+   "statements": 268
+  },
+  "fe_exit": 0,
+  "fe_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 36,
+   "skipped": 0,
+   "tests": 36
+  },
+  "py_cov_injected": false,
+  "py_coverage": {
+   "branch_pct": 100.0,
+   "branches": 142,
+   "covered": 797,
+   "covered_branches": 142,
+   "line_pct": 100.0,
+   "min_file_pct": 100.0,
+   "statements": 797
+  },
+  "py_exit": 0,
+  "py_results": {
+   "errors": 0,
+   "failures": 0,
+   "passed": 322,
+   "skipped": 0,
+   "tests": 322
+  },
+  "py_tail": [
+   "322 passed in 17.72s"
+  ]
+ }
+}

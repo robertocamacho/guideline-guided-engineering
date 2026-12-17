@@ -1,0 +1,27 @@
+# V3 engineering setup
+
+V3 receives the conventional V2 engineering baseline plus this guideline-specific setup. The [canonical guidelines](../../../guidelines-v0.3/README.md) govern the setup and may be available on demand exclusively to V3. Operators distribute only approved, stage-appropriate artifacts from this area. The coverage matrix remains operator-side.
+
+| Location | Purpose |
+|---|---|
+| `instructions/` | Concise AI Instructions for rules that require interpretation or engineering judgment. Record the exact content delivered and its version in each native CLI. |
+| `configuration/` | Deterministic Configuration implementing applicable [tooling guidelines](../../../guidelines-v0.3/deterministic-tooling-guidelines.md) through existing engineering tools where supported. Preserve the conventional baseline and record V3-specific refinements. |
+| `asvs-applicability.md` | Product security profile: tier, capabilities, applicable ASVS v5.0.0 L1 identifiers and zone overlays, verified against the official release. Delivered to V3 as `/guidelines/security-profile.md`. Not a conformance claim. |
+| `validation/` | Trigger and clean fixture validation of every configured mechanism, its evidence and the manifest generator. |
+| `s00-record.md`, `setup-manifest.json` | S00 effort, size and consumption record; hashes of the frozen bundle. |
+| `guideline-coverage.md` | Trace canonical rule IDs and applicability to the instructions or tool rules that operationalize them and to verification evidence. Record justified exceptions and unresolved gaps, including one traceable entry per DT ID with tool/version, actual configuration path, rule/key, expected/actual severity, verification command/result/evidence, status and fallback. |
+
+Before freezing the setup, classify each rule against the selected case as applicable, not applicable (capability absent), outside experimental scope (organizational governance, specialized roles, new institutional controls or infrastructure), or unresolved (requires preflight resolution). Record the reason and verification mechanism. Only applicable rules enter the delivered V3 instructions and configuration; unresolved applicable rules must be resolved before launch. No rule may require interactive approval or a separate specialist agent. The same coding assistant performs self-review and correction within the authorized scope; human E2E evaluation follows frozen delivery in R02. Common autonomy is defined in the experimental protocol for all treatments.
+
+The two mechanisms must account for every applicable rule, with validated mechanisms or justified, reviewed limitations and fallbacks; no unresolved applicable rule at freeze. Coverage asks whether a rule has both application and verification mechanisms. Compliance asks whether the implementation adhered to the rule. Effectiveness asks whether engineering outcomes improved. Tool measurements inform review, and rules involving context still require engineering judgment.
+
+S00 — Engineering Setup measures the effort to prepare and validate the V3-specific bundle before scored implementation. Record AI consumption, estimated API cost, observable human effort, elapsed time, and configuration and validation effort. Freeze the bundle before implementation. Product work, prebuilt architecture, application skeletons, and project-specific design templates are outside S00. Runtime instruction processing, tool runs, interpretation, fixes, reruns, and retries count toward implementation consumption. Account for shared infrastructure, orchestration, and evaluation separately. [Experimental protocol](../../../../methodology/00-experimental-protocol.md)
+
+For each DT ID, establish applicability and implement the specification wherever supported by existing tools. Validate the actual configuration before freeze, using triggering/non-triggering fixtures where feasible, and record evidence and exact implementation location in the existing coverage matrix. Status: implemented, partial, unsupported, or not applicable; justify gaps and use an AI instruction when needed. Do not invent tools or enforce advisory rules as blockers. Report S00 elapsed time separately from the three timed implementation stages, measured consistently across V1–V3 under the experimental protocol.
+
+**Status (2026-12-07).** Instructions, configuration, security profile and coverage matrix are prepared and validated ([S00 record](s00-record.md)). At the preflight closure, `quality/checks.sh security` reports the advisory audit as not run in the offline environment (revalidated 26/26); the instructions are unchanged. The bundle is frozen for the scored execution.
+
+
+## Operational coverage and context
+
+Inventory and classify 100% of rules and DT IDs, not 100% automation. Separate applicability (applicable, not applicable, out of scope, unresolved) from operationalization (implemented, partial, unsupported, not applicable). No unresolved applicable rules at freeze; justify gaps and fallbacks. Generate concise equivalent AGENTS.md and CLAUDE.md; essential guarantees explicit, approved canonical content on demand only. Exclude research history and evaluator records. Measure instruction size, estimated and actual input tokens and attributable consultations where observable. No arbitrary reduction target. Verify applicable ASVS anchors/levels against v5.0.0 before freeze. No prebuilt vertical slice in S00.

@@ -1,0 +1,36 @@
+{
+ "repository": "https://github.com/robertocamacho/poc-002-gge-implementations",
+ "refs": {
+  "analysis-run-v1": "e9164e4afa7acefde3120688c9756c429bd76ff1",
+  "analysis-plan-v1": "1c12a5c4a119f27e77a7568ef7ec3a1e95f63df1",
+  "1fef015": "1fef01509ecfc721132d55323463ba713cc55cc3"
+ },
+ "runner": {
+  "image": "ubuntu-24.04",
+  "image_version": "20261129.29.1"
+ },
+ "sonarcloud": {
+  "action": "SonarSource/sonarqube-scan-action v8.5.1 (70bad232163b09d998ea0707ee80c0ec80798c16)",
+  "scanner_cli": "8.5.0.16571",
+  "quality_profile_and_gate": "Sonar way (organization defaults)",
+  "analysis_dates": {
+   "sol-v1": "2026-12-12T01:49:36+0000",
+   "sol-v2": "2026-12-12T01:50:42+0000",
+   "sol-v3": "2026-12-12T01:51:45+0000",
+   "sonnet-v1": "2026-12-12T01:52:57+0000",
+   "sonnet-v2": "2026-12-12T01:53:57+0000",
+   "sonnet-v3": "2026-12-12T01:54:53+0000"
+  },
+  "note": "Analyzer plugin versions were unavailable in the anonymous API response."
+ },
+ "snyk": {
+  "cli": "1.1309.1",
+  "node": "22.23.3",
+  "python": "3.12.15",
+  "uv": "0.13.14",
+  "products": [
+   "Snyk Open Source (npm --dev; pip from the locked set)",
+   "Snyk Code"
+  ]
+ }
+}

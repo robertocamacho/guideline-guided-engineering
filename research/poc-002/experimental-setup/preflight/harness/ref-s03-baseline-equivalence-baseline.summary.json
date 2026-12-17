@@ -1,0 +1,14 @@
+{
+ "c5_acceptance": "0",
+ "equivalence_footprint": "1",
+ "equivalence_mandatory_controls": "0",
+ "mode": "equivalence-baseline",
+ "reset": "pass",
+ "restart_persistence": "pass",
+ "seed_initialization": "pass",
+ "setup": "pass",
+ "stage": "s03",
+ "start": "pass",
+ "started_utc": "2026-12-06T21:30:38Z",
+ "ui_root": "pass"
+}

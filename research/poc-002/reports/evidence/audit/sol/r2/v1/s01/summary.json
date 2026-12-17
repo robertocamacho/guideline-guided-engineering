@@ -1,0 +1,16 @@
+{
+ "audited": [
+  {
+   "kind": "python",
+   "path": "./requirements.txt",
+   "exit": 0
+  },
+  {
+   "kind": "npm",
+   "path": "./package-lock.json",
+   "exit": 0
+  }
+ ],
+ "vulnerable_packages": 0,
+ "errors": 0
+}

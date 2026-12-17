@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this work when using the GGE reference or its PoC-002 research package."
+title: "Guideline-Guided Engineering"
+type: software
+authors:
+  - family-names: "Camacho"
+    given-names: "Roberto"
+version: "1.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/robertocamacho/guideline-guided-engineering"
+keywords:
+  - software engineering
+  - AI-assisted software engineering
+  - software engineering guidelines

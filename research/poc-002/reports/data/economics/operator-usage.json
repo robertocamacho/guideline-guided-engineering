@@ -1,0 +1,249 @@
+{
+ "method": "- Tokens: every model response is counted once (deduplicated by message id), including sub-agents and\n  context-compaction calls. Processed tokens = uncached input + cache writes + cache reads + output.\n- Reference USD: the tariffs frozen in orchestrator/usage.py (TARIFFS), with 5-minute and 1-hour cache writes\n  priced separately. Models without a frozen tariff (sub-agent claude-haiku-5-5) are counted in tokens only.\n- Phases are fixed time intervals of each session, cut at the user messages that opened each phase (PHASES).\n- Calendar time = first to last record of the phase. Active time is a heuristic: the sum of gaps of at most\n  ACTIVE_GAP seconds between consecutive records, so long human pauses are left out.",
+ "active_gap_s": 600,
+ "checkpoint_utc": "2026-12-11T17:22:15Z",
+ "phases": {
+  "prep_s00_preflight": {
+   "label": "Preparación, S00 y operación de preflight",
+
+   "from": null,
+   "to": null,
+   "model_calls": 362,
+   "tokens": {
+    "input": 734,
+    "cache_write": 1364628,
+    "cache_read": 82145420,
+    "output": 481936
+   },
+   "processed_tokens": 83992718,
+   "usd": 36.7209,
+   "unpriced_tokens": 50857,
+   "tokens_by_model": {
+    "claude-opus-5-5": 83941861,
+    "claude-haiku-5-5": 50857
+   },
+   "first_utc": "2026-12-06T20:37:35Z",
+   "last_utc": "2026-12-07T02:58:09Z",
+   "calendar_s": 22834,
+   "active_s": 7614
+  },
+  "orchestration_sonnet": {
+   "label": "Orquestación Claude (Sonnet R1 y R2)",
+
+   "from": null,
+   "to": null,
+   "model_calls": 196,
+   "tokens": {
+    "input": 450,
+    "cache_write": 608652,
+    "cache_read": 29670002,
+    "output": 124996
+   },
+   "processed_tokens": 30404100,
+   "usd": 13.0357,
+   "unpriced_tokens": 52416,
+   "tokens_by_model": {
+    "claude-opus-5-5": 30351684,
+    "claude-haiku-5-5": 52416
+   },
+   "first_utc": "2026-12-07T15:26:41Z",
+   "last_utc": "2026-12-08T02:02:35Z",
+   "calendar_s": 38154,
+   "active_s": 4918
+  },
+  "execution_closure": {
+   "label": "Cierre de la ejecución",
+
+   "from": null,
+   "to": "2026-12-08T04:49:11Z",
+   "model_calls": 56,
+   "tokens": {
+    "input": 112,
+    "cache_write": 176315,
+    "cache_read": 6920606,
+    "output": 72185
+   },
+   "processed_tokens": 7169218,
+   "usd": 4.2388,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 7169218
+   },
+   "first_utc": "2026-12-08T04:30:34Z",
+   "last_utc": "2026-12-08T04:41:58Z",
+   "calendar_s": 684,
+   "active_s": 684
+  },
+  "r01_orchestration": {
+   "label": "Orquestación de R01",
+
+   "from": "2026-12-08T04:49:11Z",
+   "to": "2026-12-08T05:29:55Z",
+   "model_calls": 33,
+   "tokens": {
+    "input": 72,
+    "cache_write": 45256,
+    "cache_read": 7302123,
+    "output": 34874
+   },
+   "processed_tokens": 7382325,
+   "usd": 2.5202,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 7382325
+   },
+   "first_utc": "2026-12-08T04:49:11Z",
+   "last_utc": "2026-12-08T05:15:42Z",
+   "calendar_s": 1591,
+   "active_s": 889
+  },
+  "r02a_support": {
+   "label": "Paquete R02A y soporte de la Fase A",
+
+   "from": "2026-12-08T05:29:55Z",
+   "to": null,
+   "model_calls": 24,
+   "tokens": {
+    "input": 2233,
+    "cache_write": 572771,
+    "cache_read": 5097389,
+    "output": 34653
+   },
+   "processed_tokens": 5707046,
+   "usd": 6.3036,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 5707046
+   },
+   "first_utc": "2026-12-08T05:29:55Z",
+   "last_utc": "2026-12-09T00:13:20Z",
+   "calendar_s": 67404,
+   "active_s": 666
+  },
+  "r02b_support": {
+   "label": "Verificación R02A, paquete R02B y bloqueos",
+
+   "from": null,
+   "to": "2026-12-11T03:35:10Z",
+   "model_calls": 53,
+   "tokens": {
+    "input": 118,
+    "cache_write": 193458,
+    "cache_read": 4532475,
+    "output": 48696
+   },
+   "processed_tokens": 4774747,
+   "usd": 3.4286,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 4774747
+   },
+   "first_utc": "2026-12-10T22:13:17Z",
+   "last_utc": "2026-12-11T03:33:56Z",
+   "calendar_s": 19238,
+   "active_s": 913
+  },
+  "unblinding_analysis": {
+   "label": "Desciegue y análisis",
+
+   "from": "2026-12-11T03:35:10Z",
+   "to": "2026-12-11T03:49:49Z",
+   "model_calls": 64,
+   "tokens": {
+    "input": 132,
+    "cache_write": 195607,
+    "cache_read": 15164693,
+    "output": 92367
+   },
+   "processed_tokens": 15452799,
+   "usd": 6.4457,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 15452799
+   },
+   "first_utc": "2026-12-11T03:35:10Z",
+   "last_utc": "2026-12-11T03:48:27Z",
+   "calendar_s": 796,
+   "active_s": 796
+  },
+  "pr_publication": {
+   "label": "Preparación de informes",
+
+   "from": "2026-12-11T03:49:49Z",
+   "to": "2026-12-11T16:02:25Z",
+   "model_calls": 24,
+   "tokens": {
+    "input": 50,
+    "cache_write": 35395,
+    "cache_read": 8385353,
+    "output": 29073
+   },
+   "processed_tokens": 8449871,
+   "usd": 2.5419,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 8449871
+   },
+   "first_utc": "2026-12-11T03:49:49Z",
+   "last_utc": "2026-12-11T03:54:07Z",
+   "calendar_s": 257,
+   "active_s": 257
+  },
+  "guideline_metrics": {
+   "label": "Mediciones complementarias por guideline",
+
+   "from": "2026-12-11T16:02:25Z",
+   "to": "2026-12-11T17:04:13Z",
+   "model_calls": 116,
+   "tokens": {
+    "input": 5799,
+    "cache_write": 734171,
+    "cache_read": 22152367,
+    "output": 196522
+   },
+   "processed_tokens": 23088859,
+   "usd": 14.2511,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 23088859
+   },
+   "first_utc": "2026-12-11T16:02:25Z",
+   "last_utc": "2026-12-11T16:44:49Z",
+   "calendar_s": 2544,
+   "active_s": 2544
+  },
+  "documentary_closure": {
+   "label": "Cierre técnico y documental",
+
+   "from": "2026-12-11T17:04:13Z",
+   "to": "checkpoint",
+   "model_calls": 97,
+   "tokens": {
+    "input": 196,
+    "cache_write": 295839,
+    "cache_read": 20683560,
+    "output": 128314
+   },
+   "processed_tokens": 21107909,
+   "usd": 9.0705,
+   "unpriced_tokens": 0,
+   "tokens_by_model": {
+    "claude-opus-5-5": 21107909
+   },
+   "first_utc": "2026-12-11T17:04:13Z",
+   "last_utc": "2026-12-11T17:22:12Z",
+   "calendar_s": 1078,
+   "active_s": 1078
+  }
+ },
+ "r01_reviews": {
+  "reviews": 12,
+  "processed_tokens": 8805908,
+  "usd": 10.6117,
+  "smoke_processed_tokens": 22967,
+  "smoke_usd": 0.0348,
+  "elapsed_s": 1272,
+  "first_utc": "2026-12-08T04:52:00Z",
+  "closed_utc": "2026-12-08T05:15:25Z"
+ }
+}

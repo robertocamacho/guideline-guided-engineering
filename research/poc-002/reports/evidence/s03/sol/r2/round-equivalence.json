@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-08T01:03:14Z",
+  "generator": "sol",
+  "round": "r2",
+  "method": "injected",
+  "comparison_status": "comparable",
+  "eligible_variants": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "source_snapshot_ids": {
+    "v1": "837fc464cd05cd8700777c38432bb15bf561ee56f33e382e365c97ffca5d6623",
+    "v2": "f8d3f2f60fee9f0de091653b3ee56cf99681b7d5dd0b8db8cb5004a3e0be916e",
+    "v3": "11164f2cb1da9200b33f48c61ea3be0ff8957c1f240b2f7e81e366f176961635"
+  }
+}

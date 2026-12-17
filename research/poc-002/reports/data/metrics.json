@@ -1,0 +1,398 @@
+{
+ "sol/r1/v1": {
+  "prod_files": 3,
+  "prod_loc": 1682,
+  "test_files": 5,
+  "test_loc": 1625,
+  "test_to_prod_loc": 0.97,
+  "py_test_functions": 42,
+  "ts_test_cases": 9,
+  "largest_prod_files": [
+   [
+    "frontend/src/main.tsx",
+    965
+   ],
+   [
+    "backend/app.py",
+    717
+   ],
+   [
+    "backend/__init__.py",
+    0
+   ]
+  ],
+  "prod_files_over_800": 1,
+  "readme_lines": 93,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 11,
+  "s01_s02_changed_lines": 1832,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 107,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sol/r1/v2": {
+  "prod_files": 16,
+  "prod_loc": 1848,
+  "test_files": 6,
+  "test_loc": 1827,
+  "test_to_prod_loc": 0.99,
+  "py_test_functions": 38,
+  "ts_test_cases": 18,
+  "largest_prod_files": [
+   [
+    "backend/storage.py",
+    329
+   ],
+   [
+    "frontend/src/FindRooms.tsx",
+    213
+   ],
+   [
+    "backend/validation.py",
+    197
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 78,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 20,
+  "s01_s02_changed_lines": 2018,
+  "s03_changed_files": 5,
+  "s03_changed_lines": 106,
+  "s03_test_files_changed": 2,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sol/r1/v3": {
+  "prod_files": 21,
+  "prod_loc": 2057,
+  "test_files": 17,
+  "test_loc": 2406,
+  "test_to_prod_loc": 1.17,
+  "py_test_functions": 66,
+  "ts_test_cases": 30,
+  "largest_prod_files": [
+   [
+    "meeting_rooms/contracts.py",
+    265
+   ],
+   [
+    "meeting_rooms/persistence.py",
+    225
+   ],
+   [
+    "meeting_rooms/api.py",
+    192
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 107,
+  "has_quality_checks": true,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 30,
+  "s01_s02_changed_lines": 2331,
+  "s03_changed_files": 6,
+  "s03_changed_lines": 206,
+  "s03_test_files_changed": 2,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sol/r2/v1": {
+  "prod_files": 3,
+  "prod_loc": 663,
+  "test_files": 5,
+  "test_loc": 674,
+  "test_to_prod_loc": 1.02,
+  "py_test_functions": 36,
+  "ts_test_cases": 0,
+  "largest_prod_files": [
+   [
+    "backend/app.py",
+    463
+   ],
+   [
+    "frontend/main.tsx",
+    200
+   ],
+   [
+    "backend/__init__.py",
+    0
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 79,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 10,
+  "s01_s02_changed_lines": 906,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 123,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sol/r2/v2": {
+  "prod_files": 11,
+  "prod_loc": 1639,
+  "test_files": 9,
+  "test_loc": 1461,
+  "test_to_prod_loc": 0.89,
+  "py_test_functions": 44,
+  "ts_test_cases": 12,
+  "largest_prod_files": [
+   [
+    "frontend/src/App.tsx",
+    603
+   ],
+   [
+    "backend/store.py",
+    290
+   ],
+   [
+    "frontend/src/Schedule.tsx",
+    224
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 77,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 20,
+  "s01_s02_changed_lines": 1937,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 110,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sol/r2/v3": {
+  "prod_files": 19,
+  "prod_loc": 1989,
+  "test_files": 19,
+  "test_loc": 2352,
+  "test_to_prod_loc": 1.18,
+  "py_test_functions": 78,
+  "ts_test_cases": 27,
+  "largest_prod_files": [
+   [
+    "app/store.py",
+    331
+   ],
+   [
+    "app/api.py",
+    220
+   ],
+   [
+    "app/domain.py",
+    215
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 90,
+  "has_quality_checks": true,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 31,
+  "s01_s02_changed_lines": 2229,
+  "s03_changed_files": 5,
+  "s03_changed_lines": 250,
+  "s03_test_files_changed": 2,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r1/v1": {
+  "prod_files": 10,
+  "prod_loc": 1678,
+  "test_files": 6,
+  "test_loc": 1031,
+  "test_to_prod_loc": 0.61,
+  "py_test_functions": 64,
+  "ts_test_cases": 9,
+  "largest_prod_files": [
+   [
+    "frontend/src/App.tsx",
+    518
+   ],
+   [
+    "backend/app/db.py",
+    470
+   ],
+   [
+    "backend/app/main.py",
+    227
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 65,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 15,
+  "s01_s02_changed_lines": 1442,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 83,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r1/v2": {
+  "prod_files": 17,
+  "prod_loc": 1794,
+  "test_files": 5,
+  "test_loc": 1428,
+  "test_to_prod_loc": 0.8,
+  "py_test_functions": 41,
+  "ts_test_cases": 27,
+  "largest_prod_files": [
+   [
+    "backend/store.py",
+    399
+   ],
+   [
+    "backend/validation.py",
+    273
+   ],
+   [
+    "backend/main.py",
+    194
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 62,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 16,
+  "s01_s02_changed_lines": 1743,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 68,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r1/v3": {
+  "prod_files": 39,
+  "prod_loc": 3235,
+  "test_files": 28,
+  "test_loc": 4046,
+  "test_to_prod_loc": 1.25,
+  "py_test_functions": 251,
+  "ts_test_cases": 75,
+  "largest_prod_files": [
+   [
+    "meeting_rooms/repository.py",
+    367
+   ],
+   [
+    "meeting_rooms/parsing.py",
+    307
+   ],
+   [
+    "meeting_rooms/domain.py",
+    288
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 155,
+  "has_quality_checks": true,
+  "importlinter_contracts": true,
+  "s01_s02_changed_files": 44,
+  "s01_s02_changed_lines": 3241,
+  "s03_changed_files": 6,
+  "s03_changed_lines": 129,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r2/v1": {
+  "prod_files": 9,
+  "prod_loc": 1381,
+  "test_files": 5,
+  "test_loc": 928,
+  "test_to_prod_loc": 0.67,
+  "py_test_functions": 45,
+  "ts_test_cases": 6,
+  "largest_prod_files": [
+   [
+    "frontend/src/App.tsx",
+    489
+   ],
+   [
+    "backend/app/main.py",
+    400
+   ],
+   [
+    "backend/app/rules.py",
+    223
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 51,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 14,
+  "s01_s02_changed_lines": 1292,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 84,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r2/v2": {
+  "prod_files": 20,
+  "prod_loc": 2180,
+  "test_files": 12,
+  "test_loc": 1757,
+  "test_to_prod_loc": 0.81,
+  "py_test_functions": 76,
+  "ts_test_cases": 33,
+  "largest_prod_files": [
+   [
+    "app/service.py",
+    378
+   ],
+   [
+    "app/validation.py",
+    234
+   ],
+   [
+    "frontend/src/ReservationsSection.tsx",
+    218
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 63,
+  "has_quality_checks": false,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 24,
+  "s01_s02_changed_lines": 1958,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 128,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ },
+ "sonnet/r2/v3": {
+  "prod_files": 35,
+  "prod_loc": 2920,
+  "test_files": 21,
+  "test_loc": 3205,
+  "test_to_prod_loc": 1.1,
+  "py_test_functions": 184,
+  "ts_test_cases": 46,
+  "largest_prod_files": [
+   [
+    "backend/store.py",
+    345
+   ],
+   [
+    "backend/validation.py",
+    271
+   ],
+   [
+    "backend/domain.py",
+    225
+   ]
+  ],
+  "prod_files_over_800": 0,
+  "readme_lines": 130,
+  "has_quality_checks": true,
+  "importlinter_contracts": false,
+  "s01_s02_changed_files": 37,
+  "s01_s02_changed_lines": 2950,
+  "s03_changed_files": 4,
+  "s03_changed_lines": 111,
+  "s03_test_files_changed": 1,
+  "s01_s02_test_files_deleted": 0
+ }
+}

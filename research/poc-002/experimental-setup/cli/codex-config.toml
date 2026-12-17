@@ -1,0 +1,45 @@
+# Codex CLI session configuration copied to a fresh CODEX_HOME for every attempt.
+# Model and effort are passed on the command line by run-stage.sh, never read from here.
+default_permissions = "p2"
+web_search = "disabled"
+cli_auth_credentials_store = "file"
+check_for_update_on_startup = false
+
+# Only the shell and file editing tools are part of the experiment: no subagents, apps, plugins,
+# skills, browser, computer use, image generation or worktrees.
+[features]
+multi_agent = false
+apps = false
+plugins = false
+remote_plugin = false
+skill_search = false
+skill_mcp_dependency_install = false
+tool_suggest = false
+browser_use = false
+browser_use_external = false
+computer_use = false
+image_generation = false
+worktrees = false
+goals = false
+# Managed network proxy for shell commands: with the profile below, every command runs in its own
+# network namespace with loopback only and an allowlist proxy that allows no domain (preflight N1-R).
+network_proxy = true
+
+[permissions.p2.filesystem]
+":minimal" = "read"
+"/usr" = "read"
+"/etc" = "read"
+"/opt" = "read"
+"/baseline" = "read"
+"/guidelines" = "read"
+"/work" = "write"
+"/tmp" = "write"
+"/home/runner/cache" = "write"
+"/home/runner/codex" = "deny"
+
+# Shell commands: no external network (empty allowlist), local servers and loopback allowed within a
+# command. The CLI's own provider connection is outside this sandbox.
+[permissions.p2.network]
+enabled = true
+domains = {}
+allow_local_binding = true

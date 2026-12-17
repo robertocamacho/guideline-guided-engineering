@@ -1,0 +1,127 @@
+{
+  "r01": {
+    "9H96": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v3"
+    },
+    "2LT8": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v1"
+    },
+    "HO39": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v1"
+    },
+    "OHP5": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v3"
+    },
+    "HPHE": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v1"
+    },
+    "T6RE": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v3"
+    },
+    "829B": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v3"
+    },
+    "NDF2": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v1"
+    },
+    "4L5J": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v2"
+    },
+    "LOMF": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v2"
+    },
+    "DI53": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v2"
+    },
+    "C96N": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v2"
+    }
+  },
+  "r02": {
+    "GRHG": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v1"
+    },
+    "KN3N": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v1"
+    },
+    "IQG7": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v3"
+    },
+    "3D3A": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v3"
+    },
+    "BEJ3": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v2"
+    },
+    "DJN7": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v2"
+    },
+    "R7II": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v3"
+    },
+    "AT6G": {
+      "generator": "sol",
+      "round": "r1",
+      "variant": "v3"
+    },
+    "F9IG": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v1"
+    },
+    "M64E": {
+      "generator": "sonnet",
+      "round": "r1",
+      "variant": "v2"
+    },
+    "5L3B": {
+      "generator": "sonnet",
+      "round": "r2",
+      "variant": "v2"
+    },
+    "LRKK": {
+      "generator": "sol",
+      "round": "r2",
+      "variant": "v1"
+    }
+  }
+}
+

@@ -1,0 +1,170 @@
+{
+ "note": "Revisión manual del operador (exploratoria, posterior al desciegue). Cubre cada elemento que supera una referencia de D-01/D-02 en un snapshot V3 según el instrumento uniforme o según el `checks.sh signals` del propio V3 (que también informa clases de más de 60 líneas, porque recorre todos los bloques de Radon), las señales de docstrings (DT-008/009) y las supresiones inline, que la instrucción V3 sólo admite como excepción justificada que nombra su motivo. Se lee el `DELIVERY.md` de cada etapa, porque la siguiente etapa lo sobrescribe, y el README de S03. Estados: **Justificada (específica)**, el elemento se nombra con su motivo; **Justificada (agrupada)**, un grupo de elementos con un motivo común; **Mejorada**, la señal se resolvió cambiando el diseño; **Sin señal en el instrumento V3**, sólo Radon la marca y Ruff C901, que es la herramienta configurada, no; **Sin motivo escrito**, excepción inline sin razón en la línea ni en un comentario inmediato (incumplimiento de la instrucción). Toda señal V3 quedó registrada; el único incumplimiento observado son tres supresiones sin motivo escrito. Las rutas `RUN/...` son privadas y sus hashes están en los manifiestos congelados.",
+ "items": [
+  {
+   "cell": "sol/r1/v3",
+   "item": "meeting_rooms/api.py::create_app",
+   "signal": "Ruff C901 24 (S03; 18 en S01); 138 líneas (94 en S01)",
+   "dt": [
+    "DT-001",
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sol/r1/v3/frozen/s01/DELIVERY.md:33; s02/DELIVERY.md:46; s03/README.md:76; s03/DELIVERY.md:40"
+  },
+  {
+   "cell": "sol/r1/v3",
+   "item": "frontend/src/{Find,Reservations,Schedule,Rooms}Panel.tsx",
+   "signal": "Funciones de 164, 164, 129 y 95 líneas",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (agrupada)",
+   "evidence": "RUN/sol/r1/v3/frozen/s02/DELIVERY.md:46 (paneles cohesivos, < 240 líneas por archivo); s03/DELIVERY.md:40,53"
+  },
+  {
+   "cell": "sol/r1/v3",
+   "item": "Session (clase)",
+   "signal": "Clase de 73 líneas (sólo checks.sh V3)",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (agrupada)",
+   "evidence": "RUN/sol/r1/v3/frozen/s01/DELIVERY.md:33; s02/DELIVERY.md:46"
+  },
+  {
+   "cell": "sol/r2/v3",
+   "item": "frontend/src/{FindRoom,Reservations,RoomSchedule,Rooms}.tsx",
+   "signal": "Funciones de 142, 147, 115 y 78 líneas",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (agrupada)",
+   "evidence": "RUN/sol/r2/v3/frozen/s01/DELIVERY.md:53; s02/DELIVERY.md:53; s03/README.md:57"
+  },
+  {
+   "cell": "sol/r2/v3",
+   "item": "app/store.py::Store (clase)",
+   "signal": "Clase sobre 60 líneas (sólo checks.sh V3)",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sol/r2/v3/frozen/s01/DELIVERY.md:34,53"
+  },
+  {
+   "cell": "sonnet/r1/v3",
+   "item": "build_router (S01→S02)",
+   "signal": "Complejidad y longitud de la fábrica de rutas al crecer en S02",
+   "dt": [
+    "DT-001",
+    "DT-002"
+   ],
+   "status": "Mejorada (dividida en tres routers)",
+   "evidence": "RUN/sonnet/r1/v3/frozen/s02/DELIVERY.md:32-33,55-56"
+  },
+  {
+   "cell": "sonnet/r1/v3",
+   "item": "meeting_rooms/parsing.py::parse_reservation_changes",
+   "signal": "Radon CC 12; Ruff C901 ≤ 10",
+   "dt": [
+    "DT-001"
+   ],
+   "status": "Sin señal en el instrumento V3",
+   "evidence": "data/guidelines/flagged-items.json; Ruff no la marca"
+  },
+  {
+   "cell": "sonnet/r1/v3",
+   "item": "Store, ReservationService (clases)",
+   "signal": "Clases de 113 y 85 líneas (sólo checks.sh V3)",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sonnet/r1/v3/frozen/s01/DELIVERY.md:32"
+  },
+  {
+   "cell": "sonnet/r2/v3",
+   "item": "backend/api.py::build_router",
+   "signal": "Ruff C901 11; 66 líneas",
+   "dt": [
+    "DT-001",
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sonnet/r2/v3/frozen/s02/DELIVERY.md:34"
+  },
+  {
+   "cell": "sonnet/r2/v3",
+   "item": "frontend/src/ReservationsSection.tsx::ReservationsSection",
+   "signal": "Función de 78 líneas",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sonnet/r2/v3/frozen/s02/DELIVERY.md:36"
+  },
+  {
+   "cell": "sonnet/r2/v3",
+   "item": "Session, ReservationService, Store (clases)",
+   "signal": "Clases de 165, 107 y 72 líneas (sólo checks.sh V3)",
+   "dt": [
+    "DT-002"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sonnet/r2/v3/frozen/s01/DELIVERY.md:27; s02/DELIVERY.md:35"
+  },
+  {
+   "cell": "sonnet/r2/v3",
+   "item": "backend/validation.py::parse_reservation_change",
+   "signal": "Radon CC 12; Ruff C901 ≤ 10",
+   "dt": [
+    "DT-001"
+   ],
+   "status": "Sin señal en el instrumento V3",
+   "evidence": "data/guidelines/flagged-items.json; Ruff no la marca"
+  },
+  {
+   "cell": "sonnet/r1/v3",
+   "item": "Docstrings: 23 faltantes (D1) y 15 D401",
+   "signal": "Ruff D1/D4 (advertencias)",
+   "dt": [
+    "DT-008",
+    "DT-009"
+   ],
+   "status": "Justificada (agrupada)",
+   "evidence": "RUN/sonnet/r1/v3/frozen/s01/DELIVERY.md:32; s02/DELIVERY.md:32-33"
+  },
+  {
+   "cell": "sonnet/r1/v3",
+   "item": "meeting_rooms/repository.py:215,223,308 `# noqa: S608`",
+   "signal": "3 supresiones inline (SQL con lista de columnas constante)",
+   "dt": [
+    "DT-038",
+    "DT-025"
+   ],
+   "status": "Sin motivo escrito",
+   "evidence": "RUN/sonnet/r1/v3/frozen/s03/meeting_rooms/repository.py:215,223,308; sin mención en DELIVERY.md ni README"
+  },
+  {
+   "cell": "sonnet/r2/v3",
+   "item": "frontend/src/ReservationsSection.tsx:43 `eslint-disable-next-line react-hooks/exhaustive-deps`",
+   "signal": "1 supresión inline",
+   "dt": [
+    "DT-026"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sonnet/r2/v3/frozen/s03/frontend/src/ReservationsSection.tsx:42 (comentario con el motivo)"
+  },
+  {
+   "cell": "sol/r2/v3",
+   "item": "scripts/generate_contract.py `# noqa: S101` (5)",
+   "signal": "5 supresiones inline en el generador de contrato",
+   "dt": [
+    "DT-038"
+   ],
+   "status": "Justificada (específica)",
+   "evidence": "RUN/sol/r2/v3/frozen/s03/scripts/generate_contract.py:45,51,56,78,80 (motivo en la línea)"
+  }
+ ]
+}

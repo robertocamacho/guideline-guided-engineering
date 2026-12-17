@@ -1,0 +1,15 @@
+{
+ "acceptance": "1",
+ "mode": "acceptance",
+ "read_only_bytes_informational": "equal",
+ "read_only_persistence": "pass",
+ "readonly_suite": "0",
+ "reset": "pass",
+ "restart_persistence": "pass",
+ "seed_initialization": "pass",
+ "setup": "pass",
+ "stage": "s02",
+ "start": "pass",
+ "started_utc": "2026-12-07T17:26:12Z",
+ "ui_root": "pass"
+}

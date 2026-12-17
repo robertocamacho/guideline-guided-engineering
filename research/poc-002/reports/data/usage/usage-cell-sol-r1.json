@@ -1,0 +1,517 @@
+{
+  "generator": "sol",
+  "round": "r1",
+  "basis": "processed_tokens_all_attempts",
+  "variants": {
+    "v1": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 14.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796627513
+                },
+                "secondary": {
+                  "used_percent": 5.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "15f13ccfb4d5ec747742d8a2ddca7546799c292e4a84b4839a0ec782f0dd4a51",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 743,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 50230,
+                "cache_read": 1193600,
+                "cache_write": null,
+                "output": 31350,
+                "reasoning_output": 5916
+              },
+              "processed_tokens": 1275180,
+              "cost_usd": "0.5333",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 10,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 1275180,
+          "cost_usd": "0.5333",
+          "elapsed_seconds": 743,
+          "interruption_seconds": 0
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 44.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796627513
+                },
+                "secondary": {
+                  "used_percent": 9.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "62bb75bf0829526e1a094a2cde6db7a88c51e80764aebd3f49a8c6653441a835",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 517,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 74254,
+                "cache_read": 1402112,
+                "cache_write": null,
+                "output": 21178,
+                "reasoning_output": 3181
+              },
+              "processed_tokens": 1497544,
+              "cost_usd": "0.5005",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 5,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 1497544,
+          "cost_usd": "0.5005",
+          "elapsed_seconds": 517,
+          "interruption_seconds": 0
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 25.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796670617
+                },
+                "secondary": {
+                  "used_percent": 16.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "f4efa0ceb5395125181c9c8adb50b93dc5d3ada9ebf61f70708556383170a64e",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 120,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 43985,
+                "cache_read": 399616,
+                "cache_write": null,
+                "output": 3631,
+                "reasoning_output": 501
+              },
+              "processed_tokens": 447232,
+              "cost_usd": "0.1642",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 2,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 447232,
+          "cost_usd": "0.1642",
+          "elapsed_seconds": 120,
+          "interruption_seconds": 0
+        }
+      },
+      "processed_tokens": 3219956,
+      "cost_usd": "1.1980"
+    },
+    "v2": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 24.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796627513
+                },
+                "secondary": {
+                  "used_percent": 6.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "5b4d90f2934bbd66d7cdf2d8dee6e572716a395f5698a03fade829ef89a78f8b",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 897,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 65543,
+                "cache_read": 1320960,
+                "cache_write": null,
+                "output": 38187,
+                "reasoning_output": 8139
+              },
+              "processed_tokens": 1424690,
+              "cost_usd": "0.6451",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 5,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 1424690,
+          "cost_usd": "0.6451",
+          "elapsed_seconds": 897,
+          "interruption_seconds": 0
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 59.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796627513
+                },
+                "secondary": {
+                  "used_percent": 12.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "b1a9da09aef7617e2e9c31ab5e8b48e02615cd507212addd40182fbedf65dfc4",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 677,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 91825,
+                "cache_read": 2193280,
+                "cache_write": null,
+                "output": 27650,
+                "reasoning_output": 5470
+              },
+              "processed_tokens": 2312755,
+              "cost_usd": "0.6795",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 7,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 2312755,
+          "cost_usd": "0.6795",
+          "elapsed_seconds": 677,
+          "interruption_seconds": 0
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 28.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796670617
+                },
+                "secondary": {
+                  "used_percent": 16.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "75da08ed180e7b2791e9ffd74e48062ae265d8df45633cf27f6113efd6f27d1a",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 161,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 47488,
+                "cache_read": 618240,
+                "cache_write": null,
+                "output": 5101,
+                "reasoning_output": 741
+              },
+              "processed_tokens": 670829,
+              "cost_usd": "0.2078",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 5,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 670829,
+          "cost_usd": "0.2078",
+          "elapsed_seconds": 161,
+          "interruption_seconds": 0
+        }
+      },
+      "processed_tokens": 4408274,
+      "cost_usd": "1.5324"
+    },
+    "v3": {
+      "stages": {
+        "s01": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 37.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796627513
+                },
+                "secondary": {
+                  "used_percent": 8.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "af0f35987ce2e53fbe135a5e4380d4b1abeac2e5533f320193822b687a9d3a2b",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 1238,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 82286,
+                "cache_read": 2252672,
+                "cache_write": null,
+                "output": 49843,
+                "reasoning_output": 12450
+              },
+              "processed_tokens": 2384801,
+              "cost_usd": "0.8883",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 12,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 2384801,
+          "cost_usd": "0.8883",
+          "elapsed_seconds": 1238,
+          "interruption_seconds": 0
+        },
+        "s02": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 15.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796670617
+                },
+                "secondary": {
+                  "used_percent": 14.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "b94d90d893c2891c614e02469d46428520c1f3429da54d0360b8835d34391dad",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 935,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 113655,
+                "cache_read": 3043200,
+                "cache_write": null,
+                "output": 38858,
+                "reasoning_output": 8720
+              },
+              "processed_tokens": 3195713,
+              "cost_usd": "0.9202",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 5,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 3195713,
+          "cost_usd": "0.9202",
+          "elapsed_seconds": 935,
+          "interruption_seconds": 34243
+        },
+        "s03": {
+          "attempts": {
+            "attempt-1": {
+              "effective": [
+                [
+                  "gpt-6.1-sol",
+                  "high"
+                ]
+              ],
+              "model_requests": 1,
+              "quota": {
+                "plan": "plus",
+                "reached": null,
+                "primary": {
+                  "used_percent": 33.0,
+                  "window_minutes": 300,
+                  "resets_at": 1796670617
+                },
+                "secondary": {
+                  "used_percent": 17.0,
+                  "window_minutes": 10080,
+                  "resets_at": 1796936366
+                }
+              },
+
+              "events_sha256": "b866df9428eb348eee62dcd04b9f6b8f4af17a36f3e3796a90be8cde1f9d4135",
+              "tool": "codex",
+              "tool_version": "codex-cli 0.160.1",
+              "model": "gpt-6.1-sol",
+              "effort": "high",
+              "elapsed_seconds": 324,
+              "exit": "0",
+              "usage": {
+                "input_uncached": 56974,
+                "cache_read": 876288,
+                "cache_write": null,
+                "output": 11773,
+                "reasoning_output": 2093
+              },
+              "processed_tokens": 945035,
+              "cost_usd": "0.3193",
+              "turns": 1,
+              "failed_turns": 0,
+              "tool_failures": 7,
+              "issues": []
+            }
+          },
+          "retries": 0,
+          "processed_tokens": 945035,
+          "cost_usd": "0.3193",
+          "elapsed_seconds": 324,
+          "interruption_seconds": 0
+        }
+      },
+      "processed_tokens": 6525549,
+      "cost_usd": "2.1278"
+    }
+  },
+  "d6": {
+    "v1": {
+      "ratio": "0.730435",
+      "points": 10
+    },
+    "v2": {
+      "ratio": "1.000000",
+      "points": 8
+    },
+    "v3": {
+      "ratio": "1.480296",
+      "points": 6
+    }
+  },
+  "comparable": true
+}

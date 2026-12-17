@@ -1,0 +1,6 @@
+# Hash-verified copies: keep bytes exactly as published (no line-ending conversion).
+records/** -text
+evidence/** -text
+data/** -text
+figures/** -text
+03-matriz-consolidada.* -text

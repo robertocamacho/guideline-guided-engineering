@@ -1,0 +1,368 @@
+[
+  {
+    "id": "DT-001-py",
+    "command": "uv run --locked ruff check --select C901 --exit-zero --output-format concise .",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "4e8556ac509b2a1f77cc10258e948cfc727ab2bf4617609df9748c2e38c8c3c0",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-001-ts",
+    "command": "cd frontend && npx eslint --format stylish src",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "dfe8da9d50ceb45c73ce0cf5cc04f526ea78770bc69f09682553325c6bbb0dc8",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-002-py",
+    "command": "bash quality/checks.sh signals",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "551f9ec7c2bf6580285340a5747e8d22166d8a49249d72c1a7a7bd46d1c1cc3b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "47708af7a1dc0641dd8eb10ba37fcd3deb8811b7bfcc70cff1ab2bad4fb04cac",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-002-ts",
+    "command": "cd frontend && npx eslint --format stylish src",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "dfe8da9d50ceb45c73ce0cf5cc04f526ea78770bc69f09682553325c6bbb0dc8",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-004",
+    "command": "bash quality/checks.sh signals",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "551f9ec7c2bf6580285340a5747e8d22166d8a49249d72c1a7a7bd46d1c1cc3b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "47708af7a1dc0641dd8eb10ba37fcd3deb8811b7bfcc70cff1ab2bad4fb04cac",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-005",
+    "command": "bash quality/checks.sh signals",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "551f9ec7c2bf6580285340a5747e8d22166d8a49249d72c1a7a7bd46d1c1cc3b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "47708af7a1dc0641dd8eb10ba37fcd3deb8811b7bfcc70cff1ab2bad4fb04cac",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-008",
+    "command": "uv run --locked ruff check --select D1 --ignore D100,D104 --exit-zero --output-format concise app",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "df0b4e0d2c6efbd577001b79f442c0684a62d7ec572f20bd171aa39aeedd1f15",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-009",
+    "command": "uv run --locked ruff check --select D2,D4 --exit-zero --output-format concise app",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "550e5b0817e77b4830532b1859e500be831a5302e971739f5fc4515b0fce1d9b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-010",
+    "command": "bash quality/checks.sh docs",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "fc3c1ec31c57e1f2af9da5eae14e7df222d8fd96a79ba942f32f490f7046e4a9",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "08cf8b1ebe0a3ff69d779e8b9dd91061ce79bb54b382f62d76c7156785dc2d35",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-011-012-014",
+    "command": "BASELINE_DIR=/nonexistent bash quality/checks.sh coverage",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "49e1e5b61a3b8531415079914b96b176bdbbfe865d9091e41bb4164b046e667b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "3a72e3e4d231654cf99024f0d9f9a04b46715ed0e63781bf41c3a2202c60e209",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-013",
+    "command": "BASELINE_DIR=/nonexistent CRITICAL_PATHS='app/core.py' bash quality/checks.sh coverage",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "6f0d1c8d0d9857e79711d7915500a39e2b9988ba8df60edd81a157a14f7b7659",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "8eae8a92bf107ae74218a15dd942a331e69ecf2546b52adc748a7bf532c69f7f",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-019",
+    "command": "uv run --locked ruff check --output-format concise tests",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "864c04bf737eeb8473f021a3b64227e83d8d9459dc0521a802717ffcdea789ae",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-020-py",
+    "command": "bash quality/checks.sh signals",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "551f9ec7c2bf6580285340a5747e8d22166d8a49249d72c1a7a7bd46d1c1cc3b",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "47708af7a1dc0641dd8eb10ba37fcd3deb8811b7bfcc70cff1ab2bad4fb04cac",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-020-ts",
+    "command": "cd frontend && npx depcruise src --config .dependency-cruiser.cjs --output-type err",
+    "trigger": {
+      "exit": 0,
+      "output_sha256": "f4463ed3e8096a149dbdc35aad86b1a21ff1774ef94517cd49f790de965112d0",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "9fee401025ec78b66d70b8eb9633f42cb733619e57b3df0dc809de31deb02be3",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-021-py",
+    "command": "uv run --locked lint-imports",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "2feef656ae8f09a8a086d40a8b850e7209c9ccdbcf207a98b84b0d38974b8487",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "9bbd549777203088b659f3713aeb63e2ce9ac891a9c830d8621810c5fdda9c4a",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-022",
+    "command": "uv run --locked mypy app tests",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "abbfb63703042d99b9c844afbac111db079a1c36a158e91f8a5d3eb6e0bb8c96",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e317872697c2cbfdefa321527a6efe73290dff3a390b0fa8723b87092eccba6a",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-025-py",
+    "command": "uv run --locked ruff check --select BLE,S110 --output-format concise app",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "5c15e09d194c856f164deb885127ab08e6eae19e54296becdafeb9f127a3ab9c",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-025-ts",
+    "command": "cd frontend && npx eslint --format stylish src",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "dfe8da9d50ceb45c73ce0cf5cc04f526ea78770bc69f09682553325c6bbb0dc8",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-026-ts",
+    "command": "cd frontend && npx eslint --format stylish src",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "dfe8da9d50ceb45c73ce0cf5cc04f526ea78770bc69f09682553325c6bbb0dc8",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-035",
+    "command": "bash quality/checks.sh security",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "1c08dfe964fe7e137d19d26b9524cc8cdea743f32c98443b5975e3e872d51d18",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "278d88e3152eb2e8df46f20c571022f83923609354095bca3b79995f3b9290a0",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-037",
+    "command": "d=$(mktemp -d) && cp pyproject.toml uv.lock \"$d\" && cd \"$d\" && if [[ $PWD == *trigger* || -f $OLDPWD/app/big.py ]]; then sed -i 's/pydantic==2.14.4/pydantic==2.14.3/' pyproject.toml; fi && uv lock --check",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "02b61e3d95aee45450bd9520abf04e9420dbb7f5d4456426f6f490a127d68d54",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "582e85831230b2aa14f3647f3bea07597586d93150ededdd4b51ea46540cca63",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-038-py",
+    "command": "uv run --locked ruff check --select S --output-format concise app",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "fb7364c663ce6b9f9a31bbf0c833820e5d5bfc2ea88d03cc691b0d39029190ac",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-038-ts",
+    "command": "cd frontend && npx eslint --format stylish src",
+    "trigger": {
+      "exit": 1,
+      "output_sha256": "dfe8da9d50ceb45c73ce0cf5cc04f526ea78770bc69f09682553325c6bbb0dc8",
+      "passed": true
+    },
+    "clean": {
+      "exit": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-036",
+    "command": "pip-audit/npm audit in quality/checks.sh security",
+    "clean": {
+      "exit": 0,
+      "passed": true
+    },
+    "trigger": {
+      "exit": 1,
+      "passed": true
+    },
+    "passed": true
+  },
+  {
+    "id": "DT-039",
+    "command": "uv export --format cyclonedx1.5; npm sbom",
+    "clean": {
+      "passed": true
+    },
+    "passed": true
+  }
+]

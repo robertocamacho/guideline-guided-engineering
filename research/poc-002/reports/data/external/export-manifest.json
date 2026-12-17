@@ -1,0 +1,86 @@
+{
+ "sonarcloud": {
+  "retrieved_utc": "2026-12-12T01:58:15Z",
+  "plan_ref": "analysis-plan-v1 (run from analysis-run-v1)",
+  "snapshots": {
+   "sol-v1": "cb3560d4aa11b3d263eec8b9aa283f5d21339e3bc56ed2719a0d6112a94f56bf",
+   "sol-v2": "03da94c176ed999970176c3ed6eb3ec400900730e3d8cc55822a151722f5d4a4",
+   "sol-v3": "e9e3aec4cbfb5fa23204882089b64a64a4aa77e15902d10d30fb2b602c3b8ecd",
+   "sonnet-v1": "254917ee925381feb159e855455cb3d346b587f381e1312f8b90ab75706d76a0",
+   "sonnet-v2": "8fc48a8412a0e2a5084455eda0cdf5633e1b215264066cfae06bf07b3ec0885b",
+   "sonnet-v3": "faef1f9e46cacdc02dbf90e3bf18dee3195a92e217e9f8283d115df190ceb839"
+  },
+  "withheld_files": {
+   "sonarcloud/sol-v1.json": {
+    "archive_copy_sha256": "f2de7172fa53863c20b1ea0c2b44a18b767087586fa786c24d7d95c92712fbe4",
+    "pre_distribution_sha256": "e79d568f9955df5d7201e1f05c4d86269ce86511f1efda844c261c1c44ebfe79"
+   },
+   "sonarcloud/sol-v2.json": {
+    "archive_copy_sha256": "26139928dd8ff69a98b6cdfd925d674347e70a374a89ca92f260dbe3ff4b2d06",
+    "pre_distribution_sha256": "ab05a2a2f21f156fc2edf8e7aa35700bd975cb8cbd1caa51f39c6d2827095d72"
+   },
+   "sonarcloud/sol-v3.json": {
+    "archive_copy_sha256": "6568703fee13474b107347800fb597df1c408f2f22e834ab332af71521781e85",
+    "pre_distribution_sha256": "513fc2f23b090c7bdb5317a54af11d51e0b0a84887ca95c9ace7be94ad0435d6"
+   },
+   "sonarcloud/sonnet-v1.json": {
+    "archive_copy_sha256": "0781e2d7b607b942b054f301efdde8c72e6dc76dba97c6fdefad462cfb62e25d",
+    "pre_distribution_sha256": "1b1b93ab2448d7aaaa813107341a5cff3785e1c967c7a3345cd226092561f137"
+   },
+   "sonarcloud/sonnet-v2.json": {
+    "archive_copy_sha256": "5a857d80f71bcfbb1d7e3c91a80d67ce2fd211f83352663abb9b24405e7c7d7c",
+    "pre_distribution_sha256": "7a0689bbe0ee73d499f9b46f33c1dac18f62ec9e97e3b7344b4e40cf43ad9d81"
+   },
+   "sonarcloud/sonnet-v3.json": {
+    "archive_copy_sha256": "a384d49697cfc98b8df19833adb7c8c92088e929c0b55a86b7aaf70d675c64f0",
+    "pre_distribution_sha256": "5636db72abbf0440e0167759fe9642251d404a7838e344f9716a48ff53e65803"
+   },
+   "summary-sonarcloud.csv": {
+    "archive_copy_sha256": "d67cc52eeb9d5ec2b441376827aba3c51eb20f0b9eced9907ec3f34b31ba0c6d",
+    "pre_distribution_sha256": "d67cc52eeb9d5ec2b441376827aba3c51eb20f0b9eced9907ec3f34b31ba0c6d"
+   }
+  }
+ },
+ "snyk": {
+  "retrieved_utc": "2026-12-12T02:04:09Z",
+  "plan_ref": "analysis-plan-v1 (run from analysis-run-v1)",
+  "snapshots": {
+   "sol-v1": "cb3560d4aa11b3d263eec8b9aa283f5d21339e3bc56ed2719a0d6112a94f56bf",
+   "sol-v2": "03da94c176ed999970176c3ed6eb3ec400900730e3d8cc55822a151722f5d4a4",
+   "sol-v3": "e9e3aec4cbfb5fa23204882089b64a64a4aa77e15902d10d30fb2b602c3b8ecd",
+   "sonnet-v1": "254917ee925381feb159e855455cb3d346b587f381e1312f8b90ab75706d76a0",
+   "sonnet-v2": "8fc48a8412a0e2a5084455eda0cdf5633e1b215264066cfae06bf07b3ec0885b",
+   "sonnet-v3": "faef1f9e46cacdc02dbf90e3bf18dee3195a92e217e9f8283d115df190ceb839"
+  },
+  "withheld_files": {
+   "snyk/sol-v1.json": {
+    "archive_copy_sha256": "ca197167bc368fe67ba69230c8c82fe50002bd820e0abb7b61f3dace1d4f215b",
+    "pre_distribution_sha256": "ca197167bc368fe67ba69230c8c82fe50002bd820e0abb7b61f3dace1d4f215b"
+   },
+   "snyk/sol-v2.json": {
+    "archive_copy_sha256": "eb5c4ddca3e15eb190cfead462d489f8c98d5d3cc560d0d4aef5dabcbe9f6482",
+    "pre_distribution_sha256": "eb5c4ddca3e15eb190cfead462d489f8c98d5d3cc560d0d4aef5dabcbe9f6482"
+   },
+   "snyk/sol-v3.json": {
+    "archive_copy_sha256": "e8be685a8a8cec33508b328858be580d27fa99b05b2a82061a72a6f592bd9acb",
+    "pre_distribution_sha256": "e8be685a8a8cec33508b328858be580d27fa99b05b2a82061a72a6f592bd9acb"
+   },
+   "snyk/sonnet-v1.json": {
+    "archive_copy_sha256": "116ccf90f1eed6f5337550837b9587f61f521aac735c43bd3f8624a97ad03989",
+    "pre_distribution_sha256": "116ccf90f1eed6f5337550837b9587f61f521aac735c43bd3f8624a97ad03989"
+   },
+   "snyk/sonnet-v2.json": {
+    "archive_copy_sha256": "8d04cd8c92b3b49ff18b8069c5b67a33d19069e3454c297b03585836022f6577",
+    "pre_distribution_sha256": "8d04cd8c92b3b49ff18b8069c5b67a33d19069e3454c297b03585836022f6577"
+   },
+   "snyk/sonnet-v3.json": {
+    "archive_copy_sha256": "74d3963a45cf1a7a66d371723c58d091ab3456677c7fc7c07d4336ab7fcae8ff",
+    "pre_distribution_sha256": "74d3963a45cf1a7a66d371723c58d091ab3456677c7fc7c07d4336ab7fcae8ff"
+   },
+   "summary-snyk.csv": {
+    "archive_copy_sha256": "ee31fe56409a8e3ce08bd3e136ef74806bb1de586361a5d46741410db7a45918",
+    "pre_distribution_sha256": "ee31fe56409a8e3ce08bd3e136ef74806bb1de586361a5d46741410db7a45918"
+   }
+  }
+ }
+}

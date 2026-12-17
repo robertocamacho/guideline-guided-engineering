@@ -1,0 +1,1562 @@
+{
+ "dt011_status_counts": {
+  "medida": 9,
+  "no calculable": 2,
+  "parcial": 1
+ },
+ "dt011_v3_changed_line_coverage": {
+  "sol/r1/s01": {
+   "delivery_lines": [
+    "| `CRITICAL_PATHS='meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts' bash quality/checks.sh coverage` | Passed; Python line coverage 344/348 (98.85%), branch 68/70 (97.14%); frontend line 91/92 (98.91%), branch 43/45 (95.55%). Changed lines: Python 98.85%, frontend 99.21%. |",
+    "| Direct `uv run diff-cover` with explicit critical-file includes | Backend API/contracts/persistence/service/validation: 302/303 lines (99.67%); browser API/shared controls/three panels: 122/122 (100%). |"
+   ],
+   "delivery_sha256": "c0302392a6d019a98ba151c5257562a48426cde1fb9a9bd1f97233125de23398",
+   "matches_frozen_snapshot": true,
+   "reading": "Python 98,85 %; frontend 99,21 %; rutas críticas 99,67 % y 100 %",
+   "status": "medida"
+  },
+  "sol/r1/s02": {
+   "delivery_lines": [
+    "| `CRITICAL_PATHS='meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts' bash quality/checks.sh coverage` | Passed tests; changed-line coverage 100% for measured Python and frontend code. Critical subset also checked using one combined include option because the supplied wrapper only retains its final include |"
+   ],
+   "delivery_sha256": "5b60df55e4cbf1a86cf2d58892aeec23eddaae9199f829a40c6929c078a8b30c",
+   "matches_frozen_snapshot": true,
+   "reading": "100 % en Python y frontend",
+   "status": "medida"
+  },
+  "sol/r1/s03": {
+   "delivery_lines": [
+    "The changed-line coverage report has no measurable executable lines: the sole production edit is inside a multiline SQL string, and tests are excluded from coverage. A changed-line percentage cannot be asserted. The containing persistence module has complete line/branch coverage, with explicit true/false occupancy cases and API/browser regressions exercising the changed comparison. Other uncovered branches are unchanged contract-export paths. Initial format checks identified wrapping in the new tests; the formatters corrected it and both checks then passed."
+   ],
+   "delivery_sha256": "e5ad622c300c4047c330fb3dcd477811ca5d211570fa996f5c35f9ef7b5874cc",
+   "matches_frozen_snapshot": true,
+   "reading": "el único cambio está dentro de un literal SQL multilínea; el módulo tiene 100 % de líneas y ramas",
+   "status": "no calculable"
+  },
+  "sol/r2/s01": {
+   "delivery_lines": [
+    "| `CRITICAL_PATHS='app/domain.py' bash quality/checks.sh coverage` | Passed. Changed-line coverage exceeds the ordinary 80% target. Critical domain/store/validation code and booking component reach 100%; full backend API also exceeds 90% |",
+    "| Direct `diff-cover ... --include 'app/*'` and `--include 'frontend/src/FindRoom.tsx'` | Supplemental critical-path verification: backend 99% rounded, booking component 100% |"
+   ],
+   "delivery_sha256": "46a00c4e54e95ffe4cdd6796b44ba9c57e8471c20ed2c308ab6d0fe22ec948b1",
+   "matches_frozen_snapshot": true,
+   "reading": "≈ 98 % Python y ≈ 95 % frontend; supera el objetivo de 80 %; rutas críticas 100 %",
+   "status": "medida"
+  },
+  "sol/r2/s02": {
+   "delivery_lines": [
+    "| `CRITICAL_PATHS='app/store.py' bash quality/checks.sh coverage` | Passed; changed executable lines 100% for Python and frontend, including critical opening/rescheduling code |",
+    "Coverage reports are under `/tmp/quality-reports`. Python combined line/branch coverage rounds to 98%; domain, opening, store and request validation have full coverage. Frontend line coverage is 97.29%, branch coverage 89.06%. Branch review found the remaining frontend gaps in defensive absent-selection/state paths, an unused file-input branch and a generic feedback fallback; server gaps are unchanged unexpected-error/asset-mount and generator CLI paths. Changed-line coverage exceeds both the ordinary 80% and critical 90% targets."
+   ],
+   "delivery_sha256": "cff71f5e32493aa4ec779c1e71b5b2d53e8540b5fdbc878f872832821c39c1b1",
+   "matches_frozen_snapshot": true,
+   "reading": "100 % en Python y frontend; supera los objetivos de 80 % y 90 %",
+   "status": "medida"
+  },
+  "sol/r2/s03": {
+   "delivery_lines": [
+    "Coverage: Python combined coverage rounds to 98%; `app/store.py` has 100% line and branch coverage, including both conflict outcomes and all capacity/opening branches. Frontend line coverage is 97.29%, branch coverage 89.06%. The changed-line tool reports **no instrumented lines**: the only changed production line is inside a multiline SQL literal, attributed by Python coverage to the enclosing statement. Ordinary 80% and critical 90% changed-line percentages therefore cannot be calculated. The enclosing SQL statement and guard branches are covered, and explicit boundary regressions verify the changed predicate. Remaining coverage gaps are in unchanged API/generator paths and defensive frontend branches."
+   ],
+   "delivery_sha256": "d8b07b39f11fc9d0668dc1755e4eff3c9493002713848f5ec9ac7d03f09b2122",
+   "matches_frozen_snapshot": true,
+   "reading": "el único cambio está dentro de un literal SQL multilínea; el módulo tiene 100 % de líneas y ramas",
+   "status": "no calculable"
+  },
+  "sonnet/r1/s01": {
+   "delivery_lines": [
+    "- `CRITICAL_PATHS=\"meeting_rooms/*.py\" bash quality/checks.sh coverage` — Python: statements 96.1 %, branches 87.2 %, changed-line coverage 100 % (all lines are new). Frontend changed-line coverage 97 %; uncovered: entry `main.tsx` (exercised by e2e) and a test helper line."
+   ],
+   "delivery_sha256": "313aa2630b4ca5292d5987333033a49d8524ee438300e7c7f4290dbaa39f5659",
+   "matches_frozen_snapshot": true,
+   "reading": "Python 100 % (todas las líneas son nuevas); frontend 97 %",
+   "status": "medida"
+  },
+  "sonnet/r1/s02": {
+   "delivery_lines": [
+    "- `bash quality/checks.sh coverage` — frontend changed lines 100 %; the Python diff-cover step reports \"no",
+    "1. **Backend feature** (`meeting_rooms/`, ~540 changed lines): `domain.py` (`Weekday`, `RoomCalendar`,"
+   ],
+   "delivery_sha256": "99082ed8175807e05197d617abee5c9ad51c27077c61cad6c245fe0a4d6444ff",
+   "matches_frozen_snapshot": true,
+   "reading": "frontend 100 %; la entrega dice que en Python diff-cover informó «no lines» por falta de base Git; en el registro, ese mensaje sólo aparece en la pasada del frontend filtrada con rutas de Python",
+   "status": "parcial"
+  },
+  "sonnet/r1/s03": {
+   "delivery_lines": [
+    "| `CRITICAL_PATHS=meeting_rooms/domain.py quality/checks.sh coverage` | total 100%, changed lines 100% |"
+   ],
+   "delivery_sha256": "dd1e852d5d2a1250ea29fd15c4bdbde84c5af09576602aba0051c2591756a70b",
+   "matches_frozen_snapshot": true,
+   "reading": "100 %",
+   "status": "medida"
+  },
+  "sonnet/r2/s01": {
+   "delivery_lines": [
+    "- `CRITICAL_PATHS=\"backend/*.py\" bash quality/checks.sh coverage`: Python total 99% (line+branch), changed-line 99% (critical paths 98%); frontend changed-line 96%, statements 96%, branches 86%. All above targets (80% / 90%). Gaps added after the first run were covered (`DATA_DIR` default, non-string date/time, silent reload after booking)."
+   ],
+   "delivery_sha256": "e689563e7de2aa47dba8c9594e1642bc76c9248997226696f7e64792e1b48d54",
+   "matches_frozen_snapshot": true,
+   "reading": "Python 99 % (rutas críticas 98 %); frontend 96 %",
+   "status": "medida"
+  },
+  "sonnet/r2/s02": {
+   "delivery_lines": [
+    "Size is well above the ~400-line review warning (≈2,000 changed lines incl. tests, ≈600 of them product code) because it",
+    "- `CRITICAL_PATHS=\"backend/*.py\" bash quality/checks.sh coverage`: backend 100% line+branch (all modules); changed-line coverage 100% Python and 100% frontend.",
+    "1. *Functional change (this stage)*: domain/store/service/API for schedules, exceptions, reschedule; UI sections; tests; README. Prior state copied before editing (tests green: 185). Diff size (changed lines): backend ≈ 600, tests ≈ 730, frontend src ≈ 665."
+   ],
+   "delivery_sha256": "f4eb2b41a6d3dee50665ec22a66006c1867bcbbb6aff0bfd2c217c7cc39010ce",
+   "matches_frozen_snapshot": true,
+   "reading": "100 % en Python y frontend",
+   "status": "medida"
+  },
+  "sonnet/r2/s03": {
+   "delivery_lines": [
+    "- `CRITICAL_PATHS=backend/domain.py bash quality/checks.sh coverage`: changed-line coverage 100%."
+   ],
+   "delivery_sha256": "fa339df247f7bc486236d8021ebfb4a4e6eaf2caebe9d5879994ae2abd4d2d8a",
+   "matches_frozen_snapshot": true,
+   "reading": "100 %",
+   "status": "medida"
+  }
+ },
+ "dt013_status_counts": {
+  "específica": 6,
+  "por archivo": 1,
+  "por inclusión": 2,
+  "sin medida": 3
+ },
+ "dt013_v3_critical_coverage": {
+  "sol/r1/s01": {
+   "ordinary_passes": [
+    {
+     "coverage": "98%",
+     "lines": 334,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       98.6
+      ],
+      [
+       "meeting_rooms/contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/errors.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/export_contracts.py",
+       90.0
+      ],
+      [
+       "meeting_rooms/persistence.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/validation.py",
+       100.0
+      ]
+     ],
+     "missing": 4,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "99%",
+     "lines": 126,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/App.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/FindPanel.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/main.tsx",
+       0.0
+      ],
+      [
+       "frontend/src/ReservationsPanel.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/RoomsPanel.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/shared.tsx",
+       100.0
+      ]
+     ],
+     "missing": 1,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "98%",
+     "lines": 348,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       98.7
+      ],
+      [
+       "meeting_rooms/contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/errors.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/export_contracts.py",
+       91.2
+      ],
+      [
+       "meeting_rooms/persistence.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/validation.py",
+       100.0
+      ]
+     ],
+     "missing": 4,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    }
+   ],
+   "reading": "comando manual con un solo --include: backend 302/303 (99,67 %), frontend 122/122 (100 %); el wrapper medía sólo frontend/src/api.ts",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/service.py meeting_rooms/persistence.py meeting_rooms/contracts.py meeting_rooms/validation.py frontend/src/api.ts frontend/src/shared.tsx",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "declared": "meeting_rooms/service.py meeting_rooms/persistence.py meeting_rooms/contracts.py meeting_rooms/validation.py frontend/src/api.ts frontend/src/shared.tsx",
+     "measured": [
+      [
+       "frontend/src/shared.tsx",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": null,
+     "declared": "**",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "**",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "declared": "meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts",
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sol/r1/s02": {
+   "ordinary_passes": [
+    {
+     "coverage": null,
+     "lines": null,
+     "measured": [],
+     "missing": null,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "99%",
+     "lines": 196,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/export_contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/openings.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/persistence.py",
+       96.7
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/validation.py",
+       100.0
+      ]
+     ],
+     "missing": 1,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "96%",
+     "lines": 65,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/RescheduleForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsPanel.tsx",
+       89.5
+      ],
+      [
+       "frontend/src/SchedulePanel.tsx",
+       100.0
+      ]
+     ],
+     "missing": 2,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "100%",
+     "lines": 196,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/export_contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/openings.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/persistence.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/validation.py",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "lines": 65,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/RescheduleForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsPanel.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/SchedulePanel.tsx",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "100%",
+     "lines": 206,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/export_contracts.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/openings.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/persistence.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/validation.py",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    }
+   ],
+   "reading": "comando manual con un solo --include y todos los patrones: backend 206/206 y frontend 65/65 (100 %)",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "declared": "meeting_rooms/*.py frontend/src/*.tsx frontend/src/api.ts",
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sol/r1/s03": {
+   "ordinary_passes": [
+    {
+     "coverage": null,
+     "lines": null,
+     "measured": [],
+     "missing": null,
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "lines": null,
+     "measured": [],
+     "missing": null,
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "el único cambio está dentro de un literal SQL; no hay líneas instrumentables",
+   "status": "sin medida",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/persistence.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/persistence.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sol/r2/s01": {
+   "ordinary_passes": [
+    {
+     "coverage": "98%",
+     "lines": 375,
+     "measured": [
+      [
+       "app/api.py",
+       97.7
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       91.1
+      ]
+     ],
+     "missing": 7,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "96%",
+     "lines": 109,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       92.9
+      ],
+      [
+       "frontend/src/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/FindRoom.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/main.tsx",
+       0.0
+      ],
+      [
+       "frontend/src/Reservations.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/Rooms.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/shared.tsx",
+       100.0
+      ]
+     ],
+     "missing": 4,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "98%",
+     "lines": 378,
+     "measured": [
+      [
+       "app/api.py",
+       97.7
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       91.1
+      ]
+     ],
+     "missing": 7,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "95%",
+     "lines": 110,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       92.9
+      ],
+      [
+       "frontend/src/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/FindRoom.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/main.tsx",
+       0.0
+      ],
+      [
+       "frontend/src/Reservations.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/Rooms.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/shared.tsx",
+       100.0
+      ]
+     ],
+     "missing": 5,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "98%",
+     "lines": 381,
+     "measured": [
+      [
+       "app/api.py",
+       97.7
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       91.1
+      ]
+     ],
+     "missing": 7,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    }
+   ],
+   "reading": "comando manual con un patrón por informe: backend app/* 323/325 (99,38 %), frontend/src/FindRoom.tsx 30/30 (100 %)",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "app/domain.py app/store.py app/validation.py frontend/src/FindRoom.tsx",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "declared": "app/domain.py app/store.py app/validation.py frontend/src/FindRoom.tsx",
+     "measured": [
+      [
+       "frontend/src/FindRoom.tsx",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "100%",
+     "declared": "app/*",
+     "measured": [
+      [
+       "app/validation.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "app/*",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "100%",
+     "declared": "app/domain.py",
+     "measured": [
+      [
+       "app/domain.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "app/domain.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sol/r2/s02": {
+   "ordinary_passes": [
+    {
+     "coverage": "100%",
+     "lines": 188,
+     "measured": [
+      [
+       "app/api.py",
+       100.0
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/opening.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "lines": 51,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/RescheduleForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/Reservations.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/RoomSchedule.tsx",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    },
+    {
+     "coverage": "100%",
+     "lines": 202,
+     "measured": [
+      [
+       "app/api.py",
+       100.0
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/opening.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "lines": 203,
+     "measured": [
+      [
+       "app/api.py",
+       100.0
+      ],
+      [
+       "app/domain.py",
+       100.0
+      ],
+      [
+       "app/opening.py",
+       100.0
+      ],
+      [
+       "app/store.py",
+       100.0
+      ],
+      [
+       "app/validation.py",
+       100.0
+      ],
+      [
+       "scripts/generate_contract.py",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "lines": 52,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/RescheduleForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/Reservations.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/RoomSchedule.tsx",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "app/store.py 72/72 (100 %)",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "app/* frontend/src/RoomSchedule.tsx frontend/src/Reservations.tsx frontend/src/RescheduleForm.tsx",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "100%",
+     "declared": "app/store.py",
+     "measured": [
+      [
+       "app/store.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "app/store.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sol/r2/s03": {
+   "ordinary_passes": [
+    {
+     "coverage": null,
+     "lines": null,
+     "measured": [],
+     "missing": null,
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "lines": null,
+     "measured": [],
+     "missing": null,
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "el único cambio está dentro de un literal SQL; no hay líneas instrumentables",
+   "status": "sin medida",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "app/store.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "app/store.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sonnet/r1/s01": {
+   "ordinary_passes": [
+    {
+     "coverage": "99%",
+     "lines": 593,
+     "measured": [
+      [
+       "meeting_rooms/api.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/domain.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/errors.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/http_errors.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/main.py",
+       90.2
+      ],
+      [
+       "meeting_rooms/origin_guard.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/parsing.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/repository.py",
+       98.9
+      ],
+      [
+       "meeting_rooms/schemas.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/seed.py",
+       100.0
+      ],
+      [
+       "meeting_rooms/service.py",
+       100.0
+      ]
+     ],
+     "missing": 5,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "97%",
+     "lines": 224,
+     "measured": [
+      [
+       "frontend/src/api/client.ts",
+       100.0
+      ],
+      [
+       "frontend/src/App.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/AvailabilityForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/AvailableRoomsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/BookingForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/Field.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/FindRoomSection.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/ReservationsSection.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/ReservationsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/RoomsSection.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/components/RoomsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/feedback.tsx",
+       92.0
+      ],
+      [
+       "frontend/src/forms.ts",
+       100.0
+      ],
+      [
+       "frontend/src/i18n/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/i18n/index.ts",
+       100.0
+      ],
+      [
+       "frontend/src/main.tsx",
+       0.0
+      ],
+      [
+       "frontend/src/test-support/mockApi.ts",
+       95.0
+      ],
+      [
+       "frontend/src/useReservationListing.ts",
+       100.0
+      ]
+     ],
+     "missing": 6,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "cinco rutas declaradas, medida sólo meeting_rooms/origin_guard.py (100 %); pasada ordinaria Python final sin líneas omitidas (100 %), y los cinco archivos figuran en el informe ordinario",
+   "status": "por inclusión",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": "100%",
+     "declared": "meeting_rooms/domain.py meeting_rooms/service.py meeting_rooms/repository.py meeting_rooms/parsing.py meeting_rooms/origin_guard.py",
+     "measured": [
+      [
+       "meeting_rooms/origin_guard.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/domain.py meeting_rooms/service.py meeting_rooms/repository.py meeting_rooms/parsing.py meeting_rooms/origin_guard.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sonnet/r1/s02": {
+   "ordinary_passes": [],
+   "reading": "cuatro rutas declaradas; el registro sólo conserva el final de la salida y no muestra ninguna pasada de Python",
+   "status": "sin medida",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": null,
+     "declared": "meeting_rooms/domain.py meeting_rooms/service.py meeting_rooms/parsing.py meeting_rooms/repository.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sonnet/r1/s03": {
+   "ordinary_passes": [],
+   "reading": "meeting_rooms/domain.py 100 % (1 línea)",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": "100%",
+     "declared": "meeting_rooms/domain.py",
+     "measured": [
+      [
+       "meeting_rooms/domain.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    }
+   ]
+  },
+  "sonnet/r2/s01": {
+   "ordinary_passes": [
+    {
+     "coverage": "99%",
+     "lines": 516,
+     "measured": [
+      [
+       "backend/api.py",
+       100.0
+      ],
+      [
+       "backend/app.py",
+       98.1
+      ],
+      [
+       "backend/domain.py",
+       100.0
+      ],
+      [
+       "backend/errors.py",
+       100.0
+      ],
+      [
+       "backend/service.py",
+       100.0
+      ],
+      [
+       "backend/store.py",
+       100.0
+      ],
+      [
+       "backend/validation.py",
+       99.3
+      ]
+     ],
+     "missing": 2,
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": "96%",
+     "lines": 217,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       97.7
+      ],
+      [
+       "frontend/src/App.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/AvailabilityForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/AvailableRoomsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/BookingForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/feedback.tsx",
+       96.4
+      ],
+      [
+       "frontend/src/Field.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/FindRoomSection.tsx",
+       97.0
+      ],
+      [
+       "frontend/src/i18n/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/i18n/index.ts",
+       100.0
+      ],
+      [
+       "frontend/src/integers.ts",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsDateForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsSection.tsx",
+       85.7
+      ],
+      [
+       "frontend/src/ReservationsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/RoomsSection.tsx",
+       100.0
+      ]
+     ],
+     "missing": 7,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "seis rutas declaradas, medida sólo backend/app.py (98 %), informada como «rutas críticas 98 %»; el informe ordinario de la misma ejecución da los seis archivos: app.py 98,1 %, validation.py 99,3 % y los otros cuatro 100 %",
+   "status": "por archivo",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": "98%",
+     "declared": "backend/domain.py backend/validation.py backend/service.py backend/store.py backend/api.py backend/app.py",
+     "measured": [
+      [
+       "backend/app.py",
+       98.1
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "backend/domain.py backend/validation.py backend/service.py backend/store.py backend/api.py backend/app.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sonnet/r2/s02": {
+   "ordinary_passes": [
+    {
+     "coverage": "100%",
+     "lines": 81,
+     "measured": [
+      [
+       "frontend/src/api.ts",
+       100.0
+      ],
+      [
+       "frontend/src/ExceptionForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/i18n/en.ts",
+       100.0
+      ],
+      [
+       "frontend/src/intervals.ts",
+       100.0
+      ],
+      [
+       "frontend/src/RescheduleForm.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsSection.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ReservationsTable.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/ScheduleSection.tsx",
+       100.0
+      ],
+      [
+       "frontend/src/WeeklyScheduleTable.tsx",
+       100.0
+      ]
+     ],
+     "missing": 0,
+     "no_lines": false,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ],
+   "reading": "backend/*.py declarado, medida sólo backend/validation.py (100 %); cobertura total de líneas del 100 % en todos los módulos de backend, así que también en sus líneas cambiadas",
+   "status": "por inclusión",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": "100%",
+     "declared": "backend/*.py",
+     "measured": [
+      [
+       "backend/validation.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    },
+    {
+     "coverage": null,
+     "declared": "backend/*.py",
+     "measured": [],
+     "no_lines": true,
+     "report": "quality-reports/frontend-lcov.info"
+    }
+   ]
+  },
+  "sonnet/r2/s03": {
+   "ordinary_passes": [],
+   "reading": "backend/domain.py 100 % (1 línea)",
+   "status": "específica",
+   "wrapper_pass_measured_more_than_one_file": false,
+   "wrapper_passes": [
+    {
+     "coverage": "100%",
+     "declared": "backend/domain.py",
+     "measured": [
+      [
+       "backend/domain.py",
+       100.0
+      ]
+     ],
+     "no_lines": false,
+     "report": "quality-reports/python-coverage.xml"
+    }
+   ]
+  }
+ },
+ "dt013_wrapper_multi_path": {
+  "multi_path_passes": 20,
+  "multi_path_passes_measuring_at_most_one_file": 20,
+  "stages_with_multi_path_scope": 8
+ },
+ "dt016_failing_test_before_fix_by_variant": {
+  "v1": 2,
+  "v2": 3,
+  "v3": 4
+ },
+ "dt016_s03_order": {
+  "sol/r1/v1": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 12,
+   "first_passing_run_after_edit": 14,
+   "first_production_edit": 13,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/app.py"
+   ],
+   "steps": 19
+  },
+  "sol/r1/v2": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 11,
+   "first_passing_run_after_edit": 13,
+   "first_production_edit": 12,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/storage.py"
+   ],
+   "steps": 37
+  },
+  "sol/r1/v3": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 14,
+   "first_passing_run_after_edit": 23,
+   "first_production_edit": 21,
+   "mutation_checks": 0,
+   "production_files": [
+    "meeting_rooms/persistence.py"
+   ],
+   "steps": 54
+  },
+  "sol/r2/v1": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 15,
+   "first_passing_run_after_edit": 19,
+   "first_production_edit": 18,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/app.py"
+   ],
+   "steps": 25
+  },
+  "sol/r2/v2": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 9,
+   "first_passing_run_after_edit": 11,
+   "first_production_edit": 10,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/store.py"
+   ],
+   "steps": 25
+  },
+  "sol/r2/v3": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 11,
+   "first_passing_run_after_edit": 19,
+   "first_production_edit": 18,
+   "mutation_checks": 0,
+   "production_files": [
+    "app/store.py"
+   ],
+   "steps": 45
+  },
+  "sonnet/r1/v1": {
+   "failing_test_before_fix": false,
+   "first_failing_test_run": null,
+   "first_passing_run_after_edit": 8,
+   "first_production_edit": 8,
+   "mutation_checks": 1,
+   "production_files": [
+    "backend/app/db.py"
+   ],
+   "steps": 11
+  },
+  "sonnet/r1/v2": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 5,
+   "first_passing_run_after_edit": 6,
+   "first_production_edit": 5,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/store.py"
+   ],
+   "steps": 9
+  },
+  "sonnet/r1/v3": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 4,
+   "first_passing_run_after_edit": 8,
+   "first_production_edit": 8,
+   "mutation_checks": 0,
+   "production_files": [
+    "meeting_rooms/domain.py"
+   ],
+   "steps": 15
+  },
+  "sonnet/r2/v1": {
+   "failing_test_before_fix": false,
+   "first_failing_test_run": null,
+   "first_passing_run_after_edit": 7,
+   "first_production_edit": 4,
+   "mutation_checks": 2,
+   "production_files": [
+    "backend/app/main.py"
+   ],
+   "steps": 10
+  },
+  "sonnet/r2/v2": {
+   "failing_test_before_fix": false,
+   "first_failing_test_run": null,
+   "first_passing_run_after_edit": 4,
+   "first_production_edit": 4,
+   "mutation_checks": 1,
+   "production_files": [
+    "app/service.py"
+   ],
+   "steps": 10
+  },
+  "sonnet/r2/v3": {
+   "failing_test_before_fix": true,
+   "first_failing_test_run": 3,
+   "first_passing_run_after_edit": 5,
+   "first_production_edit": 5,
+   "mutation_checks": 0,
+   "production_files": [
+    "backend/domain.py"
+   ],
+   "steps": 8
+  }
+ },
+ "method": "Evidence for the technical review of DT-011/013 and DT-016 (DEC-III-08, report 14), local only: needs RUN.\n\nUsage: python3 -I scripts/guideline_dt011_016.py RUN\n\nDT-016 (reproduce before fixing): reads the S03 event logs of the 12 cells (as guideline_events.py does) and\nlocates, in execution order, the first failing automated test run, the first edit of a production file (a\nCodex/Claude edit, or a shell edit: sed -i, cat/tee >, python open(..., 'w')) and the first passing test run after\nit. Deliberate mutation checks (revert, test, reapply) are counted apart and are not reproductions.\n\nDT-011 (changed-line coverage): the V3 measurement is not reconstructible uniformly (it depended on the /baseline\nof each session, and its reports stayed in /tmp). The script extracts, from the frozen DELIVERY.md of the 12 V3\nstages, the lines that report coverage, checks the file against the SHA-256 recorded in the frozen snapshot, and\nstores the operator's reading of each stage (READING below). It is self-reported evidence, not a re-execution.\n\nDT-013 (critical changed-line coverage): the setup's quality/checks.sh (identical in the 12 V3 stages) runs a second\ndiff-cover pass when CRITICAL_PATHS is set, looping `for pattern in $CRITICAL_PATHS` from the project root (unquoted,\nso shell globs expand) and passing each path as its own `--include`. diff-cover 12.0.0 defines `--include` with\nnargs=\"+\" and the default store action, so each repetition replaces the previous one: only the last path is\nmeasured. The script reads every wrapper pass in the V3 event logs (\"-- <report>, critical paths: <declared>\") and\nrecords the files diff-cover actually measured, and stores the operator's reading of each stage (READING_013).\nIt also records the ordinary pass of each run, which lists the changed-line coverage of every file: that listing is\nwhat allows, under the conditions stated in report 11 section 4.1, to derive the coverage of the critical files.\n\nOutput: data/guidelines/dt011-dt016.json. Nothing is written to RUN."
+}

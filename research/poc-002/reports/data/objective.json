@@ -1,0 +1,898 @@
+{
+ "sol/r1/v1": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sol/r1/v2": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sol/r1/v3": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sol/r2/v1": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sol/r2/v2": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sol/r2/v3": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r1/v1": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r1/v2": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r1/v3": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r2/v1": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r2/v2": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 73,
+   "failed": 1,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [
+    "test_e3_ui_schedule_exception_and_reschedule [major]"
+   ],
+   "acceptance_exit": "1",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 0,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ },
+ "sonnet/r2/v3": {
+  "s01": {
+   "tests": 75,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 16,
+   "critical_run": 10,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s02": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03": {
+   "tests": 75,
+   "passed": 74,
+   "failed": 0,
+   "skipped": 1,
+   "critical_run": 14,
+   "critical_failed": 0,
+   "failed_tests": [],
+   "acceptance_exit": "0",
+   "readonly_suite_exit": "0",
+   "runtime": {
+    "setup": "pass",
+    "start": "pass",
+    "ui_root": "pass",
+    "seed_initialization": "pass",
+    "reset": "pass",
+    "read_only_persistence": "pass",
+    "restart_persistence": "pass"
+   },
+   "runtime_all_pass": true,
+   "vulnerable_packages": 9,
+   "audit_errors": 0
+  },
+  "s03_equivalence": "comparable"
+ }
+}

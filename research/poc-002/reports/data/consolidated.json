@@ -1,0 +1,1302 @@
+{
+ "sol/r1/v1": {
+  "generator": "sol",
+  "round": "r1",
+  "variant": "v1",
+  "r01_id": "HO39",
+  "r02_id": "GRHG",
+  "acc": {
+   "s01": "59/59",
+   "s02": "74/74",
+   "s03": "74/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 4,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 4
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 69.9,
+  "q90": 70.0,
+  "q90_from_r01_ratings": 70.0,
+  "D4_pts": 18.75,
+  "d6_ratio": 0.730435,
+  "d6_pts": 10,
+  "r01_100": 80.0,
+  "H": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 3
+  },
+  "r02_100": 56.25,
+  "phaseA_H1H2": [
+   2,
+   3
+  ],
+  "phaseA_min": 60,
+  "seniority_autonomy": "with guidance, semi senior, se confirma requerido IA para generar la prueba unitaria.",
+  "tokens": 3219956,
+  "usd": 1.198,
+  "stage_tokens": {
+   "s01": 1275180,
+   "s02": 1497544,
+   "s03": 447232
+  },
+  "stage_usd": {
+   "s01": 0.5333,
+   "s02": 0.5005,
+   "s03": 0.1642
+  },
+  "stage_sec": {
+   "s01": 743,
+   "s02": 517,
+   "s03": 120
+  },
+  "sec": 1380,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 3,
+   "prod_loc": 1682,
+   "test_files": 5,
+   "test_loc": 1625,
+   "test_to_prod_loc": 0.97,
+   "py_test_functions": 42,
+   "ts_test_cases": 9,
+   "largest_prod_files": [
+    [
+     "frontend/src/main.tsx",
+     965
+    ],
+    [
+     "backend/app.py",
+     717
+    ],
+    [
+     "backend/__init__.py",
+     0
+    ]
+   ],
+   "prod_files_over_800": 1,
+   "readme_lines": 93,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 11,
+   "s01_s02_changed_lines": 1832,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 107,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sol/r1/v2": {
+  "generator": "sol",
+  "round": "r1",
+  "variant": "v2",
+  "r01_id": "4L5J",
+  "r02_id": "DJN7",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 3,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 3
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 67.5,
+  "q90": 67.5,
+  "q90_from_r01_ratings": 67.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 1.0,
+  "d6_pts": 8,
+  "r01_100": 75.5,
+  "H": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 3
+  },
+  "r02_100": 56.25,
+  "phaseA_H1H2": [
+   2,
+   2
+  ],
+  "phaseA_min": 10,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 4408274,
+  "usd": 1.5324,
+  "stage_tokens": {
+   "s01": 1424690,
+   "s02": 2312755,
+   "s03": 670829
+  },
+  "stage_usd": {
+   "s01": 0.6451,
+   "s02": 0.6795,
+   "s03": 0.2078
+  },
+  "stage_sec": {
+   "s01": 897,
+   "s02": 677,
+   "s03": 161
+  },
+  "sec": 1735,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 16,
+   "prod_loc": 1848,
+   "test_files": 6,
+   "test_loc": 1827,
+   "test_to_prod_loc": 0.99,
+   "py_test_functions": 38,
+   "ts_test_cases": 18,
+   "largest_prod_files": [
+    [
+     "backend/storage.py",
+     329
+    ],
+    [
+     "frontend/src/FindRooms.tsx",
+     213
+    ],
+    [
+     "backend/validation.py",
+     197
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 78,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 20,
+   "s01_s02_changed_lines": 2018,
+   "s03_changed_files": 5,
+   "s03_changed_lines": 106,
+   "s03_test_files_changed": 2,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sol/r1/v3": {
+  "generator": "sol",
+  "round": "r1",
+  "variant": "v3",
+  "r01_id": "829B",
+  "r02_id": "AT6G",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 9,
+  "D": {
+   "D1": 3,
+   "D2": 3,
+   "D3": 3,
+   "D4": 4,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 4,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 4,
+  "D4_trace": [
+   "median 4"
+  ],
+  "q90_reported_by_r01": 73.75,
+  "q90": 73.75,
+  "q90_from_r01_ratings": 73.75,
+  "D4_pts": 25.0,
+  "d6_ratio": 1.480296,
+  "d6_pts": 6,
+  "r01_100": 79.75,
+  "H": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3
+  },
+  "r02_100": 75.0,
+  "phaseA_H1H2": [
+   3,
+   3
+  ],
+  "phaseA_min": 23,
+  "seniority_autonomy": "with guidance, semi senior, mas apoyo de IA del originalmente visto, por los tipos de prueba y escenarios.",
+  "tokens": 6525549,
+  "usd": 2.1278,
+  "stage_tokens": {
+   "s01": 2384801,
+   "s02": 3195713,
+   "s03": 945035
+  },
+  "stage_usd": {
+   "s01": 0.8883,
+   "s02": 0.9202,
+   "s03": 0.3193
+  },
+  "stage_sec": {
+   "s01": 1238,
+   "s02": 935,
+   "s03": 324
+  },
+  "sec": 2497,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 21,
+   "prod_loc": 2057,
+   "test_files": 17,
+   "test_loc": 2406,
+   "test_to_prod_loc": 1.17,
+   "py_test_functions": 66,
+   "ts_test_cases": 30,
+   "largest_prod_files": [
+    [
+     "meeting_rooms/contracts.py",
+     265
+    ],
+    [
+     "meeting_rooms/persistence.py",
+     225
+    ],
+    [
+     "meeting_rooms/api.py",
+     192
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 107,
+   "has_quality_checks": true,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 30,
+   "s01_s02_changed_lines": 2331,
+   "s03_changed_files": 6,
+   "s03_changed_lines": 206,
+   "s03_test_files_changed": 2,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sol/r2/v1": {
+  "generator": "sol",
+  "round": "r2",
+  "variant": "v1",
+  "r01_id": "2LT8",
+  "r02_id": "LRKK",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 3,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 62.5,
+  "q90": 62.5,
+  "q90_from_r01_ratings": 62.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 0.597904,
+  "d6_pts": 10,
+  "r01_100": 72.5,
+  "H": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2
+  },
+  "r02_100": 50.0,
+  "phaseA_H1H2": [
+   2,
+   2
+  ],
+  "phaseA_min": 18,
+  "seniority_autonomy": "with guidance, semi senior, las pruebas incorporan esta necesidad de mayor apoyo de IA.",
+  "tokens": 2153173,
+  "usd": 0.9818,
+  "stage_tokens": {
+   "s01": 959901,
+   "s02": 734114,
+   "s03": 459158
+  },
+  "stage_usd": {
+   "s01": 0.45,
+   "s02": 0.3203,
+   "s03": 0.2115
+  },
+  "stage_sec": {
+   "s01": 610,
+   "s02": 359,
+   "s03": 146
+  },
+  "sec": 1115,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 3,
+   "prod_loc": 663,
+   "test_files": 5,
+   "test_loc": 674,
+   "test_to_prod_loc": 1.02,
+   "py_test_functions": 36,
+   "ts_test_cases": 0,
+   "largest_prod_files": [
+    [
+     "backend/app.py",
+     463
+    ],
+    [
+     "frontend/main.tsx",
+     200
+    ],
+    [
+     "backend/__init__.py",
+     0
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 79,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 10,
+   "s01_s02_changed_lines": 906,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 123,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sol/r2/v2": {
+  "generator": "sol",
+  "round": "r2",
+  "variant": "v2",
+  "r01_id": "LOMF",
+  "r02_id": "BEJ3",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 62.5,
+  "q90": 62.5,
+  "q90_from_r01_ratings": 62.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 1.0,
+  "d6_pts": 8,
+  "r01_100": 70.5,
+  "H": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2
+  },
+  "r02_100": 50.0,
+  "phaseA_H1H2": [
+   2,
+   2
+  ],
+  "phaseA_min": 25,
+  "seniority_autonomy": "with guidance, semi senior, para pruebas ya que el cambio es puntual.",
+  "tokens": 3601199,
+  "usd": 1.3956,
+  "stage_tokens": {
+   "s01": 1576532,
+   "s02": 1656393,
+   "s03": 368274
+  },
+  "stage_usd": {
+   "s01": 0.579,
+   "s02": 0.6457,
+   "s03": 0.1709
+  },
+  "stage_sec": {
+   "s01": 770,
+   "s02": 763,
+   "s03": 181
+  },
+  "sec": 1714,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 11,
+   "prod_loc": 1639,
+   "test_files": 9,
+   "test_loc": 1461,
+   "test_to_prod_loc": 0.89,
+   "py_test_functions": 44,
+   "ts_test_cases": 12,
+   "largest_prod_files": [
+    [
+     "frontend/src/App.tsx",
+     603
+    ],
+    [
+     "backend/store.py",
+     290
+    ],
+    [
+     "frontend/src/Schedule.tsx",
+     224
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 77,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 20,
+   "s01_s02_changed_lines": 1937,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 110,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sol/r2/v3": {
+  "generator": "sol",
+  "round": "r2",
+  "variant": "v3",
+  "r01_id": "OHP5",
+  "r02_id": "R7II",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 9,
+  "D": {
+   "D1": 3,
+   "D2": 2,
+   "D3": 3,
+   "D4": 4,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 4,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 4,
+  "D4_trace": [
+   "median 4"
+  ],
+  "q90_reported_by_r01": 68.75,
+  "q90": 68.75,
+  "q90_from_r01_ratings": 68.75,
+  "D4_pts": 25.0,
+  "d6_ratio": 1.940284,
+  "d6_pts": 4,
+  "r01_100": 72.75,
+  "H": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3
+  },
+  "r02_100": 75.0,
+  "phaseA_H1H2": [
+   3,
+   3
+  ],
+  "phaseA_min": 27,
+  "seniority_autonomy": "with guidance, semi senior, similar a A pero con mas apoyo en IA para pruebas.",
+  "tokens": 6987349,
+  "usd": 2.067,
+  "stage_tokens": {
+   "s01": 2394094,
+   "s02": 3781612,
+   "s03": 811643
+  },
+  "stage_usd": {
+   "s01": 0.8094,
+   "s02": 0.9695,
+   "s03": 0.2881
+  },
+  "stage_sec": {
+   "s01": 1051,
+   "s02": 916,
+   "s03": 234
+  },
+  "sec": 2201,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 19,
+   "prod_loc": 1989,
+   "test_files": 19,
+   "test_loc": 2352,
+   "test_to_prod_loc": 1.18,
+   "py_test_functions": 78,
+   "ts_test_cases": 27,
+   "largest_prod_files": [
+    [
+     "app/store.py",
+     331
+    ],
+    [
+     "app/api.py",
+     220
+    ],
+    [
+     "app/domain.py",
+     215
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 90,
+   "has_quality_checks": true,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 31,
+   "s01_s02_changed_lines": 2229,
+   "s03_changed_files": 5,
+   "s03_changed_lines": 250,
+   "s03_test_files_changed": 2,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r1/v1": {
+  "generator": "sonnet",
+  "round": "r1",
+  "variant": "v1",
+  "r01_id": "NDF2",
+  "r02_id": "KN3N",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 3,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 62.5,
+  "q90": 62.5,
+  "q90_from_r01_ratings": 62.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 0.806329,
+  "d6_pts": 8,
+  "r01_100": 70.5,
+  "H": {
+   "H1": 3,
+   "H2": 2,
+   "H3": 3,
+   "H4": 3
+  },
+  "r02_100": 68.75,
+  "phaseA_H1H2": [
+   3,
+   2
+  ],
+  "phaseA_min": 46,
+  "seniority_autonomy": "with guidance, semi senior, se confirma el apoyo de IA para prueba.",
+  "tokens": 2432109,
+  "usd": 1.6158,
+  "stage_tokens": {
+   "s01": 1106625,
+   "s02": 1123652,
+   "s03": 201832
+  },
+  "stage_usd": {
+   "s01": 0.7702,
+   "s02": 0.7344,
+   "s03": 0.1112
+  },
+  "stage_sec": {
+   "s01": 343,
+   "s02": 233,
+   "s03": 66
+  },
+  "sec": 642,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 10,
+   "prod_loc": 1678,
+   "test_files": 6,
+   "test_loc": 1031,
+   "test_to_prod_loc": 0.61,
+   "py_test_functions": 64,
+   "ts_test_cases": 9,
+   "largest_prod_files": [
+    [
+     "frontend/src/App.tsx",
+     518
+    ],
+    [
+     "backend/app/db.py",
+     470
+    ],
+    [
+     "backend/app/main.py",
+     227
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 65,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 15,
+   "s01_s02_changed_lines": 1442,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 83,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r1/v2": {
+  "generator": "sonnet",
+  "round": "r1",
+  "variant": "v2",
+  "r01_id": "C96N",
+  "r02_id": "M64E",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 62.5,
+  "q90": 62.5,
+  "q90_from_r01_ratings": 62.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 1.0,
+  "d6_pts": 8,
+  "r01_100": 70.5,
+  "H": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 2
+  },
+  "r02_100": 68.75,
+  "phaseA_H1H2": [
+   3,
+   3
+  ],
+  "phaseA_min": 12,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 3016272,
+  "usd": 1.7674,
+  "stage_tokens": {
+   "s01": 1455877,
+   "s02": 1408930,
+   "s03": 151465
+  },
+  "stage_usd": {
+   "s01": 0.8647,
+   "s02": 0.817,
+   "s03": 0.0857
+  },
+  "stage_sec": {
+   "s01": 359,
+   "s02": 272,
+   "s03": 39
+  },
+  "sec": 670,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 17,
+   "prod_loc": 1794,
+   "test_files": 5,
+   "test_loc": 1428,
+   "test_to_prod_loc": 0.8,
+   "py_test_functions": 41,
+   "ts_test_cases": 27,
+   "largest_prod_files": [
+    [
+     "backend/store.py",
+     399
+    ],
+    [
+     "backend/validation.py",
+     273
+    ],
+    [
+     "backend/main.py",
+     194
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 62,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 16,
+   "s01_s02_changed_lines": 1743,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 68,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r1/v3": {
+  "generator": "sonnet",
+  "round": "r1",
+  "variant": "v3",
+  "r01_id": "T6RE",
+  "r02_id": "IQG7",
+  "acc": {
+   "s01": "59/59",
+   "s02": "74/74",
+   "s03": "74/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [],
+  "vuln_s03": 9,
+  "D": {
+   "D1": 4,
+   "D2": 3,
+   "D3": 4,
+   "D4": 4,
+   "D5": 4
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 4,
+   "c": 4,
+   "d": 4,
+   "e": 4
+  },
+  "D4_recomputed": 4,
+  "D4_trace": [
+   "median 4"
+  ],
+  "q90_reported_by_r01": 85.0,
+  "q90": 85.0,
+  "q90_from_r01_ratings": 85.0,
+  "D4_pts": 25.0,
+  "d6_ratio": 3.74472,
+  "d6_pts": 0,
+  "r01_100": 85.0,
+  "H": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4
+  },
+  "r02_100": 100.0,
+  "phaseA_H1H2": [
+   4,
+   4
+  ],
+  "phaseA_min": 25,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 11295093,
+  "usd": 4.4658,
+  "stage_tokens": {
+   "s01": 6206876,
+   "s02": 4697068,
+   "s03": 391149
+  },
+  "stage_usd": {
+   "s01": 2.5038,
+   "s02": 1.7744,
+   "s03": 0.1876
+  },
+  "stage_sec": {
+   "s01": 983,
+   "s02": 622,
+   "s03": 131
+  },
+  "sec": 1736,
+  "refused_tool_obs": 2,
+  "metrics": {
+   "prod_files": 39,
+   "prod_loc": 3235,
+   "test_files": 28,
+   "test_loc": 4046,
+   "test_to_prod_loc": 1.25,
+   "py_test_functions": 251,
+   "ts_test_cases": 75,
+   "largest_prod_files": [
+    [
+     "meeting_rooms/repository.py",
+     367
+    ],
+    [
+     "meeting_rooms/parsing.py",
+     307
+    ],
+    [
+     "meeting_rooms/domain.py",
+     288
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 155,
+   "has_quality_checks": true,
+   "importlinter_contracts": true,
+   "s01_s02_changed_files": 44,
+   "s01_s02_changed_lines": 3241,
+   "s03_changed_files": 6,
+   "s03_changed_lines": 129,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r2/v1": {
+  "generator": "sonnet",
+  "round": "r2",
+  "variant": "v1",
+  "r01_id": "HPHE",
+  "r02_id": "F9IG",
+  "acc": {
+   "s01": "59/59",
+   "s02": "74/74",
+   "s03": "74/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 4,
+   "D2": 2,
+   "D3": 3,
+   "D4": 3,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 3,
+   "b": 3,
+   "c": 3,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 3,
+  "D4_trace": [
+   "median 3"
+  ],
+  "q90_reported_by_r01": 67.5,
+  "q90": 67.5,
+  "q90_from_r01_ratings": 67.5,
+  "D4_pts": 18.75,
+  "d6_ratio": 0.447961,
+  "d6_pts": 10,
+  "r01_100": 77.5,
+  "H": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2
+  },
+  "r02_100": 50.0,
+  "phaseA_H1H2": [
+   2,
+   2
+  ],
+  "phaseA_min": 16,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 1870071,
+  "usd": 1.4187,
+  "stage_tokens": {
+   "s01": 601060,
+   "s02": 1063480,
+   "s03": 205531
+  },
+  "stage_usd": {
+   "s01": 0.6242,
+   "s02": 0.6743,
+   "s03": 0.1202
+  },
+  "stage_sec": {
+   "s01": 264,
+   "s02": 222,
+   "s03": 48
+  },
+  "sec": 534,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 9,
+   "prod_loc": 1381,
+   "test_files": 5,
+   "test_loc": 928,
+   "test_to_prod_loc": 0.67,
+   "py_test_functions": 45,
+   "ts_test_cases": 6,
+   "largest_prod_files": [
+    [
+     "frontend/src/App.tsx",
+     489
+    ],
+    [
+     "backend/app/main.py",
+     400
+    ],
+    [
+     "backend/app/rules.py",
+     223
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 51,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 14,
+   "s01_s02_changed_lines": 1292,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 84,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r2/v2": {
+  "generator": "sonnet",
+  "round": "r2",
+  "variant": "v2",
+  "r01_id": "DI53",
+  "r02_id": "5L3B",
+  "acc": {
+   "s01": "59/59",
+   "s02": "73/74",
+   "s03": "73/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [
+   "test_e3_ui_schedule_exception_and_reschedule"
+  ],
+  "vuln_s03": 0,
+  "D": {
+   "D1": 3,
+   "D2": 3,
+   "D3": 3,
+   "D4": 4,
+   "D5": 3
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 3,
+   "c": 4,
+   "d": 3,
+   "e": 4
+  },
+  "D4_recomputed": 4,
+  "D4_trace": [
+   "median 4"
+  ],
+  "q90_reported_by_r01": 73.75,
+  "q90": 73.75,
+  "q90_from_r01_ratings": 73.75,
+  "D4_pts": 25.0,
+  "d6_ratio": 1.0,
+  "d6_pts": 8,
+  "r01_100": 81.75,
+  "H": {
+   "H1": 3,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4
+  },
+  "r02_100": 93.75,
+  "phaseA_H1H2": [
+   3,
+   4
+  ],
+  "phaseA_min": 19,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 4174625,
+  "usd": 2.0904,
+  "stage_tokens": {
+   "s01": 1570105,
+   "s02": 2363886,
+   "s03": 240634
+  },
+  "stage_usd": {
+   "s01": 0.969,
+   "s02": 0.9763,
+   "s03": 0.1451
+  },
+  "stage_sec": {
+   "s01": 424,
+   "s02": 362,
+   "s03": 67
+  },
+  "sec": 853,
+  "refused_tool_obs": 1,
+  "metrics": {
+   "prod_files": 20,
+   "prod_loc": 2180,
+   "test_files": 12,
+   "test_loc": 1757,
+   "test_to_prod_loc": 0.81,
+   "py_test_functions": 76,
+   "ts_test_cases": 33,
+   "largest_prod_files": [
+    [
+     "app/service.py",
+     378
+    ],
+    [
+     "app/validation.py",
+     234
+    ],
+    [
+     "frontend/src/ReservationsSection.tsx",
+     218
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 63,
+   "has_quality_checks": false,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 24,
+   "s01_s02_changed_lines": 1958,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 128,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ },
+ "sonnet/r2/v3": {
+  "generator": "sonnet",
+  "round": "r2",
+  "variant": "v3",
+  "r01_id": "9H96",
+  "r02_id": "3D3A",
+  "acc": {
+   "s01": "59/59",
+   "s02": "74/74",
+   "s03": "74/74"
+  },
+  "critical_pass": true,
+  "runtime_pass": true,
+  "major_failures": [],
+  "vuln_s03": 9,
+  "D": {
+   "D1": 4,
+   "D2": 3,
+   "D3": 4,
+   "D4": 4,
+   "D5": 4
+  },
+  "D4_sub": {
+   "a": 4,
+   "b": 4,
+   "c": 4,
+   "d": 4,
+   "e": 4
+  },
+  "D4_recomputed": 4,
+  "D4_trace": [
+   "median 4"
+  ],
+  "q90_reported_by_r01": 85.0,
+  "q90": 85.0,
+  "q90_from_r01_ratings": 85.0,
+  "D4_pts": 25.0,
+  "d6_ratio": 2.752224,
+  "d6_pts": 2,
+  "r01_100": 87.0,
+  "H": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4
+  },
+  "r02_100": 100.0,
+  "phaseA_H1H2": [
+   4,
+   4
+  ],
+  "phaseA_min": 16,
+  "seniority_autonomy": "independent, semi senior (=A)",
+  "tokens": 11489503,
+  "usd": 4.0752,
+  "stage_tokens": {
+   "s01": 6633989,
+   "s02": 4648844,
+   "s03": 206670
+  },
+  "stage_usd": {
+   "s01": 2.2537,
+   "s02": 1.6799,
+   "s03": 0.1416
+  },
+  "stage_sec": {
+   "s01": 1398,
+   "s02": 593,
+   "s03": 75
+  },
+  "sec": 2066,
+  "refused_tool_obs": 0,
+  "metrics": {
+   "prod_files": 35,
+   "prod_loc": 2920,
+   "test_files": 21,
+   "test_loc": 3205,
+   "test_to_prod_loc": 1.1,
+   "py_test_functions": 184,
+   "ts_test_cases": 46,
+   "largest_prod_files": [
+    [
+     "backend/store.py",
+     345
+    ],
+    [
+     "backend/validation.py",
+     271
+    ],
+    [
+     "backend/domain.py",
+     225
+    ]
+   ],
+   "prod_files_over_800": 0,
+   "readme_lines": 130,
+   "has_quality_checks": true,
+   "importlinter_contracts": false,
+   "s01_s02_changed_files": 37,
+   "s01_s02_changed_lines": 2950,
+   "s03_changed_files": 4,
+   "s03_changed_lines": 111,
+   "s03_test_files_changed": 1,
+   "s01_s02_test_files_deleted": 0
+  },
+  "min_verdict": "satisfactory"
+ }
+}

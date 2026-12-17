@@ -1,0 +1,29 @@
+{
+  "description": "V3 setup bundle. bundle_sha256 = SHA-256 of the sorted JSON of the delivered entries (instructions, configuration, security profile).",
+  "bundle_sha256": "bf1b7a01344ca5d020dc132b4c13b5457bfda31932439bee3bf66073b9d243da",
+  "instructions_identical": true,
+  "files": {
+    "README.md": "a8868f339c4703f7f88523a7b37098a705a838ef06898f4f2d84af856c7226c7",
+    "asvs-applicability.md": "b63451bd6411712eeb71a8670949388da88a16cfa0a8bb715ae4f77b3f07e1a6",
+    "configuration/stack/.python-version": "845c494b4a7e1a741db19fd42eda239d3ee03b65f08276008943349a3055c9cc",
+    "configuration/stack/frontend/.dependency-cruiser.cjs": "851be4221371e91b25594f3c4b533dfcb156710bbf7315bc8fa71d9a36ce093b",
+    "configuration/stack/frontend/.prettierignore": "e4e87cffe8f737d73a90db2149faccfc9e8a4f99c8815f95efbdfb9d685ff80d",
+    "configuration/stack/frontend/eslint.config.mjs": "9ac0dfd8c5954ca80c6864ffeab784c0f63afa6751732928e27bdf7eb28044b6",
+    "configuration/stack/frontend/eslint.measure.mjs": "7d5a70171598c9097e073bdbde8ed09f6ef9509a133d9dd291d520bca036b0a3",
+    "configuration/stack/frontend/package-lock.json": "78602d9c7f15bbeab8af072f1d7f298d873b006616f68740c0655ec0e4fc39bc",
+    "configuration/stack/frontend/package.json": "3011df73d0fb6a4ab9b6533a0ac3a54e01c876168ad334f24dc11e7a05045780",
+    "configuration/stack/frontend/tsconfig.json": "8db0484605d0fa870e03d30754fe0b0af995b05233b1bcbc88e948e09be89d30",
+    "configuration/stack/frontend/vite.config.mts": "889cee9501f185ffa1a6d31af5448d670b328f12ebe59d5f59ee589a6d069d06",
+    "configuration/stack/pyproject.toml": "15c32d08feb51d674f2e6a71cc81cd7b24833fed2ac0a9cde2c324c49e529045",
+    "configuration/stack/quality/checks.sh": "4248e93a1e42beea37fbd88f0c38947b96e34fdb85c25b8dc9002382008bd0f1",
+    "configuration/stack/uv.lock": "c3cdaa31a64dd58d9eec63b9a30ff63a6bb3f370a1afb162d25c5fd203d01923",
+    "guideline-coverage.md": "8ab75b7d36cc4724b3d0e90d7ccaa586973d07741ba539accfd1069ebac3d136",
+    "instructions/AGENTS.md": "f7300ccce9a793a8605ae30fb2af39e504967359c5faf6a942c49a1c69504e8a",
+    "instructions/CLAUDE.md": "f7300ccce9a793a8605ae30fb2af39e504967359c5faf6a942c49a1c69504e8a",
+    "s00-record.md": "fa3ffa6de8bd2b3533630e975a674739b4269b101ca99d19e613a0d5e35e8c03",
+    "validation/evidence/results-initial.json": "fe328a64f69eaaafac8e970816957affbc5ea032ae10031d7a5a4e367e3bda7b",
+    "validation/evidence/results.json": "5bc0fe50cc7dac5070a025f8d5778ac743d9a1450f608683a1a122963e38fd4e",
+    "validation/manifest.py": "ea06d43b51a13f8d8623a31b1aa7062a4fa17f678cf728804fc2859b1a466555",
+    "validation/validate.py": "55d0a6aab907c06133e867f5f5973ce093a66e50103a711e11ca718d553a6d50"
+  }
+}

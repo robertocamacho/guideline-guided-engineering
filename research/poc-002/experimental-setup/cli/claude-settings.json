@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "Task",
+      "Read(//home/runner/claude/**)",
+      "Edit(//home/runner/claude/**)",
+      "Write(//home/runner/claude/**)",
+      "Read(//baseline/**/.credentials*)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "filesystem": {
+      "denyRead": [
+        "/home/runner/claude"
+      ],
+      "allowWrite": [
+        "/work",
+        "/tmp",
+        "/home/runner/cache"
+      ]
+    },
+    "network": {
+      "allowedDomains": [],
+      "strictAllowlist": true,
+      "allowLocalBinding": true
+    },
+    "enableWeakerNestedSandbox": false
+  },
+  "includeCoAuthoredBy": false,
+  "cleanupPeriodDays": 1,
+  "autoUpdates": false,
+  "spinnerTipsEnabled": false
+}

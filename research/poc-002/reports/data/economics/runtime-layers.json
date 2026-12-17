@@ -1,0 +1,287 @@
+{
+ "method": "For every V2 and V3 attempt (all stages), reads the generator events and estimates the tokens that each layer puts in\nthe model context:\n- card: the V3 instruction card, loaded at every session start. Its size is the extra input observed in the S00 smoke\n  pairs (V3 vs V1, identical prompt): CARD_TOKENS per generator;\n- guideline_reads: reads of the canonical, DT or security-profile documents under /guidelines (V3 only);\n- dt_tooling: output of the checks that only the V3 setup provides (checks.sh, Radon, Pylint, import-linter,\n  dependency-cruiser, detect-secrets, pip-audit/npm audit, lock checks, ESLint measure);\n- verification: output of conventional checks present in V2 and V3 (tests, Ruff, ESLint, mypy, tsc, formatting, build);\n- other: every other tool output (reading code, searching, running the app...).\nTokens of a tool output are estimated as characters / 4. Each item stays in the context of its session, so it is\nprocessed again by every later model call: carried tokens = item tokens x later model calls in the same attempt.\nModel calls are the distinct assistant messages (Claude Code) or, for Codex, which does not expose calls in its event\nstream, the later completed items as a proxy. Context compaction is not modelled. The result locates consumption by\nlayer; it is an estimate, comparable within a generator, not a measurement of cost attributable to each guideline.",
+ "card_tokens": {
+  "sol": 1911,
+  "sonnet": 3189
+ },
+ "cells": {
+  "sol/r1/v2": {
+   "calls": 131,
+   "layers": {
+    "card": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "guideline_reads": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "dt_tooling": {
+     "tokens": 3851,
+     "carried": 53047
+    },
+    "verification": {
+     "tokens": 74338,
+     "carried": 2106188
+    },
+    "other": {
+     "tokens": 109957,
+     "carried": 3776045
+    }
+   }
+  },
+  "sol/r1/v3": {
+   "calls": 205,
+   "layers": {
+    "card": {
+     "tokens": 5733,
+     "carried": 391755
+    },
+    "guideline_reads": {
+     "tokens": 33528,
+     "carried": 2175744
+    },
+    "dt_tooling": {
+     "tokens": 15007,
+     "carried": 399102
+    },
+    "verification": {
+     "tokens": 20403,
+     "carried": 783111
+    },
+    "other": {
+     "tokens": 142278,
+     "carried": 6856826
+    }
+   }
+  },
+  "sol/r2/v2": {
+   "calls": 119,
+   "layers": {
+    "card": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "guideline_reads": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "dt_tooling": {
+     "tokens": 6121,
+     "carried": 58948
+    },
+    "verification": {
+     "tokens": 61560,
+     "carried": 1262578
+    },
+    "other": {
+     "tokens": 94255,
+     "carried": 2799001
+    }
+   }
+  },
+  "sol/r2/v3": {
+   "calls": 186,
+   "layers": {
+    "card": {
+     "tokens": 5733,
+     "carried": 355446
+    },
+    "guideline_reads": {
+     "tokens": 28228,
+     "carried": 1488473
+    },
+    "dt_tooling": {
+     "tokens": 126,
+     "carried": 1366
+    },
+    "verification": {
+     "tokens": 33407,
+     "carried": 1065295
+    },
+    "other": {
+     "tokens": 134252,
+     "carried": 6218197
+    }
+   }
+  },
+  "sonnet/r1/v2": {
+   "calls": 62,
+   "layers": {
+    "card": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "guideline_reads": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "dt_tooling": {
+     "tokens": 1646,
+     "carried": 7974
+    },
+    "verification": {
+     "tokens": 5745,
+     "carried": 66570
+    },
+    "other": {
+     "tokens": 28941,
+     "carried": 547172
+    }
+   }
+  },
+  "sonnet/r1/v3": {
+   "calls": 115,
+   "layers": {
+    "card": {
+     "tokens": 9567,
+     "carried": 366735
+    },
+    "guideline_reads": {
+     "tokens": 3844,
+     "carried": 207576
+    },
+    "dt_tooling": {
+     "tokens": 8327,
+     "carried": 107475
+    },
+    "verification": {
+     "tokens": 15465,
+     "carried": 420707
+    },
+    "other": {
+     "tokens": 40961,
+     "carried": 1473636
+    }
+   }
+  },
+  "sonnet/r2/v2": {
+   "calls": 77,
+   "layers": {
+    "card": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "guideline_reads": {
+     "tokens": 0,
+     "carried": 0
+    },
+    "dt_tooling": {
+     "tokens": 1839,
+     "carried": 9880
+    },
+    "verification": {
+     "tokens": 12114,
+     "carried": 206983
+    },
+    "other": {
+     "tokens": 29535,
+     "carried": 714649
+    }
+   }
+  },
+  "sonnet/r2/v3": {
+   "calls": 118,
+   "layers": {
+    "card": {
+     "tokens": 9567,
+     "carried": 376302
+    },
+    "guideline_reads": {
+     "tokens": 8057,
+     "carried": 455691
+    },
+    "dt_tooling": {
+     "tokens": 4705,
+     "carried": 36397
+    },
+    "verification": {
+     "tokens": 12964,
+     "carried": 343521
+    },
+    "other": {
+     "tokens": 42380,
+     "carried": 1527465
+    }
+   }
+  }
+ },
+ "summary": {
+  "sol/r1": {
+   "calls_v2": 131,
+   "calls_v3": 205,
+   "context_ratio_v3_v2": 1.79,
+   "v3_share_pct": {
+    "card": 4,
+    "guideline_reads": 21,
+    "dt_tooling": 4,
+    "verification": 7,
+    "other": 65
+   },
+   "delta_share_pct": {
+    "card": 8,
+    "guideline_reads": 47,
+    "dt_tooling": 7,
+    "verification": -28,
+    "other": 66
+   }
+  },
+  "sol/r2": {
+   "calls_v2": 119,
+   "calls_v3": 186,
+   "context_ratio_v3_v2": 2.22,
+   "v3_share_pct": {
+    "card": 4,
+    "guideline_reads": 16,
+    "dt_tooling": 0,
+    "verification": 12,
+    "other": 68
+   },
+   "delta_share_pct": {
+    "card": 7,
+    "guideline_reads": 30,
+    "dt_tooling": -1,
+    "verification": -4,
+    "other": 68
+   }
+  },
+  "sonnet/r1": {
+   "calls_v2": 62,
+   "calls_v3": 115,
+   "context_ratio_v3_v2": 4.14,
+   "v3_share_pct": {
+    "card": 14,
+    "guideline_reads": 8,
+    "dt_tooling": 4,
+    "verification": 16,
+    "other": 57
+   },
+   "delta_share_pct": {
+    "card": 19,
+    "guideline_reads": 11,
+    "dt_tooling": 5,
+    "verification": 18,
+    "other": 47
+   }
+  },
+  "sonnet/r2": {
+   "calls_v2": 77,
+   "calls_v3": 118,
+   "context_ratio_v3_v2": 2.94,
+   "v3_share_pct": {
+    "card": 14,
+    "guideline_reads": 17,
+    "dt_tooling": 1,
+    "verification": 13,
+    "other": 56
+   },
+   "delta_share_pct": {
+    "card": 21,
+    "guideline_reads": 25,
+    "dt_tooling": 1,
+    "verification": 8,
+    "other": 45
+   }
+  }
+ }
+}
